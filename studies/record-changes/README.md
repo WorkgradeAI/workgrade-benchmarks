@@ -44,7 +44,13 @@ The source also contains a separate retrieval pilot. We excluded that pilot from
 
 Utlyze maintains Workgrade and develops ofONE, which appears in separate retrieval experiments. These changing-instructions calls used text only. Cite Workgrade Benchmarks (workgrade.org), changing-instructions study, December 2026.
 
+## Try the file-based version
+
+[Run five conditions with Harbor](../../integrations/harbor/). An agent reads the brief and records from a local file and writes its decisions to disk. That interface differs from the original text prompts, so report new results separately.
+
 ## Export the grades
+
+[Browse both tables on Hugging Face](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes).
 
 Use a new directory to build two JSON Lines files from the same signed snapshot. The exporter runs the offline checker before writing the tables.
 

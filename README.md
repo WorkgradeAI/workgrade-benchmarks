@@ -8,7 +8,8 @@ A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports
 
 ## Follow the evidence
 
-- [Changing instructions](studies/record-changes/) shows how a single parts order went nine gaskets short. Check all 3,075 decisions locally.
+- [Changing instructions](studies/record-changes/) shows how a single parts order went nine gaskets short. Check all 3,075 decisions locally or [browse the grades](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes).
+- [Run the five changing-instructions tasks in Harbor](integrations/harbor/) to test an agent that can read files and use a terminal.
 - [Browse all 72 fictional development cases](https://huggingface.co/datasets/Cryptojim/workgrade) on Hugging Face.
 - [Subscribe to the model feed](https://workgrade.org/results/feed.xml) or follow Workgrade on [X](https://x.com/WorkgradeAI), [LinkedIn](https://www.linkedin.com/showcase/workgradeai/) and [Substack](https://workgradeai.substack.com/).
 
@@ -48,7 +49,7 @@ The [Wave 1 release](REPORT.md) covers 12 core scenarios across four suites. A s
 
 Give the model only the scenario, starting state and conversation turns, revealing each change in order. Keep the answer key, checks and scoring rubric separate. Capture the actual actions and final state in the simulator. Call `evaluateCase(testCase, candidate)` from [the runner](harness/runner.mjs) with a candidate containing `structured`, `tool_calls`, `final_state` and `response_text`. The example shows the object shape. Without independent rubric scores you get the deterministic component and policy checks only. Label those results as local experiments.
 
-[Manifest exporters](harness/exporters/) provide starting points for Inspect AI and Harbor integrations. They do not supply a model connection or a judging service.
+For the 72 development cases, [manifest exporters](harness/exporters/) provide starting points for Inspect AI and Harbor. The [changing-instructions adapter](integrations/harbor/) includes runnable tasks, a verifier and a reference solution.
 
 ## Stewardship
 
