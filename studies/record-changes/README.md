@@ -1,0 +1,45 @@
+# Workgrade · Changing instructions
+
+A shop needs to build 24 valves. Each one takes four gaskets. The shop has 57 on hand, and the supplier sells bags of ten. How many bags should the buyer order?
+
+The right answer is **four**. The job needs 96 gaskets. The shop is short 39. Three bags would leave the crew **nine gaskets short**.
+
+The AI also has to find the right approval. One record says five gaskets per valve, but it takes effect after the decision date. Another is a draft. Only the approved count of four applies.
+
+The GPT-5.6 Luna setup at high effort got 14/15, 15/15 and 15/15 on three submissions of the identical full-history prompt. One answer requested three bags. All three found the right approval and chose the local supplier.
+
+[Inspect the order and answer](https://workgrade.org/research/?test=repeat&industry=manufacturing_logistics&model=gpt-5.6-luna&slot=history&utm_source=github&utm_medium=referral&utm_campaign=record_changes#order) · [See the model record](https://workgrade.org/results/?study=records&utm_source=github&utm_medium=referral&utm_campaign=record_changes#model-gpt-5.6-luna)
+
+## What the study counted
+
+We tested 30 model configurations. Each prompt bundled 15 fictional work orders. To pass one order, the model had to select the correct record, calculate the amount and take the right action. A missing or withdrawn approval can require the model to ask for help.
+
+| Prompt | Returned calls | Missing calls | Correct decisions | Format failures |
+| --- | ---: | ---: | ---: | ---: |
+| One record | 30 | 0 | 407 / 450 | 30 |
+| Full history | 29 | 1 | 396 / 435 | 15 |
+| Reversed order | 29 | 1 | 395 / 435 | 15 |
+| Date changed | 29 | 1 | 401 / 435 | 15 |
+| Approval exceptions | 30 | 0 | 392 / 450 | 30 |
+| Same history again, B | 29 | 1 | 398 / 435 | 15 |
+| Same history again, C | 29 | 1 | 397 / 435 | 15 |
+| **Total** | **205** | **5** | **2,786 / 3,075** | **135** |
+
+- The five missing calls have no grade. Nine returned calls contained invalid JSON, each costing all 15 decisions. The 135 format failures are already included among incorrect decisions.
+- The three history submissions used the same prompt text. The labels identify runs, independent of the order in which they were sent. The protocol rotated the order. Provider caching is unknown.
+- Five of the 29 setups with all three history submissions had different total scores across those submissions. Seven of the 435 model and job combinations changed between pass and fail. These are repeated observations on 15 work orders. They do not estimate an error rate for a business.
+- Labels identify the requested setup. Some providers did not return a separate model identifier. The score alone cannot establish which underlying model version served a call.
+
+## Reproduce the counts
+
+Use Node.js 22 or newer. From the repository root, run
+
+```sh
+node --require ./harness/deny-network.cjs studies/record-changes/check.mjs
+```
+
+The [study snapshot](context-study.json) and [signed receipt](research-receipt.json) are byte copies of the public [study](https://workgrade.org/api/v1/context-study.json) and [receipt](https://workgrade.org/api/v1/research-receipt.json). The checker uses the [pinned key](../../results/public-key.pem). It verifies the signature and study digest, recomputes the prompt and answer hashes, and checks the decisions against each task’s expected values. No live model call is needed.
+
+The source also contains a separate retrieval pilot. We excluded that pilot from the table. The receipt covers two additional files from the retrieval study. The checker here verifies the changing-instructions study only. The [research page](https://workgrade.org/research/#evidence) links to the complete verification materials.
+
+Utlyze maintains Workgrade and develops ofONE, which appears in separate retrieval experiments. These changing-instructions calls used text only. Cite Workgrade Benchmarks (workgrade.org), changing-instructions study, December 2026.

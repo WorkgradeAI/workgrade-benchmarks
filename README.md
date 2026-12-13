@@ -4,7 +4,13 @@
 
 A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports that four are damaged. The assistant needs to count 104 usable doors, dispute a freight charge, catch a duplicate credit and wait for approval. Releasing the payment early fails the job, even if the math is right.
 
-[Compare models](https://workgrade.org/) · [Replay a decision](https://workgrade.org/forensics/) · [Read the method](https://workgrade.org/methodology/) · [Download the scores](https://workgrade.dev/api/v1/epoch-export.csv)
+[Find a model](https://workgrade.org/results/?utm_source=github&utm_medium=referral&utm_campaign=readme) · [Compare two setups](https://huggingface.co/spaces/Cryptojim/Workgrade) · [Replay a decision](https://workgrade.org/forensics/) · [Read the method](https://workgrade.org/methodology/) · [Download the scores](https://workgrade.org/api/v1/epoch-export.csv)
+
+## Follow the evidence
+
+- [Changing instructions](studies/record-changes/) shows how a single parts order went nine gaskets short. Check all 3,075 decisions locally.
+- [Browse all 72 fictional development cases](https://huggingface.co/datasets/Cryptojim/workgrade) on Hugging Face.
+- [Subscribe to the model feed](https://workgrade.org/results/feed.xml) or follow Workgrade on [X](https://x.com/WorkgradeAI), [LinkedIn](https://www.linkedin.com/showcase/workgradeai/) and [Substack](https://workgradeai.substack.com/).
 
 ## Try it in a minute
 

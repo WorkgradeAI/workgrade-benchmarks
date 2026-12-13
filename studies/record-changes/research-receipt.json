@@ -1,0 +1,11 @@
+{
+  "payload": {
+    "schema_version": "workgrade-research-receipt/v1",
+    "public_key_fingerprint_sha256": "d6e0a11b5a27bf0a3cad3b8fddf4ca3724785b528f224804ec0d88aa4a1105d0",
+    "study_sha256": "59074911d702286c33230977a3bf5c3c958a6ebc88eb5381af7c6aa88dc014ef",
+    "expansion_sha256": "eb7eb415aaf34b30c6d2d9b31d93f59cde86ba939df2f6db3fd5968f5f5ee353",
+    "pilot_receipt_sha256": "8d9d1a8830e81b1c560feadac8911e586311f9995a1ec4088f980d59d0ed2dc4"
+  },
+  "signing_algorithm": "Ed25519",
+  "signature_base64": "DlWAW7EFDlWXKyLwv48enxvY8T9/IOMaqs2F7Ha5dk2X6rExRZQlVsUynl+BbCcGzn3ZScX+3FFE+uA1NGcxDw=="
+}
