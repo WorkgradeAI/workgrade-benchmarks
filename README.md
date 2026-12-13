@@ -11,6 +11,7 @@ A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports
 - [When the records change](reports/2026-12/), our December technical report, compares 435 decisions one by one. Reversing the records changed the total by one correct answer. It changed which jobs passed on 23 occasions.
 - [Changing instructions](studies/record-changes/) shows how a single parts order went nine gaskets short. Check all 3,075 decisions locally or [browse the grades](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes).
 - [Try the five original text prompts in LM Evaluation Harness](integrations/lm-eval/) to score a model on 75 decisions or verify every published grade.
+- [Check the five prompts with verifiers v1](integrations/prime/) using a local runtime, the public data or a verified offline copy.
 - [Run the five changing-instructions tasks in Harbor](integrations/harbor/) to test an agent that can read files and use a terminal.
 - [Browse all 72 fictional development cases](https://huggingface.co/datasets/Cryptojim/workgrade) on Hugging Face.
 - [Subscribe to the model feed](https://workgrade.org/results/feed.xml) or follow Workgrade on [X](https://x.com/WorkgradeAI), [LinkedIn](https://www.linkedin.com/showcase/workgradeai/) and [Substack](https://workgradeai.substack.com/).

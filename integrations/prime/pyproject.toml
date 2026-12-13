@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "workgrade-record-changes"
+version = "1.0.0"
+description = "Workgrade tests whether a model uses the right approval, quantity and action across 15 simulated jobs and five versions of their records."
+authors = [{ name = "Workgrade by Utlyze" }]
+requires-python = ">=3.11,<3.15"
+license = "MIT"
+license-files = ["licenses/LICENSE"]
+readme = "README.md"
+keywords = ["workgrade", "benchmark", "evaluation", "instruction-following", "structured-output"]
+dependencies = ["verifiers>=0.5.1,<0.6"]
+
+[project.urls]
+Homepage = "https://workgrade.org/research/"
+Source = "https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/integrations/prime"
+Report = "https://github.com/WorkgradeAI/workgrade-benchmarks/tree/report-2026-12-v1.0/reports/2026-12"
+Dataset = "https://huggingface.co/datasets/Cryptojim/workgrade-record-changes/viewer/prompts/test"
+Issues = "https://github.com/WorkgradeAI/workgrade-benchmarks/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/workgrade_record_changes"]
