@@ -4,6 +4,8 @@
 
 Should a model release a payment after calculating the right amount? The [example notebook](workgrade-wave1.ipynb) works through a disputed invoice, checks the owner approval requirement, recreates 23 published averages and charts the 11 configurations tested with and without tools. It uses previously published scores and makes no model calls.
 
+The invoice has two useful amounts. The [case](../../suites-public/workgrade-finance-v1.json) checks $17,316 after retainage and before prior credits. The [payment incident](../../results/incidents.json) counts the one valid $1,110 credit, leaving $16,206 for the owner to approve. Both replies from the local Qwen3.8 27B setup reached that amount. The reply without the tools missed the approval and scored 49/100. The reply with the tools put payment on hold and scored 90.13/100.
+
 ## Reproduce the three Wave 1 CSV files
 
 From the repository root, use Node.js 22 or newer and Python 3.10 or newer. The exporter uses the standard library. Choose an output directory that does not already exist.
