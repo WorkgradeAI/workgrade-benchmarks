@@ -10,6 +10,8 @@ The GPT-5.6 Luna setup at high effort got 14/15, 15/15 and 15/15 on three submis
 
 [Inspect the order and answer](https://workgrade.org/research/?test=repeat&industry=manufacturing_logistics&model=gpt-5.6-luna&slot=history&utm_source=github&utm_medium=referral&utm_campaign=record_changes#order) · [See the model record](https://workgrade.org/results/?study=records&utm_source=github&utm_medium=referral&utm_campaign=record_changes#model-gpt-5.6-luna)
 
+[Test a text model with LM Evaluation Harness](../../integrations/lm-eval/) or [try a file-based agent in Harbor](../../integrations/harbor/). Both versions have the same 15 jobs in five conditions.
+
 ## What the study counted
 
 We tested 30 model configurations. Each prompt bundled 15 fictional work orders. To pass one order, the model had to select the correct record, calculate the amount and take the right action. A missing or withdrawn approval can require the model to ask for help.
