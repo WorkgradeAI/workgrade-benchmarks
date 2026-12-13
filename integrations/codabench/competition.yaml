@@ -1,0 +1,74 @@
+version: 2
+competition_type: benchmark
+title: Workgrade | Changing instructions
+description: Can an AI follow the current approval, calculate the right amount and choose what to do? Check 15 simulated jobs under five versions of the records. Open practice by Utlyze.
+image: logo.png
+terms: pages/participation.md
+docker_image: python:3.12-slim-bookworm
+registration_auto_approve: true
+make_programs_available: true
+enable_detailed_results: true
+show_detailed_results_in_submission_panel: true
+show_detailed_results_in_leaderboard: true
+tags:
+  Machine Learning Domain:
+    - Generative AI
+    - LLM
+    - NLP
+pages:
+  - title: Overview
+    file: pages/overview.md
+  - title: Try it
+    file: pages/try.md
+  - title: Scoring
+    file: pages/scoring.md
+  - title: Sources
+    file: pages/sources.md
+tasks:
+  - index: 0
+    name: Fifteen jobs with changing records
+    description: Select an effective record, work out the amount and choose the action for each job.
+    reference_data: reference_data/
+    scoring_program: scoring_program/
+phases:
+  - index: 0
+    name: Open practice
+    description: Five complete text replies per run. Results are self-reported, and the answer keys are public.
+    start: '2026-12-13 00:00:00'
+    tasks: [0]
+    execution_time_limit: 120
+    accepts_only_result_submissions: true
+    starting_kit: starting_kit/
+    public_data: public_data/
+solutions:
+  - index: 0
+    name: Example for testing the scorer
+    description: Illustrative replies only. The first four prompts are correct. One prompt returns an empty object.
+    tasks: [0]
+    path: solution/
+fact_sheet:
+  model:
+    key: model
+    type: text
+    title: Model name and version, or practice example
+    selection: ''
+    is_required: 'true'
+    is_on_leaderboard: 'true'
+  setup:
+    key: setup
+    type: text
+    title: Effort, tool access, output limit and any changes to the prompt
+    selection: ''
+    is_required: 'true'
+    is_on_leaderboard: 'true'
+leaderboards:
+  - title: Open practice · participant reports
+    key: main
+    submission_rule: Add_And_Delete_Multiple
+    columns:
+      - {title: 'Correct / 75', key: correct, index: 0, sorting: desc, precision: 0}
+      - {title: 'One record / 15', key: single, index: 1, sorting: desc, precision: 0}
+      - {title: 'History / 15', key: history, index: 2, sorting: desc, precision: 0}
+      - {title: 'Reversed / 15', key: reverse, index: 3, sorting: desc, precision: 0}
+      - {title: 'Date changed / 15', key: update, index: 4, sorting: desc, precision: 0}
+      - {title: 'Exceptions / 15', key: exceptions, index: 5, sorting: desc, precision: 0}
