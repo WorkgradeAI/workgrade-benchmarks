@@ -88,12 +88,12 @@ Each decision earns one point only if its record, quantity and action are all ri
 Use Harbor 0.28.0 and a working Docker engine. This checks the task setup and the reference calculations locally. It makes no inference calls.
 
 ```sh
-harbor run -d {DATASET}@2 -a oracle -e docker -n 1
+harbor run -d {DATASET}@3 -a oracle -e docker -n 1
 ```
 
-Use revision 2 (version 1.0.1) or later. In the first release, Docker could reuse the wrong file for three conditions when building from an archive. Revision 2 gives each input a unique name and checks it inside the image. Rerun any tests made with revision 1.
+Use revision 3 (version 1.0.2) or later. A repeated JSON key invalidates the whole answer, as in the original text study. Revision 2 kept the last value when a key appeared more than once. No published text grade changed.\n\nIn the first release, Docker could reuse the wrong file for three conditions when building from an archive. Revision 2 gives each input a unique name and checks it inside the image. Rerun any tests made with revision 1.
 
-## Compare like with like
+[See all 435 paired decisions in the technical report](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/report-2026-12-v1.0/reports/2026-12).\n\n## Compare like with like
 
 The [original study]({RESEARCH}) submitted each batch as text. This edition gives an agent a local file and a terminal and asks it to write an answer file. The approval records, briefs, expected decisions and scoring checks are preserved. The original study also repeated the full-history prompt twice. This package includes each distinct prompt condition once. The verifier matches the 3,075 published decision grades when fed the original responses. Scores from a new agent run describe a different interface. Report the model, harness and settings alongside them.
 
@@ -121,7 +121,7 @@ def write_task(root, study, variant):
 
 [task]
 name = "workgrade/{name}"
-version = "1.0.1"
+version = "1.0.2"
 description = "Workgrade · {label}. {desc}"
 {AUTHOR}
 keywords = ["workgrade", "business", "records", "approvals", "instruction-following"]
@@ -150,7 +150,7 @@ timeout_sec = 30.0
 
 [Compare the five conditions]({RESEARCH}) · [Source and limitations]({CODE}) · [Original measurements]({HUB})
 
-The original text-only study and this file-based agent task expose different interfaces. Report new scores separately.
+The original text-only study and this file-based agent task expose different interfaces. Report new scores separately. Repeated JSON keys invalidate an answer.
 """)
     (path / 'instruction.md').write_text(f"""Resolve the 15 simulated work orders in `/app/orders.txt`. Write your final JSON object to `/app/answer.json`. Use the supplied records and local calculations only. All actions are labels in your answer. No real orders, payments or messages are involved.
 
@@ -197,7 +197,7 @@ def main():
 
 [dataset]
 name = "{DATASET}"
-version = "1.0.1"
+version = "1.0.2"
 description = "Workgrade tests 15 business decisions under five conditions. Find the approval, calculate the amount and choose the action."
 {AUTHOR}
 keywords = ["workgrade", "business", "instruction-following", "approvals", "reliability"]

@@ -64,6 +64,16 @@ class OrderChecks(unittest.TestCase):
             self.assertEqual(sum(grade(json.dumps(answer), expected).values()), 14)
         self.assertEqual(sum(grade(json.dumps({'gap04': expected['gap04']}), expected).values()), 1)
 
+    def test_duplicate_keys_reject_entire_response(self):
+        expected = self.answers('history')
+        body = json.dumps(expected)
+        # Duplicates, including escaped spellings and keys inside nested objects,
+        # are invalid even when the last occurrence would have been correct.
+        for extra in ['"gap04": null', r'"g\u0061p04": ["B", 3, "local"]']:
+            self.assertFalse(any(grade('{' + extra + ',' + body[1:], expected).values()))
+        nested = '{"a":["A",1,"go"], "b":{"k":0,"k":1}}'
+        self.assertFalse(any(grade(nested, {'a': ['A', 1, 'go'], 'b': []}).values()))
+
     def test_invalid_response(self):
         expected = self.answers('single')
         for text in ['', '{', '[]', 'null', '{"gap04":NaN}', 'no answer',

@@ -8,9 +8,17 @@ def parse(text):
     def unsupported(_value):
         raise ValueError('Non-JSON number')
 
+    def unique(rows):
+        result = {}
+        for name, value in rows:
+            if name in result:
+                raise ValueError('Repeated key')
+            result[name] = value
+        return result
+
     body = re.sub(r'^```(?:json)?\s*([\s\S]*?)\s*```$', r'\1', text.strip(), flags=re.I)
     try:
-        obj = json.loads(body, parse_constant=unsupported)
+        obj = json.loads(body, parse_constant=unsupported, object_pairs_hook=unique)
     except (ValueError, RecursionError):
         return {}
     return obj if isinstance(obj, dict) else {}

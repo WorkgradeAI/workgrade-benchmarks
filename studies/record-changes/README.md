@@ -48,6 +48,18 @@ Utlyze maintains Workgrade and develops ofONE, which appears in separate retriev
 
 The [December technical report](../../reports/2026-12/) shows each of the 435 pairs. From the repository root, run `node studies/record-changes/pairs.mjs`. This checks the signed snapshot, matches the same setup and job across prompts and counts each change in either direction.
 
+## Run the five original text prompts
+
+Export the five distinct prompts and their answer keys to a new file. From the repository root, run
+
+```sh
+node studies/record-changes/prompts.mjs prompts.jsonl
+```
+
+Give the model only the `prompt` field in a fresh session without tools. Keep `expected_json` for grading. You can verify the exact UTF-8 text with `prompt_sha256`. To score an answer, import `grade` from [the Python verifier](../../integrations/harbor/verify.py) and pass it the model text and the decoded answer key. The function returns one boolean for each of the 15 jobs. An unknown job ID, duplicate JSON key or invalid JSON loses the entire batch.
+
+A single pass covers 75 decisions across 15 recurring jobs. The original protocol included two extra calls using the full-history prompt. Compare those calls separately. Count a missing call as missing, without a grade. Report the model version, effort, tool access, output limit and per-condition scores.
+
 ## Try the file-based version
 
 [Run five conditions with Harbor](../../integrations/harbor/). An agent reads the brief and records from a local file and writes its decisions to disk. That interface differs from the original text prompts, so report new results separately.
