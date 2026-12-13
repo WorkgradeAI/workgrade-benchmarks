@@ -43,3 +43,13 @@ The [study snapshot](context-study.json) and [signed receipt](research-receipt.j
 The source also contains a separate retrieval pilot. We excluded that pilot from the table. The receipt covers two additional files from the retrieval study. The checker here verifies the changing-instructions study only. The [research page](https://workgrade.org/research/#evidence) links to the complete verification materials.
 
 Utlyze maintains Workgrade and develops ofONE, which appears in separate retrieval experiments. These changing-instructions calls used text only. Cite Workgrade Benchmarks (workgrade.org), changing-instructions study, December 2026.
+
+## Export the grades
+
+Use a new directory to build two JSON Lines files from the same signed snapshot. The exporter runs the offline checker before writing the tables.
+
+```sh
+node --require ./harness/deny-network.cjs studies/record-changes/tables.mjs workgrade-data
+```
+
+Each row of `calls.jsonl` describes one planned setup and condition. The five missing responses have null scores and zero graded decisions. The 3,075 rows of `decisions.jsonl` show which record, quantity and action checks passed for each returned work order. Join the files on `setup` and `condition`. The model identifiers refer to requested configurations. The repeated prompts have the same SHA-256 digest.
