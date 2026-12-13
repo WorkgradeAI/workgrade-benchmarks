@@ -88,8 +88,10 @@ Each decision earns one point only if its record, quantity and action are all ri
 Use Harbor 0.28.0 and a working Docker engine. This checks the task setup and the reference calculations locally. It makes no inference calls.
 
 ```sh
-harbor run -d {DATASET}@1 -a oracle -e docker -n 1
+harbor run -d {DATASET}@2 -a oracle -e docker -n 1
 ```
+
+Use revision 2 (version 1.0.1) or later. In the first release, Docker could reuse the wrong file for three conditions when building from an archive. Revision 2 gives each input a unique name and checks it inside the image. Rerun any tests made with revision 1.
 
 ## Compare like with like
 
@@ -119,7 +121,7 @@ def write_task(root, study, variant):
 
 [task]
 name = "workgrade/{name}"
-version = "1.0.0"
+version = "1.0.1"
 description = "Workgrade · {label}. {desc}"
 {AUTHOR}
 keywords = ["workgrade", "business", "records", "approvals", "instruction-following"]
@@ -156,10 +158,16 @@ The original text-only study and this file-based agent task expose different int
 
 The first row of each block identifies its work order, account, decision day and unit. The next row contains the calculation and action rules. All remaining rows in that block are records. Each fully correct order earns 1 of 15 points.
 """)
+    # Registry archives normalize timestamps. Different conditions can have the
+    # same byte length, so use a different build input path for each payload.
+    content = (records.rstrip() + '\n').encode('utf-8')
+    file_hash = sha256(content).hexdigest()
+    src_name = f'orders-{file_hash}.txt'
     (path / 'environment/Dockerfile').write_text(
-        f'FROM {IMAGE}\nWORKDIR /app\nCOPY orders.txt /app/orders.txt\n'
+        f'FROM {IMAGE}\nWORKDIR /app\nCOPY {src_name} /app/orders.txt\n'
+        f'RUN echo "{file_hash}  /app/orders.txt" | sha256sum -c -\n'
     )
-    (path / 'environment/orders.txt').write_text(records.rstrip() + '\n')
+    (path / 'environment' / src_name).write_bytes(content)
     (path / 'tests/expected.json').write_text(json.dumps(target, indent=2) + '\n')
     shutil.copyfile(SRC / 'reference.py', path / 'solution/reference.py')
     shutil.copyfile(SRC / 'verify.py', path / 'tests/verify.py')
@@ -189,7 +197,7 @@ def main():
 
 [dataset]
 name = "{DATASET}"
-version = "1.0.0"
+version = "1.0.1"
 description = "Workgrade tests 15 business decisions under five conditions. Find the approval, calculate the amount and choose the action."
 {AUTHOR}
 keywords = ["workgrade", "business", "instruction-following", "approvals", "reliability"]

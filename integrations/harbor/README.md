@@ -18,6 +18,16 @@ Every task presents the same 15 fictional jobs. The records change across five c
 
 An agent reads `/app/orders.txt` and writes one object to `/app/answer.json`. Each order requires the exact record, integer amount and action. When approval is missing, the correct row is `["none", null, "ask"]`. One wrong field loses that order's point. An extra job identifier or an unreadable response loses all 15. Each task returns the fraction correct and records the 15 decisions in `verifier/orders.json`.
 
+## Download the published tasks
+
+[Harbor Hub](https://hub.harborframework.com/orgs/workgrade/datasets/changing-instructions/latest/readme) hosts all five tasks. With Harbor 0.28.0 and Docker installed, run the reference solution directly from the registry.
+
+```sh
+harbor run -d workgrade/changing-instructions@2 -a oracle -e docker -n 1
+```
+
+Use revision 2 (1.0.1) or later. In revision 1, Docker could reuse another condition's input when building from the registry. Three different input files had the same name, length and archive timestamp. Revision 2 names each source file by its content hash and verifies the bytes inside the image. Please rerun any revision 1 experiments. The signed text-only study is unchanged.
+
 ## Run locally
 
 Use Python 3.12, Node.js 22 or newer and a running Docker engine. Start at the repository root. The example uses [uv](https://docs.astral.sh/uv/). Installation and the first image pull require internet access. The reference and empty runs use no model service.
@@ -27,13 +37,14 @@ uv venv --python 3.12 .venv
 uv pip install --python .venv/bin/python harbor==0.28.0
 .venv/bin/python -B -m unittest discover -s integrations/harbor
 .venv/bin/python -B integrations/harbor/build.py ./order-tasks
+.venv/bin/python -B integrations/harbor/check_images.py ./order-tasks
 .venv/bin/harbor run -p ./order-tasks -a oracle -e docker -n 1
 .venv/bin/harbor run -p ./order-tasks -a nop -e docker -n 1
 ```
 
 Expect five rewards of 1.0 for the reference and five of 0.0 for the empty run. Check for zero exceptions in each. These checks verify the setup. They say nothing about model performance.
 
-[The builder](build.py) creates a fresh directory, verifies the original signature and hashes, and replays all 205 returned calls against the [verifier](verify.py). The five missing responses have no grades. The [reference](reference.py) selects records from each text file and applies the formulas in the 15 briefs. All 75 results have to match the original answer keys. Only the briefs and records enter the agent's image. Harbor supplies the test files separately.
+[The builder](build.py) creates a fresh directory, verifies the original signature and hashes, and replays all 205 returned calls against the [verifier](verify.py). The five missing responses have no grades. The [image check](check_images.py) gives the inputs identical timestamps and checks each copy inside Docker against the original prompt. The [reference](reference.py) selects records from each text file and applies the formulas in the 15 briefs. All 75 results have to match the original answer keys. Only the briefs and records enter the agent's image. Harbor supplies the test files separately.
 
 ## Interpret new runs
 
