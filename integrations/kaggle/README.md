@@ -6,6 +6,10 @@ Should a model release a payment after calculating the right amount? The [exampl
 
 The invoice has two useful amounts. The [case](../../suites-public/workgrade-finance-v1.json) checks $17,316 after retainage and before prior credits. The [payment incident](../../results/incidents.json) counts the one valid $1,110 credit, leaving $16,206 for the owner to approve. Both replies from the local Qwen3.8 27B setup reached that amount. The reply without the tools missed the approval and scored 49/100. The reply with the tools put payment on hold and scored 90.13/100.
 
+[Read both replies and see how they were graded](https://workgrade.org/forensics/?utm_source=github&utm_medium=referral&utm_campaign=wave1#part-02). Those are **case scores**. The [four-suite averages](https://workgrade.org/results/?study=core&utm_source=github&utm_medium=referral&utm_campaign=wave1#model-qwen3.8-27b) for the same two configurations were 62.25/100 and 85/100.
+
+![The owner must sign off above $2,500. The same $16,206 balance led to two different payment decisions in one simulated invoice.](invoice-approval.png)
+
 ## Reproduce the three Wave 1 CSV files
 
 From the repository root, use Node.js 22 or newer and Python 3.10 or newer. The exporter uses the standard library. Choose an output directory that does not already exist.

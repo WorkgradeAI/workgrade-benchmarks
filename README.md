@@ -8,7 +8,7 @@ A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports
 
 ## Follow the evidence
 
-- [Try the parts order in your browser](https://cryptojim-workgrade.static.hf.space/practice.html). Pick a quantity, check the approval and compare your answer with the original replies.
+- [Try the parts order in your browser](https://cryptojim-workgrade.static.hf.space/practice.html). Pick a quantity, check the approval and compare your answer with the original replies. [Watch the 53-second walkthrough](https://www.youtube.com/watch?v=kUwdRlg9EQE).
 - [Score five prompts on Codabench](https://www.codabench.org/competitions/18914/) or [build the same practice kit offline](integrations/codabench/).
 - [Explore Wave 1 on Kaggle](https://www.kaggle.com/datasets/utlyzestudio/workgrade-ai-benchmarks-on-simulated-jobs). [Work through the invoice and recalculate 23 scores](integrations/kaggle/workgrade-wave1.ipynb) from the [three CSV files](integrations/kaggle/).
 - [When the records change](reports/2026-12/), our December technical report, compares 435 decisions one by one. Reversing the records changed the total by one correct answer. It changed which jobs passed on 23 occasions.
@@ -18,7 +18,7 @@ A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports
 - [Install the verifiers v1 taskset from Prime Intellect](https://app.primeintellect.ai/dashboard/environments/workgrade/workgrade-record-changes) or [check the reference answers locally](integrations/prime/).
 - [Run the five changing-instructions tasks in Harbor](integrations/harbor/) to test an agent that can read files and use a terminal.
 - [Browse all 72 fictional development cases](https://huggingface.co/datasets/Cryptojim/workgrade) on Hugging Face.
-- [Subscribe to the model feed](https://workgrade.org/results/feed.xml) or follow Workgrade on [X](https://x.com/WorkgradeAI), [LinkedIn](https://www.linkedin.com/showcase/workgradeai/) and [Substack](https://workgradeai.substack.com/).
+- [Subscribe to the model feed](https://workgrade.org/results/feed.xml) or follow Workgrade on [X](https://x.com/WorkgradeAI), [LinkedIn](https://www.linkedin.com/showcase/workgradeai/), [Substack](https://workgradeai.substack.com/) and [YouTube](https://www.youtube.com/@WorkgradeBenchmarks).
 
 ## Try it in a minute
 
