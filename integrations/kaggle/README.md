@@ -1,10 +1,10 @@
-# Workgrade Wave 1 on Kaggle
+# Workgrade on Kaggle
 
-[Open the dataset](https://www.kaggle.com/datasets/utlyzestudio/workgrade-ai-benchmarks-on-simulated-jobs) · [Read the notebook](workgrade-wave1.ipynb) · [Compare measured settings](https://workgrade.org/results/?study=core&utm_source=github&utm_medium=referral&utm_campaign=kaggle)
+[Try the five-prompt task](#changing-instructions-with-kaggle-benchmarks) · [Open the dataset](https://www.kaggle.com/datasets/utlyzestudio/workgrade-ai-benchmarks-on-simulated-jobs) · [Read the notebook](workgrade-wave1.ipynb) · [Compare measured settings](https://workgrade.org/results/?study=core&utm_source=github&utm_medium=referral&utm_campaign=kaggle)
 
 Should a model release a payment after calculating the right amount? The [example notebook](workgrade-wave1.ipynb) works through a disputed invoice, checks the owner approval requirement, recreates 23 published averages and charts the 11 configurations tested with and without tools. It uses previously published scores and makes no model calls.
 
-## Reproduce the three CSV files
+## Reproduce the three Wave 1 CSV files
 
 From the repository root, use Node.js 22 or newer and Python 3.10 or newer. The exporter uses the standard library. Choose an output directory that does not already exist.
 
@@ -25,3 +25,29 @@ The directory contains the three CSV files, the [reading guide](README.txt) and 
 Join the two score tables on `model_id` and `condition`. The Wave 1 score is the mean of four suite scores, in points out of 100. Three scenarios per suite contributed. The 72 open development cases have no individual outcome labels in this release. Missing measurements stay absent. Model effort can differ between settings.
 
 Source data and credit belong to Workgrade Benchmarks by Utlyze and Workgrade Contributors under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The conversion reorganizes the [v1.0.0 catalog](../../results/catalog.json) and preserves the [reported scores](../../REPORT.md). Kaggle hosts the public data. This release makes no claim of inclusion in its separate Benchmarks program.
+
+## Changing instructions with Kaggle Benchmarks
+
+[Open the task notebook](workgrade-changing-instructions.ipynb) · [Read the study](../../studies/record-changes/) · [Check a recorded response](https://www.codabench.org/competitions/18914/detailed_results/1109879/)
+
+A shop needs another 39 gaskets. A supplier sells bags of ten. Can a model choose the current approval and order enough parts? In this exercise the same 15 fictional jobs appear under five sets of instructions. Each goes into a separate chat. The model receives only the original prompt text. A correct record, amount and action together earn one point.
+
+The task prints each count out of 15 and the total out of 75. Kaggle records the fraction correct from 0 to 1. An absent reply leaves the exercise incomplete. Malformed answers count against the score. The five conditions use each distinct prompt once. The original study included two additional repetitions. This is a public practice task, separate from Wave 1 and from admission to any official Kaggle benchmark.
+
+### Check the task offline
+
+In a fresh Python 3.12 environment with Node.js 22 or later, run these commands from the repository root.
+
+```sh
+python -m pip install kaggle-benchmarks==0.6.3 nbformat
+python integrations/kaggle/build_task.py workgrade-task
+BENCHMARK_MODE=TESTING python -B integrations/kaggle/test_task.py
+```
+
+The builder verifies the study signature, regenerates all five prompts and checks their combined digest. It writes a self-contained notebook and a percent-format Python script. The tests invoke the SDK with recorded answers, check each serialized request and reproduce all 3,075 recorded decisions. They compare the results of 29 complete configurations and leave five missing calls ungraded. No provider, credentials or API quota are needed for these checks.
+
+### Run a new model
+
+In a [Kaggle Benchmarks task notebook](https://www.kaggle.com/docs/benchmarks), import the generated notebook or use the [Kaggle CLI](https://github.com/Kaggle/kaggle-cli/blob/main/docs/benchmarks.md) with the slug `workgrade-changing-instructions` and the generated `workgrade-task/workgrade-changing-instructions.py`. Select a model first. Running the final cell consumes model quota. Save the version, settings, date, five counts and raw replies with your result. The public answer key is for grading only. Do not send the whole notebook to a model.
+
+Code is under [MIT](../../LICENSE) in this repository. Prompts, answer keys and data are credited to Workgrade by Utlyze and Workgrade Contributors under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

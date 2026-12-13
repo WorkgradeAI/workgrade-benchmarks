@@ -13,6 +13,7 @@ A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports
 - [Explore Wave 1 on Kaggle](https://www.kaggle.com/datasets/utlyzestudio/workgrade-ai-benchmarks-on-simulated-jobs). [Work through the invoice and recalculate 23 scores](integrations/kaggle/workgrade-wave1.ipynb) from the [three CSV files](integrations/kaggle/).
 - [When the records change](reports/2026-12/), our December technical report, compares 435 decisions one by one. Reversing the records changed the total by one correct answer. It changed which jobs passed on 23 occasions.
 - [Changing instructions](studies/record-changes/) shows how a single parts order went nine gaskets short. Check all 3,075 decisions locally or [browse the grades](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes).
+- [Run the same five prompts with the Kaggle Benchmarks SDK](integrations/kaggle/#changing-instructions-with-kaggle-benchmarks). Test the scoring offline or select a model in a task notebook.
 - [Try the five original text prompts in LM Evaluation Harness](integrations/lm-eval/) to score a model on 75 decisions or verify every published grade.
 - [Install the verifiers v1 taskset from Prime Intellect](https://app.primeintellect.ai/dashboard/environments/workgrade/workgrade-record-changes) or [check the reference answers locally](integrations/prime/).
 - [Run the five changing-instructions tasks in Harbor](integrations/harbor/) to test an agent that can read files and use a terminal.
