@@ -44,6 +44,10 @@ The source also contains a separate retrieval pilot. We excluded that pilot from
 
 Utlyze maintains Workgrade and develops ofONE, which appears in separate retrieval experiments. These changing-instructions calls used text only. Cite Workgrade Benchmarks (workgrade.org), changing-instructions study, December 2026.
 
+## Compare the same jobs in two orders
+
+The [December technical report](../../reports/2026-12/) shows each of the 435 pairs. From the repository root, run `node studies/record-changes/pairs.mjs`. This checks the signed snapshot, matches the same setup and job across prompts and counts each change in either direction.
+
 ## Try the file-based version
 
 [Run five conditions with Harbor](../../integrations/harbor/). An agent reads the brief and records from a local file and writes its decisions to disk. That interface differs from the original text prompts, so report new results separately.

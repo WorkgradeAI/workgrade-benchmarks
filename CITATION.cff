@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the Workgrade report for the measurements and name the study and settings you used."
+title: Workgrade Benchmarks
+type: software
+authors:
+  - name: Workgrade Benchmarks by Utlyze
+repository-code: "https://github.com/WorkgradeAI/workgrade-benchmarks"
+url: "https://workgrade.org/"
+preferred-citation:
+  type: report
+  title: When the records change
+  authors:
+    - name: Workgrade Benchmarks by Utlyze
+  institution:
+    name: Utlyze
+  year: 2026
+  month: 12
+  date-released: "2026-12-13"
+  version: "1.0"
+  pages: 5
+  url: "https://github.com/WorkgradeAI/workgrade-benchmarks/tree/report-2026-12-v1.0/reports/2026-12"

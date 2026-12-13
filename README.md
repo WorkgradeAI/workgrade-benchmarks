@@ -8,6 +8,7 @@ A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports
 
 ## Follow the evidence
 
+- [When the records change](reports/2026-12/), our December technical report, compares 435 decisions one by one. Reversing the records changed the total by one correct answer. It changed which jobs passed on 23 occasions.
 - [Changing instructions](studies/record-changes/) shows how a single parts order went nine gaskets short. Check all 3,075 decisions locally or [browse the grades](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes).
 - [Run the five changing-instructions tasks in Harbor](integrations/harbor/) to test an agent that can read files and use a terminal.
 - [Browse all 72 fictional development cases](https://huggingface.co/datasets/Cryptojim/workgrade) on Hugging Face.
