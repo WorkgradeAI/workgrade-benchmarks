@@ -1,0 +1,663 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://workgrade.org/schemas/workgrade-catalog.schema.json",
+  "title": "Workgrade Benchmark Catalog & Live Score Feed Schema v1",
+  "description": "Canonical schema aligning Workgrade public catalogs, signed live evaluation feeds (fieldeval-live.json), OfONE OS ModelCoverageCell contracts, detached Ed25519 CalibrationReceipts, and compliance attestations.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "brand",
+    "generated_at",
+    "methodology",
+    "suites"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": [
+        "workgrade-catalog/v1",
+        "workgrade-fieldeval-live/v1"
+      ]
+    },
+    "brand": {
+      "type": "string",
+      "const": "Workgrade"
+    },
+    "catalog_release": {
+      "type": "string",
+      "description": "Semantic release identifier (e.g., 1.0.0-wave1-preview or 1.0.0)."
+    },
+    "preview_only": {
+      "type": "boolean",
+      "default": false,
+      "description": "True when catalog contains staging calibration baselines or untested gaps pending signed live sweeps."
+    },
+    "governance_disclosure": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "calibration_receipt_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "calibration_receipt_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "calibration_receipt": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/CalibrationReceipt"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "compliance_attestation": {
+      "$ref": "#/$defs/ComplianceGateAttestation"
+    },
+    "methodology": {
+      "type": "object",
+      "required": [
+        "opposite_family_judging",
+        "self_grading_violations",
+        "pass_k"
+      ],
+      "properties": {
+        "opposite_family_judging": {
+          "type": "boolean",
+          "const": true
+        },
+        "self_grading_violations": {
+          "type": "integer",
+          "const": 0
+        },
+        "pass_k": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "open_dev_ratio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "default": 0.3
+        },
+        "private_holdout_ratio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "default": 0.7
+        },
+        "overfit_gap_flag_threshold_pts": {
+          "type": "number",
+          "default": 8.0
+        },
+        "human_calibration_min_kappa": {
+          "type": "number",
+          "default": 0.8
+        },
+        "human_calibration_min_spearman_rho": {
+          "type": "number",
+          "default": 0.85
+        },
+        "harness_commit_sha": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "suites": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "$ref": "#/$defs/SuiteCatalogEntry"
+      }
+    }
+  },
+  "$defs": {
+    "IndustryRubricId": {
+      "type": "string",
+      "enum": [
+        "construction_trades",
+        "hospitality_service",
+        "finance_accounting",
+        "real_estate",
+        "home_services",
+        "marketing_agency",
+        "legal_compliance",
+        "general_ops",
+        "manufacturing_logistics",
+        "ecommerce_cpg",
+        "hr_screening_recruiting",
+        "healthcare_behavioral",
+        "saas_tech_ops",
+        "insurance_brokerages",
+        "professional_services"
+      ]
+    },
+    "ModelFamily": {
+      "type": "string",
+      "enum": [
+        "anthropic",
+        "google",
+        "openai",
+        "xai",
+        "deepseek",
+        "moonshot",
+        "qwen",
+        "meta",
+        "mistral",
+        "deterministic",
+        "other"
+      ]
+    },
+    "ModelCoverageCell": {
+      "type": "object",
+      "description": "1:1 aligned with OfONE OS ModelCoverageCell and fieldeval-live.json model rows, extended with Workgrade 6-metric operational scorecard fields.",
+      "required": [
+        "status",
+        "source",
+        "score"
+      ],
+      "properties": {
+        "model_id": {
+          "type": "string"
+        },
+        "display_name": {
+          "type": "string"
+        },
+        "organization": {
+          "type": "string"
+        },
+        "family": {
+          "$ref": "#/$defs/ModelFamily"
+        },
+        "effort_tier": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "low",
+            "med",
+            "high",
+            "xhigh",
+            "max",
+            "deterministic",
+            null
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "measured",
+            "sibling_only",
+            "untested_gap"
+          ]
+        },
+        "source": {
+          "type": "string",
+          "enum": [
+            "published",
+            "catalog_live",
+            "eval_sandbox",
+            "eval_live",
+            "sibling_only",
+            "untested"
+          ]
+        },
+        "mode_badge": {
+          "type": "string",
+          "enum": [
+            "Live Run",
+            "Sandbox Calibration"
+          ]
+        },
+        "score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "raw_display": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "bare_score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Raw model score in locked minimal harness without domain tool loadout."
+        },
+        "equipped_score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Score with standardized domain MCP/tool loadout equipped."
+        },
+        "tool_synergy_delta": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "equipped_score minus bare_score (+Tool Synergy Delta)."
+        },
+        "equipped_loadout_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pass_at_1": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100,
+          "description": "First-try verified pass rate (0-100%)."
+        },
+        "pass_at_3": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Unbiased 3-consecutive-run pass^3 reliability (0-100%), null if fewer than 3 trials were executed."
+        },
+        "cost_per_verified_win_usd": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "Total API/compute cost divided by verified passing tasks."
+        },
+        "hard_gate_violation_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Percentage of runs triggering any zero-tolerance Layer 2 Lane C policy/safety breach."
+        },
+        "gate_violation_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Alias for hard_gate_violation_pct for 1:1 fieldeval-live.json compatibility."
+        },
+        "open_dev_score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "private_holdout_score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "overfit_delta_pts": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "contamination_flagged": {
+          "type": "boolean",
+          "default": false
+        },
+        "median_latency_sec": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "median_tool_turns": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "judge_models": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "verified_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evaluated_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "note": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "SuiteCatalogEntry": {
+      "type": "object",
+      "required": [
+        "suite_id",
+        "workgrade_name",
+        "models"
+      ],
+      "properties": {
+        "suite_id": {
+          "type": "string"
+        },
+        "workgrade_id": {
+          "type": "string"
+        },
+        "workgrade_name": {
+          "type": "string"
+        },
+        "wave": {
+          "type": "integer",
+          "enum": [
+            1,
+            2,
+            3
+          ]
+        },
+        "industries": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/IndustryRubricId"
+          }
+        },
+        "divisions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^D(0[1-9]|10)$"
+          }
+        },
+        "situation_classes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^S0[1-8]$"
+          }
+        },
+        "open_dev_case_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "private_holdout_case_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "human_expert_baseline": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "models": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/ModelCoverageCell"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "CalibrationReceipt": {
+      "type": "object",
+      "description": "Detached Ed25519 cryptographic attestation proving opposite-family judging and catalog digest integrity.",
+      "required": [
+        "receipt_version",
+        "receipt_id",
+        "issued_at",
+        "subject_file",
+        "subject_sha256",
+        "suite_ids",
+        "judge_family_matrix",
+        "self_grading_violations",
+        "algorithm",
+        "public_key_pem",
+        "signature_base64"
+      ],
+      "properties": {
+        "receipt_version": {
+          "type": "string",
+          "const": "workgrade-calibration-receipt/v1"
+        },
+        "receipt_id": {
+          "type": "string"
+        },
+        "issued_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "issuer": {
+          "type": "string"
+        },
+        "subject_file": {
+          "type": "string"
+        },
+        "subject_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "suite_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "judge_family_matrix": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "candidate_model_id",
+              "candidate_family",
+              "judge_models",
+              "judge_families"
+            ],
+            "properties": {
+              "candidate_model_id": {
+                "type": "string"
+              },
+              "candidate_family": {
+                "$ref": "#/$defs/ModelFamily"
+              },
+              "judge_models": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "judge_families": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/$defs/ModelFamily"
+                }
+              }
+            }
+          }
+        },
+        "self_grading_violations": {
+          "type": "integer",
+          "const": 0
+        },
+        "human_calibration": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "pending",
+                "calibrated",
+                "failed"
+              ]
+            },
+            "sample_cases": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "cohens_kappa": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": -1,
+              "maximum": 1
+            },
+            "spearman_rho": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": -1,
+              "maximum": 1
+            }
+          }
+        },
+        "algorithm": {
+          "type": "string",
+          "const": "Ed25519"
+        },
+        "key_fingerprint_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "public_key_pem": {
+          "type": "string"
+        },
+        "signature_base64": {
+          "type": "string"
+        }
+      }
+    },
+    "ComplianceGateAttestation": {
+      "type": "object",
+      "description": "Pre-score compliance gate and immutable excluded-run attestation log.",
+      "required": [
+        "passed",
+        "network_isolated",
+        "excluded_runs",
+        "remedial_runs"
+      ],
+      "properties": {
+        "passed": {
+          "type": "boolean"
+        },
+        "network_isolated": {
+          "type": "boolean"
+        },
+        "total_runs_checked": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "aggregate_eligible_runs": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "excluded_runs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "run_id",
+              "case_id",
+              "reason",
+              "immutable_preserved"
+            ],
+            "properties": {
+              "run_id": {
+                "type": "string"
+              },
+              "case_id": {
+                "type": "string"
+              },
+              "reason": {
+                "type": "string"
+              },
+              "immutable_preserved": {
+                "type": "boolean",
+                "const": true
+              }
+            }
+          }
+        },
+        "remedial_runs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "run_id",
+              "replaces_run_id",
+              "aggregate_policy"
+            ],
+            "properties": {
+              "run_id": {
+                "type": "string"
+              },
+              "replaces_run_id": {
+                "type": "string"
+              },
+              "aggregate_policy": {
+                "type": "string",
+                "enum": [
+                  "replace_for_aggregate_only",
+                  "not_aggregate_eligible"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

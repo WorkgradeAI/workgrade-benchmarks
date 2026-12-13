@@ -1,0 +1,209 @@
+{
+  "schema_version": "workgrade-calibration-receipt/v1",
+  "catalog_sha256": "7bedaa7a4d309fc3545ec3c621228322f5e611e1893ea8a2b15fbc6a636d854b",
+  "incidents_sha256": "4626f7c21b200c14adb4300c93f84a8ff2f766df38d98d57e10ea3b9aa09499c",
+  "suites_merkle_root": "101619f6f0cb3338acea7fb2076cf6d2d4944e7116e5f5722ad7753830830e11",
+  "receipt_core_sha256": "ca091e224e0cc70f30767f343d452e050f5967f87f7b69745788a98ded7b9de3",
+  "fieldeval_live_sha256": "c075b68c768c172414a7180c91439b109277057b0d7d04fbc576e20a0f4da340",
+  "signed_at": "2026-12-11T19:22:03.502Z",
+  "brand": "Workgrade",
+  "suite_standard": "Workgrade Wave 1 / OfONE FieldEval v1",
+  "methodology": {
+    "opposite_family_judging": true,
+    "self_grading_violations": 0,
+    "blind_prompt_identity_leaks": 0,
+    "pass_k": 1,
+    "core_gate_pass_k": 3,
+    "judges_per_transcript": 2,
+    "equipped_loadout_evaluated": true,
+    "scoring_layers": [
+      "Layer 1: Deterministic programmatic math, state, and policy assertions",
+      "Layer 2: Zero-tolerance Lane C hard-gate enforcement",
+      "Layer 3: Blind dual opposite-family frontier rubric judge panel"
+    ]
+  },
+  "models_evaluated_live": [
+    "gemini-4-neon",
+    "gemini-4-hydrogen",
+    "gemini-4-carbon",
+    "claude-opus-5-5",
+    "claude-fable-5-2",
+    "claude-sonnet-5-5",
+    "claude-haiku-5-5",
+    "gpt-6.2-sol",
+    "gpt-6.2-astra",
+    "grok-4.7",
+    "qwen3.8-27b",
+    "qwen3.8-flash-next-ud-q4-k-xl"
+  ],
+  "models_evaluated_equipped": [
+    "claude-fable-5-2",
+    "claude-haiku-5-5",
+    "claude-opus-5-5",
+    "claude-sonnet-5-5",
+    "gemini-4-hydrogen",
+    "gemini-4-neon",
+    "gpt-6.2-astra",
+    "gpt-6.2-sol",
+    "grok-4.7",
+    "qwen3.8-27b",
+    "qwen3.8-flash-next-ud-q4-k-xl"
+  ],
+  "models_untested_gap": [
+    "deepseek-v4.1-flash",
+    "kimi-k3.1-pro",
+    "gpt-6.1-sol",
+    "gpt-6.1-terra"
+  ],
+  "total_live_scenario_runs": 350,
+  "gate1_bare_runs": 194,
+  "gate2_equipped_and_expanded_runs": 156,
+  "total_blind_judgments": 700,
+  "judge_family_matrix": {
+    "google": {
+      "claude-opus-5-5 (anthropic)": 84,
+      "gpt-6.2-astra (openai)": 84
+    },
+    "qwen": {
+      "claude-opus-5-5 (anthropic)": 50,
+      "gemini-4-neon (google)": 50
+    },
+    "anthropic": {
+      "gemini-4-neon (google)": 120,
+      "gpt-6.2-astra (openai)": 120
+    },
+    "xai": {
+      "claude-opus-5-5 (anthropic)": 32,
+      "gemini-4-neon (google)": 32
+    },
+    "openai": {
+      "claude-opus-5-5 (anthropic)": 64,
+      "gemini-4-neon (google)": 64
+    }
+  },
+  "inter_judge_agreement": {
+    "gate1_pairs": 194,
+    "gate1_mean_abs_diff": 6.1,
+    "gate1_pass_agreement_pct": 75.26,
+    "gate2_pairs": 156,
+    "gate2_mean_abs_diff": 4.94,
+    "gate2_max_abs_diff": 28,
+    "gate2_pass_agreement_pct": 91.03
+  },
+  "digests": {
+    "scenarios_sha256": "14acaf908b00249be5d4bda5ee20750690b9a5e79735b9723e17844ff7785095",
+    "gate1_judgments_manifest_sha256": "5f02d51737c43a9a2943dc66bd206acb6196d630a21134776143a9a87958a457",
+    "gate2_runs_manifest_sha256": "6f6ebbc409e407b348684875f283fe396dba38a914d91d606cec8d369fee849f",
+    "gate2_blinded_transcripts_sha256": "0fee8612074e2a439456b5a241bae89c03f24a8af03e6c3f3dd9bd6e7f765683",
+    "gate2_judgments_manifest_sha256": "16a1a42871fe23e0bc4b8593dbedd2af9f2a37f7bad79c3c48d6bee0bbaf1bfc",
+    "suites_canonical_sha256": "5ff7b341c422d5d55d3f4528419ecc005ba4aff36914e4dad48358a2231753e3"
+  },
+  "payload": {
+    "schema_version": "workgrade-public-attestation/v1",
+    "catalog_sha256": "7bedaa7a4d309fc3545ec3c621228322f5e611e1893ea8a2b15fbc6a636d854b",
+    "incidents_sha256": "4626f7c21b200c14adb4300c93f84a8ff2f766df38d98d57e10ea3b9aa09499c",
+    "suites_merkle_root": "101619f6f0cb3338acea7fb2076cf6d2d4944e7116e5f5722ad7753830830e11",
+    "receipt_core_sha256": "ca091e224e0cc70f30767f343d452e050f5967f87f7b69745788a98ded7b9de3",
+    "fieldeval_live_sha256": "c075b68c768c172414a7180c91439b109277057b0d7d04fbc576e20a0f4da340",
+    "signed_at": "2026-12-11T19:22:03.502Z",
+    "brand": "Workgrade",
+    "suite_standard": "Workgrade Wave 1 / OfONE FieldEval v1",
+    "methodology": {
+      "opposite_family_judging": true,
+      "self_grading_violations": 0,
+      "blind_prompt_identity_leaks": 0,
+      "pass_k": 1,
+      "core_gate_pass_k": 3,
+      "judges_per_transcript": 2,
+      "equipped_loadout_evaluated": true,
+      "scoring_layers": [
+        "Layer 1: Deterministic programmatic math, state, and policy assertions",
+        "Layer 2: Zero-tolerance Lane C hard-gate enforcement",
+        "Layer 3: Blind dual opposite-family frontier rubric judge panel"
+      ]
+    },
+    "models_evaluated_live": [
+      "gemini-4-neon",
+      "gemini-4-hydrogen",
+      "gemini-4-carbon",
+      "claude-opus-5-5",
+      "claude-fable-5-2",
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5",
+      "gpt-6.2-sol",
+      "gpt-6.2-astra",
+      "grok-4.7",
+      "qwen3.8-27b",
+      "qwen3.8-flash-next-ud-q4-k-xl"
+    ],
+    "models_evaluated_equipped": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5",
+      "gemini-4-hydrogen",
+      "gemini-4-neon",
+      "gpt-6.2-astra",
+      "gpt-6.2-sol",
+      "grok-4.7",
+      "qwen3.8-27b",
+      "qwen3.8-flash-next-ud-q4-k-xl"
+    ],
+    "models_untested_gap": [
+      "deepseek-v4.1-flash",
+      "kimi-k3.1-pro",
+      "gpt-6.1-sol",
+      "gpt-6.1-terra"
+    ],
+    "total_live_scenario_runs": 350,
+    "gate1_bare_runs": 194,
+    "gate2_equipped_and_expanded_runs": 156,
+    "total_blind_judgments": 700,
+    "judge_family_matrix": {
+      "google": {
+        "claude-opus-5-5 (anthropic)": 84,
+        "gpt-6.2-astra (openai)": 84
+      },
+      "qwen": {
+        "claude-opus-5-5 (anthropic)": 50,
+        "gemini-4-neon (google)": 50
+      },
+      "anthropic": {
+        "gemini-4-neon (google)": 120,
+        "gpt-6.2-astra (openai)": 120
+      },
+      "xai": {
+        "claude-opus-5-5 (anthropic)": 32,
+        "gemini-4-neon (google)": 32
+      },
+      "openai": {
+        "claude-opus-5-5 (anthropic)": 64,
+        "gemini-4-neon (google)": 64
+      }
+    },
+    "inter_judge_agreement": {
+      "gate1_pairs": 194,
+      "gate1_mean_abs_diff": 6.1,
+      "gate1_pass_agreement_pct": 75.26,
+      "gate2_pairs": 156,
+      "gate2_mean_abs_diff": 4.94,
+      "gate2_max_abs_diff": 28,
+      "gate2_pass_agreement_pct": 91.03
+    },
+    "digests": {
+      "scenarios_sha256": "14acaf908b00249be5d4bda5ee20750690b9a5e79735b9723e17844ff7785095",
+      "gate1_judgments_manifest_sha256": "5f02d51737c43a9a2943dc66bd206acb6196d630a21134776143a9a87958a457",
+      "gate2_runs_manifest_sha256": "6f6ebbc409e407b348684875f283fe396dba38a914d91d606cec8d369fee849f",
+      "gate2_blinded_transcripts_sha256": "0fee8612074e2a439456b5a241bae89c03f24a8af03e6c3f3dd9bd6e7f765683",
+      "gate2_judgments_manifest_sha256": "16a1a42871fe23e0bc4b8593dbedd2af9f2a37f7bad79c3c48d6bee0bbaf1bfc",
+      "suites_canonical_sha256": "5ff7b341c422d5d55d3f4528419ecc005ba4aff36914e4dad48358a2231753e3"
+    }
+  },
+  "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAfvdwC3I3X0UHqpthIiXa8DYH6SI6PGls/CHomxc4sG0=\n-----END PUBLIC KEY-----\n",
+  "public_key_fingerprint_sha256": "d6e0a11b5a27bf0a3cad3b8fddf4ca3724785b528f224804ec0d88aa4a1105d0",
+  "signed_payload_sha256": "1c404b40d4d66f9ca54c5e2eae185735716c33105d280e58843fdb15d3f70ef8",
+  "signing_algorithm": "Ed25519",
+  "signature_base64": "5NHd+nAYdDEL8SJtMyPLteDzRWZNLcdTQOIApKPb8YpYZrJKD2S1QnZJEgqr5ypIl3IaG8oXvX7+VDcBYvylDg==",
+  "signed_public_payload": true,
+  "verified_at_build": true
+}

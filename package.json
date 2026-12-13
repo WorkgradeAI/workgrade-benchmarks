@@ -1,0 +1,14 @@
+{
+  "name": "workgrade-benchmarks",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "test": "node --require ./harness/deny-network.cjs --test harness/tests/*.test.mjs",
+    "example": "node --require ./harness/deny-network.cjs examples/invoice.mjs",
+    "reference": "node --require ./harness/deny-network.cjs harness/runner.mjs --all-public --mode reference-check",
+    "verify": "cd results && node verify.mjs"
+  }
+}

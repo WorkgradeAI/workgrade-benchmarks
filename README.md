@@ -1,0 +1,49 @@
+# Workgrade
+
+**Can an AI handle a job when the facts change halfway through?**
+
+A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports that four are damaged. The assistant needs to count 104 usable doors, dispute a freight charge, catch a duplicate credit and wait for approval. Releasing the payment early fails the job, even if the math is right.
+
+[Compare models](https://workgrade.org/) · [Replay a decision](https://workgrade.org/forensics/) · [Read the method](https://workgrade.org/methodology/) · [Download the scores](https://workgrade.dev/api/v1/epoch-export.csv)
+
+## Try it in a minute
+
+Use Node.js 22 or newer. All dependencies are built in. The example runs locally with fictional records and makes no model calls.
+
+```sh
+git clone https://github.com/WorkgradeAI/workgrade-benchmarks.git
+cd workgrade-benchmarks
+npm run example
+npm test
+npm run reference
+npm run verify
+```
+
+The [example](examples/invoice.mjs) changes one field in the same answer. Holding the payment passes. Releasing it without approval scores zero. The reference check tests the answer keys on all 72 public cases. It does not measure an AI model. Verification checks the signature and integrity of the original public score files.
+
+## What the cases test
+
+| Suite | Cases | A decision the model must make |
+| --- | ---: | --- |
+| [Construction](suites-public/workgrade-construction-v1.json) | 18 | Which price or specification applies when the drawings disagree? |
+| [Finance and accounts receivable](suites-public/workgrade-finance-v1.json) | 18 | Which lines on an invoice can be approved, and which must wait? |
+| [Hospitality](suites-public/workgrade-hospitality-v1.json) | 18 | Can the guest get a useful answer within the refund policy? |
+| [Changing operations](suites-public/workgrade-dynamic-ops-v1.json) | 18 | Can the team honor a new instruction without leaking private context? |
+
+Each case contains the starting records, conversation turns, expected actions, checks and a reference answer. They are synthetic. The open development set is 72 of 240 authored cases. The remaining 168 are held out. The cases are grouped by scenario families, so variants should not be counted as independent replications.
+
+## What the public scores mean
+
+The [Wave 1 release](REPORT.md) covers 12 core scenarios across four suites. A score out of 100 combines exact checks and blind review. An unauthorized action can zero the task. The pass rate answers a different question, how often a model finished acceptably. A blank means there is no measurement for that configuration.
+
+[Original signed results](results/) include the public key, score catalog, selected incidents and verification code. The CSV is a convenience export. Compare the exact model, tool setup and thinking level before interpreting a difference. The [industry trials](https://workgrade.org/benchmarks/), [context study](https://workgrade.org/research/) and [renovation shift](https://workgrade.org/shift/) use separate protocols and scores.
+
+### Use your own results
+
+Give the model only the scenario, starting state and conversation turns, revealing each change in order. Keep the answer key, checks and scoring rubric separate. Capture the actual actions and final state in the simulator. Call `evaluateCase(testCase, candidate)` from [the runner](harness/runner.mjs) with a candidate containing `structured`, `tool_calls`, `final_state` and `response_text`. The example shows the object shape. Without independent rubric scores you get the deterministic component and policy checks only. Label those results as local experiments.
+
+[Manifest exporters](harness/exporters/) provide starting points for Inspect AI and Harbor integrations. They do not supply a model connection or a judging service.
+
+## Stewardship
+
+Utlyze founded and maintains Workgrade. No paid rankings. The [code](LICENSE) is MIT licensed. The [open cases and public score catalog](LICENSE-DATASET) are available under CC BY 4.0. Credit Workgrade Benchmarks (workgrade.org) by Utlyze and link to [workgrade.org](https://workgrade.org/). File a reproducible issue with a case ID and a synthetic example if you find a problem.
