@@ -1,0 +1,10 @@
+query_id,reason
+022e3f5d9df20414b27a,"The closing packet could belong to the buyer and seller or to their lender."
+38f167960de0acf5b7e1,"Initial can mean the first approver today or the approver under an older policy."
+cfc98975506ddc67bd71,"The current note quotes the former check-in method when withdrawing it."
+6452fd45aba976daa1ae,"First choice can mean a preferred format or the earliest format on file."
+e5dff3f1b8b4a745a5c7,"The note specifies a review time. The request asks for the delivery time."
+93b086acf0ff91c507db,"The active contact method does not explicitly name the post-visit context."
+c2c4846d09fff03896de,"The general and warranty-specific quote layouts are both plausible without a repair type."
+fcfe0b54b9bba3ce2c4a,"The old and the replacement policy both name the former carton type."
+4da765f257b0978ee632,"The new dock applies to deliveries in general. Only the historical note names fabrication."

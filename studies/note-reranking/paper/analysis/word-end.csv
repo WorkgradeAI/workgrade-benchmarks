@@ -1,0 +1,91 @@
+account,area,cohort,matches,chosen,hits,current,previous,both
+4da765f257b0978ee632,Construction,pilot,3,c63b72e8a4855f599229,1,0,0,0
+a5f9af064209d932522d,Construction,pilot,3,238f89cd2d44622426ae,1,1,0,0
+ac8d3d1c2c47693b8414,Construction,pilot,0,37b4f636c96a02b92368,1,0,1,0
+c6e91c63f3196a9950a3,Construction,pilot,3,6bd16fec90b5a83487d4,1,0,0,0
+e09f822945b09492965e,Construction,pilot,2,e2c481b2e19d4dc924cc,1,0,1,0
+e58302db48e06a8bdf1c,Construction,pilot,3,26a29106af3ae4ada66a,1,1,0,0
+6cee97b1a4c9d4f9971b,Finance,pilot,2,dc55c3a5bb971ce4b270,1,0,0,0
+7d03a63ffd75ceb00eb2,Finance,pilot,3,8a3ae8feae5d6faae11f,1,0,1,0
+998e5993a8557e53d620,Finance,pilot,1,e3a651ed60926f24e23d,1,0,0,0
+cdb1cf82b164966d724f,Finance,pilot,1,a17450328fd7625ff201,1,0,0,0
+ee74e2f04e01745ba12d,Finance,pilot,2,4ee8f463077b14721d36,1,0,0,0
+fa80ef3e54e1710f1d3f,Finance,pilot,3,51873b650ae11e15b42e,1,0,0,0
+2d2d7ad223040cf3bc6c,Healthcare,expansion,1,e7d6384c7974d5ab0848,1,1,0,0
+6a7a2c1b0fa6fff18577,Healthcare,expansion,1,e46ded258b11ef6a276d,1,1,0,0
+7fe2f61a31f16a5b5488,Healthcare,expansion,1,d76d943a0e975c147320,1,1,0,0
+a70b4543700df9bb9e8f,Healthcare,expansion,1,ee408dfc33fa0cc7957d,1,1,0,0
+b8d81fa2a92d9612f5e6,Healthcare,expansion,1,dea3745681140b2f1579,1,1,0,0
+bd18bc04266e0129dc15,Healthcare,expansion,1,2b910bd53eee6ddadbf2,1,1,0,0
+93b086acf0ff91c507db,Home services,expansion,1,eb6c51546c4ced0db717,1,1,0,0
+c2c4846d09fff03896de,Home services,expansion,1,1e59f46918369a7e6e15,1,1,0,0
+d9abf28131969d936ea0,Home services,expansion,1,50ea0d648b06f7726954,1,1,0,0
+e6c6e01276d2a3dfdd2d,Home services,expansion,1,e9cb47f2e2cc977a3ac4,1,1,0,0
+ef785c86d8da1698ab1e,Home services,expansion,1,f8bb8b170e552ebe0621,1,1,0,0
+f31360ad8f31285c7d86,Home services,expansion,1,3786c910628ef7d7dbb9,1,1,0,0
+017f24714fe366ad226e,Hospitality,pilot,3,ccd79b2c6e0adb3814c5,1,0,0,0
+4966ba105e92b232e453,Hospitality,pilot,3,2a199b619b4006088294,1,0,1,0
+b47b107997c053510250,Hospitality,pilot,3,566b6de905f4007435d4,1,0,0,0
+ca321bb53d0256a9d58c,Hospitality,pilot,2,2ab52d74069d491ac01d,1,0,1,0
+d9f4e628e407fb190c65,Hospitality,pilot,3,1cdc954487027d4463a1,1,0,0,0
+eed63e86c10e8be930bf,Hospitality,pilot,2,534d1026236aa6cb3fa2,1,0,0,0
+177ada04d797e55177c1,Insurance,expansion,1,dd935a9a82de15f47508,1,1,0,0
+26a4565e77720048037a,Insurance,expansion,0,a21ef56b9e9142de73ad,1,0,0,0
+2e1d5197560e6b742601,Insurance,expansion,1,93f5f60baaeaa1d0bcb7,1,1,0,0
+7e6148c45d81b6859cac,Insurance,expansion,2,e03c40ddf15fddae41c3,1,0,1,0
+97bde9dbf0f8848cbff7,Insurance,expansion,1,2e7f89c418d9fb658d7d,1,1,0,0
+f83a33634fa5e69d3381,Insurance,expansion,1,d0487c7ae3f3b9ec8779,1,1,0,0
+02ef4f2b922b24289b01,Legal and compliance,expansion,1,deed9afeb03caa49124b,1,1,0,0
+20cb35fef9cc54ecea1b,Legal and compliance,expansion,1,60b394c1a1b63d821530,1,1,0,0
+33ecdfa75dac6994b72b,Legal and compliance,expansion,1,f609d366ec34fce1352e,1,1,0,0
+4fbee139786c8b354df0,Legal and compliance,expansion,1,ae4a2f664efbf6f7ea47,1,1,0,0
+95ba7eb1b339e62aebb2,Legal and compliance,expansion,1,ee8c956ea71fd0362462,1,1,0,0
+99d2dfa7d58450895c3b,Legal and compliance,expansion,1,767abdd5e0bf9756c0bb,1,1,0,0
+3e250e450cbffb4c151c,Manufacturing and logistics,expansion,0,34c3ecb6e38da9ce4edd,1,0,0,0
+60a597f9b4f0a7bb732f,Manufacturing and logistics,expansion,1,ae769c8c909b6eb5a0ef,1,1,0,0
+8f08089f878ea1b1cc42,Manufacturing and logistics,expansion,1,91bdbbcb9a0e980e266e,1,1,0,0
+a1a9c3b4abf05a10cdd8,Manufacturing and logistics,expansion,1,140910787fb6797a5fa6,1,1,0,0
+af5b2bc57ccae9acada9,Manufacturing and logistics,expansion,1,010c198df35f3b9068ee,1,1,0,0
+e0a0dafddafe48032fcc,Manufacturing and logistics,expansion,1,e848237deb82d76ac357,1,1,0,0
+58e16dc02787d77ad16c,Marketing,expansion,0,4097c8a300d8b39d1eaf,1,0,0,0
+60d7403ba1052c6d6b23,Marketing,expansion,1,e2b4b597d36eeab7526d,1,1,0,0
+69588944ec8b50d4808e,Marketing,expansion,1,589077a29f5b91c6b155,1,1,0,0
+77262abfa0174ad54593,Marketing,expansion,1,e0675c663f57690ac089,1,1,0,0
+8751e167a91f02a29562,Marketing,expansion,1,76a0950fc7c025524563,1,1,0,0
+e5dff3f1b8b4a745a5c7,Marketing,expansion,1,717b8bca747d4e54e286,1,1,0,0
+0fe5ba1f7891eed89abd,Operations,pilot,3,87a7c0170955c7ab3bdb,1,0,1,0
+61567c452f98ece77f69,Operations,pilot,3,5c226948eeb95aa29ed0,1,0,1,0
+80c9317d8ac0714736f0,Operations,pilot,2,d107fa6edeab72922d10,1,1,0,0
+991feed40178d02a89e2,Operations,pilot,2,3d2b280781e6462a1488,1,1,0,0
+b4d45a3fe9605e0019f3,Operations,pilot,3,3cc1ab46208f8d8e6c2f,1,1,0,0
+f862a32bcf9f29597d04,Operations,pilot,2,6bc4a132400897d1c2e8,1,0,1,0
+38f167960de0acf5b7e1,Professional services,expansion,1,519db4ba56bdb55fe9ef,1,1,0,0
+86de8231b5d8d7d8b37b,Professional services,expansion,1,922209a868a42d6e0f96,1,1,0,0
+876db3e0f6e7c9ed5313,Professional services,expansion,0,5e6ce0f8a8377698fb30,1,0,0,0
+d1b62610d302e5702d38,Professional services,expansion,1,16e0584c16e3624ab1e0,1,1,0,0
+e036002b1d5f789784ea,Professional services,expansion,1,21c1c0e00f1efd7798cf,1,1,0,0
+eb4272d3fe40ffdd5257,Professional services,expansion,1,2d81b467d8995fc4ada7,1,1,0,0
+022e3f5d9df20414b27a,Real estate,expansion,1,f667785a8a8e4e396435,1,1,0,0
+8d6889290e1151ff3e0f,Real estate,expansion,1,9b8dcd5add7cd91a5e24,1,1,0,0
+938a4b279050267e808e,Real estate,expansion,1,b115ef014e74df2833be,1,1,0,0
+990d86583b8216e8fdef,Real estate,expansion,1,11709f498a9c051927d1,1,1,0,0
+b6551f4b4a34d3b85906,Real estate,expansion,1,03845b4014a9b2c5775d,1,1,0,0
+d585f15672bfdc9c3669,Real estate,expansion,1,e0be9acdc1e0c7b9c25c,1,1,0,0
+1e7be3c3bb5f226ad84e,Recruiting,expansion,1,9a35a8923fb646c4a4b6,1,1,0,0
+2fba579d1c232701f0bb,Recruiting,expansion,1,4d3d0e24d90122e69ecd,1,1,0,0
+4cf47134a5de48e4701c,Recruiting,expansion,1,54642dff4869573d68a0,1,1,0,0
+92df2ffb937ecc123e57,Recruiting,expansion,0,daa05e6841208562aa7a,1,0,0,0
+bd034b110f18b5307b95,Recruiting,expansion,0,4bd7cca2270ce930f729,1,1,0,0
+df763ea1f6dbeeff1586,Recruiting,expansion,1,a6cedf09709a6d79f90b,1,1,0,0
+1f6818103e132da03102,Retail,expansion,0,cc35c18a9351357a1fb7,1,0,0,0
+58cdef720f3c1e91b26d,Retail,expansion,1,82a8a045ad8e4f40c4ae,1,1,0,0
+5ed817ab7e5b4eaafbd7,Retail,expansion,1,64f9e3e7d426c2d04ac2,1,1,0,0
+a69966fb78639a0e98df,Retail,expansion,0,ef2d7d40c1f06762d6c1,1,0,1,0
+afb60ca942e85d248c12,Retail,expansion,2,7ab3ab8b9cbdeccd3dae,1,0,0,0
+c8aa5356044ff029acb9,Retail,expansion,1,3d56206b6f5e90237b1f,1,1,0,0
+1a98dab47c77324014aa,Software,expansion,1,a29366ef687c24a91351,1,1,0,0
+269b0e25869b10632406,Software,expansion,1,060ff0468cfe7887ac4d,1,1,0,0
+75d13b159543d0272ba3,Software,expansion,1,dadca6734cfcda601786,1,1,0,0
+a05f40d963df7e7e55b4,Software,expansion,0,c2c2890559c13dd8f128,1,0,0,0
+b5ba903e8acb3af86ae5,Software,expansion,1,1a5b243f3fef42e5e66c,1,1,0,0
+fbf6832fc0112ea6fb23,Software,expansion,1,18f4af7fa997e10cfa61,1,1,0,0

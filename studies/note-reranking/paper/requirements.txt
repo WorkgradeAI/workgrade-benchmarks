@@ -1,0 +1,23 @@
+# Python 3.12.12 on Apple silicon. The pinned fork contains only the proposed task, its registration and descriptive statistics.
+mteb @ git+https://github.com/CryptoJym/mteb.git@f50cdf0ff409f4a44cb9fbeddc4c8884062ce54b
+torch==2.15.0
+numpy==2.5.5
+transformers==5.24.1
+tokenizers==0.23.3
+datasets==5.2.0
+huggingface-hub==1.33.0
+pytrec-eval-terrier==0.5.11
+bm25s==0.3.17
+sentence-transformers==6.3.0
+safetensors==0.8.0
+scipy==1.18.1
+scikit-learn==1.9.1
+pystemmer==3.1.0
+pydantic==2.12.4
+polars==2.2.0
+jinja2==3.1.6
+pandas==2.3.3
+protobuf==5.29.6
+torchvision==0.29.2
+requests==2.34.2
+pillow==12.3.0

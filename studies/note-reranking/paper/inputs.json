@@ -1,0 +1,136 @@
+{
+  "always-first": {
+    "system": "always-first",
+    "adapter": "NoRerankingBaseline",
+    "counts": {},
+    "examples": {},
+    "kw": {},
+    "prediction_match": true
+  },
+  "bge": {
+    "system": "bge",
+    "adapter": "SentenceTransformerEncoderWrapper",
+    "counts": {
+      "torch.float32": 33360000
+    },
+    "examples": {
+      "QUERY": "Represent this sentence for searching relevant passages: {QUERY}",
+      "NOTE": "{NOTE}"
+    },
+    "kw": {},
+    "prediction_match": true
+  },
+  "bge-rerank": {
+    "system": "bge-rerank",
+    "adapter": "CrossEncoderWrapper",
+    "counts": {
+      "torch.float32": 567755777
+    },
+    "examples": {
+      "QUERY": "{QUERY}",
+      "NOTE": "{NOTE}"
+    },
+    "kw": {},
+    "prediction_match": true
+  },
+  "bm25": {
+    "system": "bm25",
+    "adapter": "BM25Search",
+    "counts": {},
+    "examples": {},
+    "kw": {
+      "k1": 1.5,
+      "b": 0.75,
+      "method": "lucene"
+    },
+    "prediction_match": true
+  },
+  "e5": {
+    "system": "e5",
+    "adapter": "SentenceTransformerEncoderWrapper",
+    "counts": {
+      "torch.float32": 109482240
+    },
+    "examples": {
+      "QUERY": "query: {QUERY}",
+      "NOTE": "passage: {NOTE}"
+    },
+    "kw": {},
+    "prediction_match": true
+  },
+  "minilm": {
+    "system": "minilm",
+    "adapter": "SentenceTransformerEncoderWrapper",
+    "counts": {
+      "torch.float32": 22713216
+    },
+    "examples": {
+      "QUERY": "{QUERY}",
+      "NOTE": "{NOTE}"
+    },
+    "kw": {},
+    "prediction_match": true
+  },
+  "mpnet": {
+    "system": "mpnet",
+    "adapter": "SentenceTransformerEncoderWrapper",
+    "counts": {
+      "torch.float32": 109486464
+    },
+    "examples": {
+      "QUERY": "{QUERY}",
+      "NOTE": "{NOTE}"
+    },
+    "kw": {},
+    "prediction_match": true
+  },
+  "msmarco": {
+    "system": "msmarco",
+    "adapter": "CrossEncoderWrapper",
+    "counts": {
+      "torch.float64": 22713601
+    },
+    "examples": {
+      "QUERY": "{QUERY}",
+      "NOTE": "{NOTE}"
+    },
+    "kw": {},
+    "prediction_match": true
+  },
+  "qwen-embed": {
+    "system": "qwen-embed",
+    "adapter": "InstructSentenceTransformerModel",
+    "counts": {
+      "torch.bfloat16": 595776512
+    },
+    "examples": {
+      "QUERY": "Instruct: Retrieve text based on user query.\nQuery:{QUERY}",
+      "NOTE": "{NOTE}"
+    },
+    "kw": {},
+    "prediction_match": true
+  },
+  "qwen-rerank": {
+    "system": "qwen-rerank",
+    "adapter": "Qwen3RerankerWrapper",
+    "counts": {
+      "torch.float32": 595776512
+    },
+    "examples": {
+      "QUERYNOTE": "<Instruct>: Given the user query, retrieval the relevant passages\n<Query>: {QUERY}\n<Document>: {NOTE}"
+    },
+    "kw": {
+      "prefix": "<|im_start|>system\nJudge whether the Document meets the requirements based on the Query and the Instruct provided. Note that the answer can only be \"yes\" or \"no\".<|im_end|>\n<|im_start|>user\n",
+      "suffix": "<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+    },
+    "prediction_match": true
+  },
+  "random": {
+    "system": "random",
+    "adapter": "RandomEncoderBaseline",
+    "counts": {},
+    "examples": {},
+    "kw": {},
+    "prediction_match": true
+  }
+}

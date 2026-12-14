@@ -1,0 +1,35 @@
+{
+  "seed": 12142026,
+  "bootstrap_draws": 20000,
+  "rng": "NumPy PCG64",
+  "resample_unit": "account",
+  "strata": [
+    "Construction",
+    "Finance",
+    "Healthcare",
+    "Home services",
+    "Hospitality",
+    "Insurance",
+    "Legal and compliance",
+    "Manufacturing and logistics",
+    "Marketing",
+    "Operations",
+    "Professional services",
+    "Real estate",
+    "Recruiting",
+    "Retail",
+    "Software"
+  ],
+  "omitted_in_sensitivity_only": [
+    "022e3f5d9df20414b27a",
+    "38f167960de0acf5b7e1",
+    "4da765f257b0978ee632",
+    "938a4b279050267e808e",
+    "93b086acf0ff91c507db",
+    "a69966fb78639a0e98df",
+    "bd034b110f18b5307b95",
+    "c2c4846d09fff03896de",
+    "e5dff3f1b8b4a745a5c7"
+  ],
+  "numpy": "2.5.5"
+}

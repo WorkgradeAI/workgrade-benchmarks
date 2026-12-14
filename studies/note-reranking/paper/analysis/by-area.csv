@@ -1,0 +1,166 @@
+area,system,accounts,hits,current,previous,related,administrative,both,same,changed_without_both,old_when_current,all_four
+Construction,always-first,6,6,2,2,0,2,0,6,0,2,0
+Construction,random,6,7,2,0,3,2,0,1,5,0,0
+Construction,bm25,6,23,5,6,6,6,5,1,0,1,5
+Construction,minilm,6,21,4,5,6,6,3,2,1,1,3
+Construction,mpnet,6,21,4,6,5,6,4,1,1,1,3
+Construction,e5,6,22,4,6,6,6,4,1,1,1,4
+Construction,bge,6,21,3,6,6,6,3,2,1,2,3
+Construction,qwen-embed,6,22,4,6,6,6,4,2,0,2,4
+Construction,msmarco,6,23,5,6,6,6,5,1,0,1,5
+Construction,bge-rerank,6,23,5,6,6,6,5,1,0,1,5
+Construction,qwen-rerank,6,22,4,6,6,6,4,2,0,2,4
+Finance,always-first,6,6,2,1,1,2,0,6,0,1,0
+Finance,random,6,5,3,0,2,0,0,1,5,1,0
+Finance,bm25,6,23,5,6,6,6,5,1,0,1,5
+Finance,minilm,6,22,4,6,6,6,4,2,0,2,4
+Finance,mpnet,6,21,3,6,6,6,3,2,1,2,3
+Finance,e5,6,23,6,5,6,6,5,1,0,0,5
+Finance,bge,6,24,6,6,6,6,6,0,0,0,6
+Finance,qwen-embed,6,23,5,6,6,6,5,1,0,1,5
+Finance,msmarco,6,24,6,6,6,6,6,0,0,0,6
+Finance,bge-rerank,6,22,5,5,6,6,4,2,0,1,4
+Finance,qwen-rerank,6,23,5,6,6,6,5,1,0,1,5
+Healthcare,always-first,6,6,2,2,1,1,0,6,0,2,0
+Healthcare,random,6,6,0,2,2,2,0,1,5,3,0
+Healthcare,bm25,6,20,4,5,6,5,3,3,0,2,3
+Healthcare,minilm,6,22,5,5,6,6,4,2,0,1,4
+Healthcare,mpnet,6,21,4,5,6,6,4,1,1,2,4
+Healthcare,e5,6,21,5,4,6,6,3,3,0,1,3
+Healthcare,bge,6,21,4,5,6,6,3,3,0,2,3
+Healthcare,qwen-embed,6,19,3,4,6,6,1,5,0,3,1
+Healthcare,msmarco,6,18,1,5,6,6,0,6,0,5,0
+Healthcare,bge-rerank,6,22,4,6,6,6,4,2,0,2,4
+Healthcare,qwen-rerank,6,19,2,5,6,6,2,3,1,4,2
+Home services,always-first,6,6,1,0,3,2,0,6,0,0,0
+Home services,random,6,7,1,3,1,2,1,0,5,3,0
+Home services,bm25,6,18,0,6,6,6,0,5,1,5,0
+Home services,minilm,6,18,1,5,6,6,1,4,1,5,1
+Home services,mpnet,6,17,0,5,6,6,0,3,3,4,0
+Home services,e5,6,17,2,3,6,6,2,1,3,1,2
+Home services,bge,6,17,0,5,6,6,0,3,3,4,0
+Home services,qwen-embed,6,17,0,5,6,6,0,4,2,5,0
+Home services,msmarco,6,17,0,5,6,6,0,5,1,6,0
+Home services,bge-rerank,6,18,0,6,6,6,0,6,0,6,0
+Home services,qwen-rerank,6,18,1,5,6,6,1,4,1,5,1
+Hospitality,always-first,6,6,0,2,2,2,0,6,0,2,0
+Hospitality,random,6,7,2,4,0,1,2,3,1,2,0
+Hospitality,bm25,6,23,5,6,6,6,5,1,0,1,5
+Hospitality,minilm,6,22,5,6,6,5,5,1,0,1,4
+Hospitality,mpnet,6,23,5,6,6,6,5,1,0,1,5
+Hospitality,e5,6,23,5,6,6,6,5,1,0,1,5
+Hospitality,bge,6,23,6,6,6,5,6,0,0,0,5
+Hospitality,qwen-embed,6,22,5,6,6,5,5,1,0,1,4
+Hospitality,msmarco,6,23,5,6,6,6,5,1,0,1,5
+Hospitality,bge-rerank,6,22,4,6,6,6,4,2,0,2,4
+Hospitality,qwen-rerank,6,23,5,6,6,6,5,1,0,1,5
+Insurance,always-first,6,6,2,2,1,1,0,6,0,2,0
+Insurance,random,6,3,1,1,0,1,0,5,1,1,0
+Insurance,bm25,6,20,3,5,6,6,2,3,1,3,2
+Insurance,minilm,6,18,2,4,6,6,1,4,1,4,1
+Insurance,mpnet,6,20,4,4,6,6,3,2,1,2,3
+Insurance,e5,6,22,5,5,6,6,4,2,0,1,4
+Insurance,bge,6,22,5,5,6,6,4,2,0,1,4
+Insurance,qwen-embed,6,21,5,4,6,6,3,3,0,1,3
+Insurance,msmarco,6,21,4,5,6,6,4,1,1,2,4
+Insurance,bge-rerank,6,21,3,6,6,6,3,3,0,3,3
+Insurance,qwen-rerank,6,22,4,6,6,6,4,2,0,2,4
+Legal and compliance,always-first,6,6,2,0,0,4,0,6,0,0,0
+Legal and compliance,random,6,3,1,0,1,1,0,1,5,2,0
+Legal and compliance,bm25,6,17,1,4,6,6,0,5,1,5,0
+Legal and compliance,minilm,6,17,0,5,6,6,0,5,1,6,0
+Legal and compliance,mpnet,6,18,0,6,6,6,0,5,1,5,0
+Legal and compliance,e5,6,20,3,5,6,6,2,3,1,2,2
+Legal and compliance,bge,6,20,3,5,6,6,2,4,0,3,2
+Legal and compliance,qwen-embed,6,18,0,6,6,6,0,5,1,5,0
+Legal and compliance,msmarco,6,17,0,5,6,6,0,5,1,6,0
+Legal and compliance,bge-rerank,6,18,0,6,6,6,0,5,1,5,0
+Legal and compliance,qwen-rerank,6,21,4,5,6,6,3,3,0,2,3
+Manufacturing and logistics,always-first,6,6,3,0,2,1,0,6,0,0,0
+Manufacturing and logistics,random,6,9,3,1,1,4,0,1,5,1,0
+Manufacturing and logistics,bm25,6,20,3,5,6,6,2,4,0,3,2
+Manufacturing and logistics,minilm,6,19,2,5,6,6,1,5,0,4,1
+Manufacturing and logistics,mpnet,6,20,3,5,6,6,2,4,0,3,2
+Manufacturing and logistics,e5,6,20,3,5,6,6,2,4,0,3,2
+Manufacturing and logistics,bge,6,22,5,5,6,6,4,2,0,1,4
+Manufacturing and logistics,qwen-embed,6,19,2,6,5,6,2,4,0,4,1
+Manufacturing and logistics,msmarco,6,18,0,6,6,6,0,6,0,6,0
+Manufacturing and logistics,bge-rerank,6,20,2,6,6,6,2,4,0,4,2
+Manufacturing and logistics,qwen-rerank,6,19,1,6,6,6,1,5,0,5,1
+Marketing,always-first,6,6,1,1,3,1,0,6,0,1,0
+Marketing,random,6,8,3,1,2,2,0,2,4,2,0
+Marketing,bm25,6,20,2,6,6,6,2,3,1,3,2
+Marketing,minilm,6,20,2,6,6,6,2,3,1,3,2
+Marketing,mpnet,6,20,3,5,6,6,2,4,0,3,2
+Marketing,e5,6,20,4,4,6,6,2,4,0,2,2
+Marketing,bge,6,21,4,5,6,6,3,3,0,2,3
+Marketing,qwen-embed,6,21,4,5,6,6,3,2,1,2,3
+Marketing,msmarco,6,19,1,6,6,6,1,5,0,5,1
+Marketing,bge-rerank,6,20,2,6,6,6,2,4,0,4,2
+Marketing,qwen-rerank,6,19,1,6,6,6,1,5,0,5,1
+Operations,always-first,6,6,3,3,0,0,0,6,0,3,0
+Operations,random,6,5,1,3,0,1,0,4,2,3,0
+Operations,bm25,6,22,5,5,6,6,4,2,0,1,4
+Operations,minilm,6,20,3,5,6,6,2,2,2,1,2
+Operations,mpnet,6,21,3,6,6,6,3,2,1,2,3
+Operations,e5,6,23,5,6,6,6,5,0,1,0,5
+Operations,bge,6,22,4,6,6,6,4,1,1,1,4
+Operations,qwen-embed,6,22,4,6,6,6,4,1,1,1,4
+Operations,msmarco,6,23,5,6,6,6,5,1,0,1,5
+Operations,bge-rerank,6,23,5,6,6,6,5,1,0,1,5
+Operations,qwen-rerank,6,21,4,6,5,6,4,2,0,2,4
+Professional services,always-first,6,6,2,2,1,1,0,6,0,2,0
+Professional services,random,6,4,1,1,2,0,0,0,6,2,0
+Professional services,bm25,6,20,3,5,6,6,2,4,0,3,2
+Professional services,minilm,6,21,3,6,6,6,3,3,0,3,3
+Professional services,mpnet,6,21,3,6,6,6,3,3,0,3,3
+Professional services,e5,6,20,4,4,6,6,2,4,0,2,2
+Professional services,bge,6,21,4,5,6,6,3,3,0,2,3
+Professional services,qwen-embed,6,20,2,6,6,6,2,4,0,4,2
+Professional services,msmarco,6,17,0,5,6,6,0,5,1,6,0
+Professional services,bge-rerank,6,17,0,5,6,6,0,5,1,6,0
+Professional services,qwen-rerank,6,18,1,5,6,6,1,4,1,5,1
+Real estate,always-first,6,6,1,4,0,1,0,6,0,4,0
+Real estate,random,6,5,0,3,1,1,0,1,5,3,0
+Real estate,bm25,6,20,2,6,6,6,2,3,1,3,2
+Real estate,minilm,6,19,2,5,6,6,1,5,0,4,1
+Real estate,mpnet,6,17,2,3,6,6,1,3,2,3,1
+Real estate,e5,6,17,4,2,5,6,1,4,1,1,1
+Real estate,bge,6,19,2,6,5,6,2,3,1,3,1
+Real estate,qwen-embed,6,18,2,4,6,6,1,4,1,3,1
+Real estate,msmarco,6,20,2,6,6,6,2,3,1,3,2
+Real estate,bge-rerank,6,19,1,6,6,6,1,5,0,5,1
+Real estate,qwen-rerank,6,19,2,5,6,6,2,2,2,3,2
+Recruiting,always-first,6,6,2,0,2,2,0,6,0,0,0
+Recruiting,random,6,8,2,2,1,3,1,1,4,0,0
+Recruiting,bm25,6,19,2,5,6,6,1,4,1,3,1
+Recruiting,minilm,6,20,2,6,6,6,2,4,0,4,2
+Recruiting,mpnet,6,22,4,6,6,6,4,2,0,2,4
+Recruiting,e5,6,20,5,3,6,6,2,3,1,0,2
+Recruiting,bge,6,20,3,5,6,6,2,3,1,2,2
+Recruiting,qwen-embed,6,21,5,4,6,6,3,3,0,1,3
+Recruiting,msmarco,6,20,2,6,6,6,2,3,1,3,2
+Recruiting,bge-rerank,6,20,3,5,6,6,3,1,2,2,3
+Recruiting,qwen-rerank,6,23,5,6,6,6,5,1,0,1,5
+Retail,always-first,6,6,2,1,2,1,0,6,0,1,0
+Retail,random,6,6,1,3,1,1,1,2,3,0,0
+Retail,bm25,6,21,3,6,6,6,3,3,0,3,3
+Retail,minilm,6,19,2,5,6,6,2,3,1,4,2
+Retail,mpnet,6,19,1,6,6,6,1,5,0,5,1
+Retail,e5,6,22,4,6,6,6,4,2,0,2,4
+Retail,bge,6,22,4,6,6,6,4,2,0,2,4
+Retail,qwen-embed,6,18,2,4,6,6,2,2,2,4,2
+Retail,msmarco,6,18,0,6,6,6,0,6,0,6,0
+Retail,bge-rerank,6,18,0,6,6,6,0,6,0,6,0
+Retail,qwen-rerank,6,22,4,6,6,6,4,2,0,2,4
+Software,always-first,6,6,1,0,1,4,0,6,0,0,0
+Software,random,6,7,4,0,2,1,0,1,5,0,0
+Software,bm25,6,21,3,6,6,6,3,3,0,3,3
+Software,minilm,6,20,3,5,6,6,2,4,0,3,2
+Software,mpnet,6,21,4,5,6,6,3,3,0,2,3
+Software,e5,6,18,3,3,6,6,1,4,1,3,1
+Software,bge,6,22,4,6,6,6,4,2,0,2,4
+Software,qwen-embed,6,21,4,5,6,6,3,3,0,2,3
+Software,msmarco,6,18,0,6,6,6,0,6,0,6,0
+Software,bge-rerank,6,21,3,6,6,6,3,3,0,3,3
+Software,qwen-rerank,6,20,2,6,6,6,2,4,0,4,2

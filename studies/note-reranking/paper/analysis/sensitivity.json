@@ -1,0 +1,30 @@
+{
+  "only_trained_system_to_get_both": {
+    "minilm": 1,
+    "mpnet": 2,
+    "e5": 2,
+    "bge": 3,
+    "qwen-embed": 3,
+    "msmarco": 0,
+    "bge-rerank": 2,
+    "qwen-rerank": 1
+  },
+  "bm25_any_rank_ties": 196,
+  "bm25_nonleading_answer_ties": 6,
+  "bm25_best": {
+    "hits": 308,
+    "mrr": 0.923148,
+    "ndcg": 0.943053
+  },
+  "bm25_worst": {
+    "hits": 305,
+    "mrr": 0.915972,
+    "ndcg": 0.93756
+  },
+  "bge-rerank_larger_logit_margin": 81,
+  "qwen-rerank_larger_logit_margin": 82,
+  "matching_bm25_vectors": {
+    "current_previous": 74,
+    "now_before": 25
+  }
+}

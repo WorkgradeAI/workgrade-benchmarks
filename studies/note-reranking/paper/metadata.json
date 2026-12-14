@@ -1,0 +1,79 @@
+{
+  "always-first": {
+    "name": "mteb/baseline-no-reranking",
+    "revision": "2",
+    "parameters": 0,
+    "license": "mit",
+    "reference": null
+  },
+  "random": {
+    "name": "mteb/baseline-random-encoder",
+    "revision": "2",
+    "parameters": 0,
+    "license": "mit",
+    "reference": null
+  },
+  "bm25": {
+    "name": "mteb/baseline-bm25s",
+    "revision": "0_5_0",
+    "parameters": 0,
+    "license": null,
+    "reference": "https://github.com/xhluca/bm25s"
+  },
+  "minilm": {
+    "name": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "8b3219a92973c328a8e22fadcfa821b5dc75636a",
+    "parameters": 22713216,
+    "license": "apache-2.0",
+    "reference": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "mpnet": {
+    "name": "sentence-transformers/all-mpnet-base-v2",
+    "revision": "9a3225965996d404b775526de6dbfe85d3368642",
+    "parameters": 109486464,
+    "license": "apache-2.0",
+    "reference": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2"
+  },
+  "e5": {
+    "name": "intfloat/e5-base-v2",
+    "revision": "1c644c92ad3ba1efdad3f1451a637716616a20e8",
+    "parameters": 109000000,
+    "license": "mit",
+    "reference": "https://huggingface.co/intfloat/e5-base-v2"
+  },
+  "bge": {
+    "name": "BAAI/bge-small-en-v1.5",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "parameters": 33400000,
+    "license": "mit",
+    "reference": "https://huggingface.co/BAAI/bge-small-en-v1.5"
+  },
+  "qwen-embed": {
+    "name": "Qwen/Qwen3-Embedding-0.6B",
+    "revision": "b22da495047858cce924d27d76261e96be6febc0",
+    "parameters": 595776512,
+    "license": "apache-2.0",
+    "reference": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B"
+  },
+  "msmarco": {
+    "name": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "revision": "c5ee24cb16019beea0893ab7796b1df96625c6b8",
+    "parameters": 22713601,
+    "license": "apache-2.0",
+    "reference": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2"
+  },
+  "bge-rerank": {
+    "name": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "parameters": null,
+    "license": null,
+    "reference": null
+  },
+  "qwen-rerank": {
+    "name": "Qwen/Qwen3-Reranker-0.6B",
+    "revision": "6e9e69830b95c52b5fd889b7690dda3329508de3",
+    "parameters": 595776512,
+    "license": "apache-2.0",
+    "reference": "https://huggingface.co/Qwen/Qwen3-Reranker-0.6B"
+  }
+}

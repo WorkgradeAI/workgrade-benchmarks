@@ -1,0 +1,991 @@
+system,account,area,hits,current,previous,related,administrative,both,same,changed_without_both,old_when_current,all_four,picked_for_current,picked_for_previous
+always-first,4da765f257b0978ee632,Construction,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,a5f9af064209d932522d,Construction,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,ac8d3d1c2c47693b8414,Construction,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,c6e91c63f3196a9950a3,Construction,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,e09f822945b09492965e,Construction,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,e58302db48e06a8bdf1c,Construction,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,6cee97b1a4c9d4f9971b,Finance,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,7d03a63ffd75ceb00eb2,Finance,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,998e5993a8557e53d620,Finance,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,cdb1cf82b164966d724f,Finance,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,ee74e2f04e01745ba12d,Finance,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,fa80ef3e54e1710f1d3f,Finance,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,2d2d7ad223040cf3bc6c,Healthcare,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,6a7a2c1b0fa6fff18577,Healthcare,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,7fe2f61a31f16a5b5488,Healthcare,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,a70b4543700df9bb9e8f,Healthcare,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,b8d81fa2a92d9612f5e6,Healthcare,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,bd18bc04266e0129dc15,Healthcare,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,93b086acf0ff91c507db,Home services,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,c2c4846d09fff03896de,Home services,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,d9abf28131969d936ea0,Home services,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,e6c6e01276d2a3dfdd2d,Home services,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,ef785c86d8da1698ab1e,Home services,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,f31360ad8f31285c7d86,Home services,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,017f24714fe366ad226e,Hospitality,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,4966ba105e92b232e453,Hospitality,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,b47b107997c053510250,Hospitality,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,ca321bb53d0256a9d58c,Hospitality,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,d9f4e628e407fb190c65,Hospitality,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,eed63e86c10e8be930bf,Hospitality,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,177ada04d797e55177c1,Insurance,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,26a4565e77720048037a,Insurance,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,2e1d5197560e6b742601,Insurance,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,7e6148c45d81b6859cac,Insurance,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,97bde9dbf0f8848cbff7,Insurance,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,f83a33634fa5e69d3381,Insurance,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,02ef4f2b922b24289b01,Legal and compliance,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,20cb35fef9cc54ecea1b,Legal and compliance,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,33ecdfa75dac6994b72b,Legal and compliance,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,4fbee139786c8b354df0,Legal and compliance,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,95ba7eb1b339e62aebb2,Legal and compliance,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,99d2dfa7d58450895c3b,Legal and compliance,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,3e250e450cbffb4c151c,Manufacturing and logistics,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,60a597f9b4f0a7bb732f,Manufacturing and logistics,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,8f08089f878ea1b1cc42,Manufacturing and logistics,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,a1a9c3b4abf05a10cdd8,Manufacturing and logistics,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,af5b2bc57ccae9acada9,Manufacturing and logistics,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,e0a0dafddafe48032fcc,Manufacturing and logistics,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,58e16dc02787d77ad16c,Marketing,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,60d7403ba1052c6d6b23,Marketing,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,69588944ec8b50d4808e,Marketing,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,77262abfa0174ad54593,Marketing,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,8751e167a91f02a29562,Marketing,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,e5dff3f1b8b4a745a5c7,Marketing,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,0fe5ba1f7891eed89abd,Operations,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,61567c452f98ece77f69,Operations,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,80c9317d8ac0714736f0,Operations,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,991feed40178d02a89e2,Operations,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,b4d45a3fe9605e0019f3,Operations,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,f862a32bcf9f29597d04,Operations,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,38f167960de0acf5b7e1,Professional services,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,86de8231b5d8d7d8b37b,Professional services,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,876db3e0f6e7c9ed5313,Professional services,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,d1b62610d302e5702d38,Professional services,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,e036002b1d5f789784ea,Professional services,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,eb4272d3fe40ffdd5257,Professional services,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,022e3f5d9df20414b27a,Real estate,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,8d6889290e1151ff3e0f,Real estate,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,938a4b279050267e808e,Real estate,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,990d86583b8216e8fdef,Real estate,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,b6551f4b4a34d3b85906,Real estate,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,d585f15672bfdc9c3669,Real estate,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,1e7be3c3bb5f226ad84e,Recruiting,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,2fba579d1c232701f0bb,Recruiting,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,4cf47134a5de48e4701c,Recruiting,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,92df2ffb937ecc123e57,Recruiting,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,bd034b110f18b5307b95,Recruiting,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,df763ea1f6dbeeff1586,Recruiting,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,1f6818103e132da03102,Retail,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,58cdef720f3c1e91b26d,Retail,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,5ed817ab7e5b4eaafbd7,Retail,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,a69966fb78639a0e98df,Retail,1,0,1,0,0,0,1,0,1,0,previous,previous
+always-first,afb60ca942e85d248c12,Retail,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,c8aa5356044ff029acb9,Retail,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,1a98dab47c77324014aa,Software,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,269b0e25869b10632406,Software,1,1,0,0,0,0,1,0,0,0,current,current
+always-first,75d13b159543d0272ba3,Software,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,a05f40d963df7e7e55b4,Software,1,0,0,1,0,0,1,0,0,0,related,related
+always-first,b5ba903e8acb3af86ae5,Software,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+always-first,fbf6832fc0112ea6fb23,Software,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+random,4da765f257b0978ee632,Construction,1,0,0,0,1,0,1,0,0,0,related,related
+random,a5f9af064209d932522d,Construction,0,0,0,0,0,0,0,1,0,0,administrative,related
+random,ac8d3d1c2c47693b8414,Construction,2,1,0,1,0,0,0,1,0,0,current,related
+random,c6e91c63f3196a9950a3,Construction,2,1,0,1,0,0,0,1,0,0,current,related
+random,e09f822945b09492965e,Construction,0,0,0,0,0,0,0,1,0,0,administrative,related
+random,e58302db48e06a8bdf1c,Construction,2,0,0,1,1,0,0,1,0,0,related,administrative
+random,6cee97b1a4c9d4f9971b,Finance,2,1,0,1,0,0,1,0,0,0,current,current
+random,7d03a63ffd75ceb00eb2,Finance,0,0,0,0,0,0,0,1,0,0,administrative,current
+random,998e5993a8557e53d620,Finance,2,1,0,1,0,0,0,1,0,0,current,administrative
+random,cdb1cf82b164966d724f,Finance,0,0,0,0,0,0,0,1,0,0,administrative,related
+random,ee74e2f04e01745ba12d,Finance,1,1,0,0,0,0,0,1,0,0,current,administrative
+random,fa80ef3e54e1710f1d3f,Finance,0,0,0,0,0,0,0,1,1,0,previous,current
+random,2d2d7ad223040cf3bc6c,Healthcare,2,0,0,1,1,0,0,1,1,0,previous,administrative
+random,6a7a2c1b0fa6fff18577,Healthcare,1,0,0,0,1,0,0,1,0,0,administrative,current
+random,7fe2f61a31f16a5b5488,Healthcare,0,0,0,0,0,0,0,1,0,0,related,administrative
+random,a70b4543700df9bb9e8f,Healthcare,2,0,1,1,0,0,1,0,1,0,previous,previous
+random,b8d81fa2a92d9612f5e6,Healthcare,0,0,0,0,0,0,0,1,1,0,previous,current
+random,bd18bc04266e0129dc15,Healthcare,1,0,1,0,0,0,0,1,0,0,related,previous
+random,93b086acf0ff91c507db,Home services,0,0,0,0,0,0,0,1,1,0,previous,related
+random,c2c4846d09fff03896de,Home services,2,0,1,1,0,0,0,1,0,0,administrative,previous
+random,d9abf28131969d936ea0,Home services,2,0,1,0,1,0,0,1,0,0,administrative,previous
+random,e6c6e01276d2a3dfdd2d,Home services,0,0,0,0,0,0,0,1,1,0,previous,related
+random,ef785c86d8da1698ab1e,Home services,1,0,0,0,1,0,0,1,1,0,previous,administrative
+random,f31360ad8f31285c7d86,Home services,2,1,1,0,0,1,0,0,0,0,current,previous
+random,017f24714fe366ad226e,Hospitality,1,0,1,0,0,0,1,0,1,0,previous,previous
+random,4966ba105e92b232e453,Hospitality,2,1,1,0,0,1,0,0,0,0,current,previous
+random,b47b107997c053510250,Hospitality,1,0,1,0,0,0,1,0,1,0,previous,previous
+random,ca321bb53d0256a9d58c,Hospitality,1,0,0,0,1,0,0,1,0,0,related,administrative
+random,d9f4e628e407fb190c65,Hospitality,2,1,1,0,0,1,0,0,0,0,current,previous
+random,eed63e86c10e8be930bf,Hospitality,0,0,0,0,0,0,1,0,0,0,administrative,administrative
+random,177ada04d797e55177c1,Insurance,1,0,0,0,1,0,0,1,0,0,administrative,related
+random,26a4565e77720048037a,Insurance,0,0,0,0,0,0,1,0,0,0,related,related
+random,2e1d5197560e6b742601,Insurance,1,1,0,0,0,0,1,0,0,0,current,current
+random,7e6148c45d81b6859cac,Insurance,0,0,0,0,0,0,1,0,0,0,related,related
+random,97bde9dbf0f8848cbff7,Insurance,1,0,1,0,0,0,1,0,1,0,previous,previous
+random,f83a33634fa5e69d3381,Insurance,0,0,0,0,0,0,1,0,0,0,related,related
+random,02ef4f2b922b24289b01,Legal and compliance,0,0,0,0,0,0,1,0,0,0,administrative,administrative
+random,20cb35fef9cc54ecea1b,Legal and compliance,1,1,0,0,0,0,0,1,0,0,current,related
+random,33ecdfa75dac6994b72b,Legal and compliance,0,0,0,0,0,0,0,1,0,0,related,current
+random,4fbee139786c8b354df0,Legal and compliance,0,0,0,0,0,0,0,1,1,0,previous,administrative
+random,95ba7eb1b339e62aebb2,Legal and compliance,1,0,0,0,1,0,0,1,0,0,related,administrative
+random,99d2dfa7d58450895c3b,Legal and compliance,1,0,0,1,0,0,0,1,1,0,previous,current
+random,3e250e450cbffb4c151c,Manufacturing and logistics,2,1,0,0,1,0,1,0,0,0,current,current
+random,60a597f9b4f0a7bb732f,Manufacturing and logistics,2,1,0,1,0,0,0,1,0,0,current,related
+random,8f08089f878ea1b1cc42,Manufacturing and logistics,1,0,0,0,1,0,0,1,0,0,related,administrative
+random,a1a9c3b4abf05a10cdd8,Manufacturing and logistics,1,0,0,0,1,0,0,1,1,0,previous,administrative
+random,af5b2bc57ccae9acada9,Manufacturing and logistics,1,1,0,0,0,0,0,1,0,0,current,administrative
+random,e0a0dafddafe48032fcc,Manufacturing and logistics,2,0,1,0,1,0,0,1,0,0,administrative,previous
+random,58e16dc02787d77ad16c,Marketing,1,0,0,0,1,0,0,1,1,0,previous,related
+random,60d7403ba1052c6d6b23,Marketing,0,0,0,0,0,0,0,1,1,0,previous,related
+random,69588944ec8b50d4808e,Marketing,2,0,1,0,1,0,0,1,0,0,administrative,previous
+random,77262abfa0174ad54593,Marketing,2,1,0,1,0,0,0,1,0,0,current,related
+random,8751e167a91f02a29562,Marketing,1,1,0,0,0,0,1,0,0,0,current,current
+random,e5dff3f1b8b4a745a5c7,Marketing,2,1,0,1,0,0,1,0,0,0,current,current
+random,0fe5ba1f7891eed89abd,Operations,1,0,1,0,0,0,1,0,1,0,previous,previous
+random,61567c452f98ece77f69,Operations,2,1,0,0,1,0,1,0,0,0,current,current
+random,80c9317d8ac0714736f0,Operations,1,0,1,0,0,0,0,1,0,0,related,previous
+random,991feed40178d02a89e2,Operations,0,0,0,0,0,0,1,0,0,0,administrative,administrative
+random,b4d45a3fe9605e0019f3,Operations,1,0,1,0,0,0,1,0,1,0,previous,previous
+random,f862a32bcf9f29597d04,Operations,0,0,0,0,0,0,0,1,1,0,previous,administrative
+random,38f167960de0acf5b7e1,Professional services,1,0,0,1,0,0,0,1,1,0,previous,current
+random,86de8231b5d8d7d8b37b,Professional services,0,0,0,0,0,0,0,1,0,0,administrative,related
+random,876db3e0f6e7c9ed5313,Professional services,0,0,0,0,0,0,0,1,0,0,related,current
+random,d1b62610d302e5702d38,Professional services,1,1,0,0,0,0,0,1,0,0,current,administrative
+random,e036002b1d5f789784ea,Professional services,0,0,0,0,0,0,0,1,1,0,previous,current
+random,eb4272d3fe40ffdd5257,Professional services,2,0,1,1,0,0,0,1,0,0,related,previous
+random,022e3f5d9df20414b27a,Real estate,1,0,1,0,0,0,1,0,1,0,previous,previous
+random,8d6889290e1151ff3e0f,Real estate,2,0,1,1,0,0,0,1,0,0,related,previous
+random,938a4b279050267e808e,Real estate,1,0,1,0,0,0,0,1,0,0,administrative,previous
+random,990d86583b8216e8fdef,Real estate,0,0,0,0,0,0,0,1,1,0,previous,current
+random,b6551f4b4a34d3b85906,Real estate,0,0,0,0,0,0,0,1,1,0,previous,related
+random,d585f15672bfdc9c3669,Real estate,1,0,0,0,1,0,0,1,0,0,related,current
+random,1e7be3c3bb5f226ad84e,Recruiting,2,0,0,1,1,0,0,1,0,0,administrative,current
+random,2fba579d1c232701f0bb,Recruiting,1,0,1,0,0,0,0,1,0,0,administrative,previous
+random,4cf47134a5de48e4701c,Recruiting,3,1,1,0,1,1,0,0,0,0,current,previous
+random,92df2ffb937ecc123e57,Recruiting,1,0,0,0,1,0,0,1,0,0,related,administrative
+random,bd034b110f18b5307b95,Recruiting,1,1,0,0,0,0,0,1,0,0,current,related
+random,df763ea1f6dbeeff1586,Recruiting,0,0,0,0,0,0,1,0,0,0,administrative,administrative
+random,1f6818103e132da03102,Retail,1,0,1,0,0,0,0,1,0,0,administrative,previous
+random,58cdef720f3c1e91b26d,Retail,0,0,0,0,0,0,0,1,0,0,administrative,related
+random,5ed817ab7e5b4eaafbd7,Retail,1,0,0,0,1,0,1,0,0,0,administrative,administrative
+random,a69966fb78639a0e98df,Retail,2,1,1,0,0,1,0,0,0,0,current,previous
+random,afb60ca942e85d248c12,Retail,1,0,0,1,0,0,1,0,0,0,administrative,administrative
+random,c8aa5356044ff029acb9,Retail,1,0,1,0,0,0,0,1,0,0,related,previous
+random,1a98dab47c77324014aa,Software,2,1,0,1,0,0,0,1,0,0,current,related
+random,269b0e25869b10632406,Software,0,0,0,0,0,0,0,1,0,0,administrative,current
+random,75d13b159543d0272ba3,Software,1,1,0,0,0,0,0,1,0,0,current,administrative
+random,a05f40d963df7e7e55b4,Software,1,1,0,0,0,0,1,0,0,0,current,current
+random,b5ba903e8acb3af86ae5,Software,2,0,0,1,1,0,0,1,0,0,administrative,related
+random,fbf6832fc0112ea6fb23,Software,1,1,0,0,0,0,0,1,0,0,current,related
+bm25,4da765f257b0978ee632,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,a5f9af064209d932522d,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,ac8d3d1c2c47693b8414,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,c6e91c63f3196a9950a3,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,e09f822945b09492965e,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,e58302db48e06a8bdf1c,Construction,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,6cee97b1a4c9d4f9971b,Finance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,7d03a63ffd75ceb00eb2,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,998e5993a8557e53d620,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,cdb1cf82b164966d724f,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,ee74e2f04e01745ba12d,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,fa80ef3e54e1710f1d3f,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,2d2d7ad223040cf3bc6c,Healthcare,3,1,0,1,1,0,1,0,0,0,current,current
+bm25,6a7a2c1b0fa6fff18577,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,7fe2f61a31f16a5b5488,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,a70b4543700df9bb9e8f,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,b8d81fa2a92d9612f5e6,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,bd18bc04266e0129dc15,Healthcare,2,0,1,1,0,0,1,0,1,0,previous,previous
+bm25,93b086acf0ff91c507db,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,c2c4846d09fff03896de,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,d9abf28131969d936ea0,Home services,3,0,1,1,1,0,0,1,0,0,administrative,previous
+bm25,e6c6e01276d2a3dfdd2d,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,ef785c86d8da1698ab1e,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,f31360ad8f31285c7d86,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,017f24714fe366ad226e,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,4966ba105e92b232e453,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,b47b107997c053510250,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,ca321bb53d0256a9d58c,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,d9f4e628e407fb190c65,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,eed63e86c10e8be930bf,Hospitality,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,177ada04d797e55177c1,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,26a4565e77720048037a,Insurance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,2e1d5197560e6b742601,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,7e6148c45d81b6859cac,Insurance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,97bde9dbf0f8848cbff7,Insurance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,f83a33634fa5e69d3381,Insurance,3,1,0,1,1,0,0,1,0,0,current,related
+bm25,02ef4f2b922b24289b01,Legal and compliance,2,0,0,1,1,0,0,1,1,0,previous,current
+bm25,20cb35fef9cc54ecea1b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,33ecdfa75dac6994b72b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,4fbee139786c8b354df0,Legal and compliance,3,1,0,1,1,0,1,0,0,0,current,current
+bm25,95ba7eb1b339e62aebb2,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,99d2dfa7d58450895c3b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,3e250e450cbffb4c151c,Manufacturing and logistics,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,60a597f9b4f0a7bb732f,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,8f08089f878ea1b1cc42,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,a1a9c3b4abf05a10cdd8,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,af5b2bc57ccae9acada9,Manufacturing and logistics,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,e0a0dafddafe48032fcc,Manufacturing and logistics,3,1,0,1,1,0,1,0,0,0,current,current
+bm25,58e16dc02787d77ad16c,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,60d7403ba1052c6d6b23,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,69588944ec8b50d4808e,Marketing,3,0,1,1,1,0,0,1,0,0,related,previous
+bm25,77262abfa0174ad54593,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,8751e167a91f02a29562,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,e5dff3f1b8b4a745a5c7,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,0fe5ba1f7891eed89abd,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,61567c452f98ece77f69,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,80c9317d8ac0714736f0,Operations,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,991feed40178d02a89e2,Operations,3,1,0,1,1,0,1,0,0,0,current,current
+bm25,b4d45a3fe9605e0019f3,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,f862a32bcf9f29597d04,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,38f167960de0acf5b7e1,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,86de8231b5d8d7d8b37b,Professional services,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,876db3e0f6e7c9ed5313,Professional services,3,1,0,1,1,0,1,0,0,0,current,current
+bm25,d1b62610d302e5702d38,Professional services,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,e036002b1d5f789784ea,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,eb4272d3fe40ffdd5257,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,022e3f5d9df20414b27a,Real estate,3,0,1,1,1,0,0,1,0,0,related,previous
+bm25,8d6889290e1151ff3e0f,Real estate,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,938a4b279050267e808e,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,990d86583b8216e8fdef,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,b6551f4b4a34d3b85906,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,d585f15672bfdc9c3669,Real estate,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,1e7be3c3bb5f226ad84e,Recruiting,3,1,0,1,1,0,1,0,0,0,current,current
+bm25,2fba579d1c232701f0bb,Recruiting,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,4cf47134a5de48e4701c,Recruiting,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,92df2ffb937ecc123e57,Recruiting,3,0,1,1,1,0,0,1,0,0,related,previous
+bm25,bd034b110f18b5307b95,Recruiting,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,df763ea1f6dbeeff1586,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,1f6818103e132da03102,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,58cdef720f3c1e91b26d,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,5ed817ab7e5b4eaafbd7,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,a69966fb78639a0e98df,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,afb60ca942e85d248c12,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,c8aa5356044ff029acb9,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,1a98dab47c77324014aa,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,269b0e25869b10632406,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,75d13b159543d0272ba3,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,a05f40d963df7e7e55b4,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+bm25,b5ba903e8acb3af86ae5,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+bm25,fbf6832fc0112ea6fb23,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,4da765f257b0978ee632,Construction,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,a5f9af064209d932522d,Construction,3,1,0,1,1,0,1,0,0,0,current,current
+minilm,ac8d3d1c2c47693b8414,Construction,3,0,1,1,1,0,0,1,0,0,related,previous
+minilm,c6e91c63f3196a9950a3,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,e09f822945b09492965e,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,e58302db48e06a8bdf1c,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,6cee97b1a4c9d4f9971b,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,7d03a63ffd75ceb00eb2,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,998e5993a8557e53d620,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,cdb1cf82b164966d724f,Finance,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,ee74e2f04e01745ba12d,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,fa80ef3e54e1710f1d3f,Finance,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,2d2d7ad223040cf3bc6c,Healthcare,3,1,0,1,1,0,1,0,0,0,current,current
+minilm,6a7a2c1b0fa6fff18577,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,7fe2f61a31f16a5b5488,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,a70b4543700df9bb9e8f,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,b8d81fa2a92d9612f5e6,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,bd18bc04266e0129dc15,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,93b086acf0ff91c507db,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,c2c4846d09fff03896de,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,d9abf28131969d936ea0,Home services,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,e6c6e01276d2a3dfdd2d,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,ef785c86d8da1698ab1e,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,f31360ad8f31285c7d86,Home services,2,0,0,1,1,0,0,1,1,0,previous,current
+minilm,017f24714fe366ad226e,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,4966ba105e92b232e453,Hospitality,3,1,1,1,0,1,0,0,0,0,current,previous
+minilm,b47b107997c053510250,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,ca321bb53d0256a9d58c,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,d9f4e628e407fb190c65,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,eed63e86c10e8be930bf,Hospitality,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,177ada04d797e55177c1,Insurance,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,26a4565e77720048037a,Insurance,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,2e1d5197560e6b742601,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,7e6148c45d81b6859cac,Insurance,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,97bde9dbf0f8848cbff7,Insurance,2,0,0,1,1,0,0,1,1,0,previous,current
+minilm,f83a33634fa5e69d3381,Insurance,3,1,0,1,1,0,1,0,0,0,current,current
+minilm,02ef4f2b922b24289b01,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,20cb35fef9cc54ecea1b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,33ecdfa75dac6994b72b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,4fbee139786c8b354df0,Legal and compliance,2,0,0,1,1,0,0,1,1,0,previous,current
+minilm,95ba7eb1b339e62aebb2,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,99d2dfa7d58450895c3b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,3e250e450cbffb4c151c,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,60a597f9b4f0a7bb732f,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,8f08089f878ea1b1cc42,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,a1a9c3b4abf05a10cdd8,Manufacturing and logistics,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,af5b2bc57ccae9acada9,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,e0a0dafddafe48032fcc,Manufacturing and logistics,3,1,0,1,1,0,1,0,0,0,current,current
+minilm,58e16dc02787d77ad16c,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,60d7403ba1052c6d6b23,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,69588944ec8b50d4808e,Marketing,3,0,1,1,1,0,0,1,0,0,related,previous
+minilm,77262abfa0174ad54593,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,8751e167a91f02a29562,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,e5dff3f1b8b4a745a5c7,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,0fe5ba1f7891eed89abd,Operations,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,61567c452f98ece77f69,Operations,3,0,1,1,1,0,0,1,0,0,related,previous
+minilm,80c9317d8ac0714736f0,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,991feed40178d02a89e2,Operations,3,1,0,1,1,0,1,0,0,0,current,current
+minilm,b4d45a3fe9605e0019f3,Operations,3,0,1,1,1,0,0,1,0,0,related,previous
+minilm,f862a32bcf9f29597d04,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,38f167960de0acf5b7e1,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,86de8231b5d8d7d8b37b,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,876db3e0f6e7c9ed5313,Professional services,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,d1b62610d302e5702d38,Professional services,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,e036002b1d5f789784ea,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,eb4272d3fe40ffdd5257,Professional services,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,022e3f5d9df20414b27a,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,8d6889290e1151ff3e0f,Real estate,3,1,0,1,1,0,1,0,0,0,current,current
+minilm,938a4b279050267e808e,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,990d86583b8216e8fdef,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,b6551f4b4a34d3b85906,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,d585f15672bfdc9c3669,Real estate,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,1e7be3c3bb5f226ad84e,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,2fba579d1c232701f0bb,Recruiting,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,4cf47134a5de48e4701c,Recruiting,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,92df2ffb937ecc123e57,Recruiting,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,bd034b110f18b5307b95,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,df763ea1f6dbeeff1586,Recruiting,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,1f6818103e132da03102,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,58cdef720f3c1e91b26d,Retail,2,0,0,1,1,0,0,1,1,0,previous,current
+minilm,5ed817ab7e5b4eaafbd7,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,a69966fb78639a0e98df,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,afb60ca942e85d248c12,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,c8aa5356044ff029acb9,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,1a98dab47c77324014aa,Software,3,1,0,1,1,0,1,0,0,0,current,current
+minilm,269b0e25869b10632406,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,75d13b159543d0272ba3,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,a05f40d963df7e7e55b4,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+minilm,b5ba903e8acb3af86ae5,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+minilm,fbf6832fc0112ea6fb23,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,4da765f257b0978ee632,Construction,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,a5f9af064209d932522d,Construction,3,1,1,0,1,1,0,0,0,0,current,previous
+mpnet,ac8d3d1c2c47693b8414,Construction,3,0,1,1,1,0,0,1,0,0,related,previous
+mpnet,c6e91c63f3196a9950a3,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,e09f822945b09492965e,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,e58302db48e06a8bdf1c,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,6cee97b1a4c9d4f9971b,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,7d03a63ffd75ceb00eb2,Finance,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,998e5993a8557e53d620,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,cdb1cf82b164966d724f,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,ee74e2f04e01745ba12d,Finance,3,0,1,1,1,0,0,1,0,0,related,previous
+mpnet,fa80ef3e54e1710f1d3f,Finance,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,2d2d7ad223040cf3bc6c,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,6a7a2c1b0fa6fff18577,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,7fe2f61a31f16a5b5488,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,a70b4543700df9bb9e8f,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,b8d81fa2a92d9612f5e6,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,bd18bc04266e0129dc15,Healthcare,2,0,0,1,1,0,0,1,1,0,previous,current
+mpnet,93b086acf0ff91c507db,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,c2c4846d09fff03896de,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,d9abf28131969d936ea0,Home services,3,0,1,1,1,0,0,1,0,0,administrative,previous
+mpnet,e6c6e01276d2a3dfdd2d,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,ef785c86d8da1698ab1e,Home services,3,0,1,1,1,0,0,1,0,0,related,previous
+mpnet,f31360ad8f31285c7d86,Home services,2,0,0,1,1,0,0,1,1,0,previous,current
+mpnet,017f24714fe366ad226e,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,4966ba105e92b232e453,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,b47b107997c053510250,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,ca321bb53d0256a9d58c,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,d9f4e628e407fb190c65,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,eed63e86c10e8be930bf,Hospitality,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,177ada04d797e55177c1,Insurance,2,0,0,1,1,0,0,1,1,0,previous,current
+mpnet,26a4565e77720048037a,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,2e1d5197560e6b742601,Insurance,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,7e6148c45d81b6859cac,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,97bde9dbf0f8848cbff7,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,f83a33634fa5e69d3381,Insurance,3,1,0,1,1,0,1,0,0,0,current,current
+mpnet,02ef4f2b922b24289b01,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,20cb35fef9cc54ecea1b,Legal and compliance,3,0,1,1,1,0,0,1,0,0,related,previous
+mpnet,33ecdfa75dac6994b72b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,4fbee139786c8b354df0,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,95ba7eb1b339e62aebb2,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,99d2dfa7d58450895c3b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,3e250e450cbffb4c151c,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,60a597f9b4f0a7bb732f,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,8f08089f878ea1b1cc42,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,a1a9c3b4abf05a10cdd8,Manufacturing and logistics,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,af5b2bc57ccae9acada9,Manufacturing and logistics,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,e0a0dafddafe48032fcc,Manufacturing and logistics,3,1,0,1,1,0,1,0,0,0,current,current
+mpnet,58e16dc02787d77ad16c,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,60d7403ba1052c6d6b23,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,69588944ec8b50d4808e,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,77262abfa0174ad54593,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,8751e167a91f02a29562,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,e5dff3f1b8b4a745a5c7,Marketing,3,1,0,1,1,0,1,0,0,0,current,current
+mpnet,0fe5ba1f7891eed89abd,Operations,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,61567c452f98ece77f69,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,80c9317d8ac0714736f0,Operations,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,991feed40178d02a89e2,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,b4d45a3fe9605e0019f3,Operations,3,0,1,1,1,0,0,1,0,0,related,previous
+mpnet,f862a32bcf9f29597d04,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,38f167960de0acf5b7e1,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,86de8231b5d8d7d8b37b,Professional services,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,876db3e0f6e7c9ed5313,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,d1b62610d302e5702d38,Professional services,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,e036002b1d5f789784ea,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,eb4272d3fe40ffdd5257,Professional services,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,022e3f5d9df20414b27a,Real estate,2,0,0,1,1,0,0,1,0,0,related,current
+mpnet,8d6889290e1151ff3e0f,Real estate,3,1,0,1,1,0,1,0,0,0,current,current
+mpnet,938a4b279050267e808e,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,990d86583b8216e8fdef,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,b6551f4b4a34d3b85906,Real estate,2,0,0,1,1,0,0,1,1,0,previous,current
+mpnet,d585f15672bfdc9c3669,Real estate,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,1e7be3c3bb5f226ad84e,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,2fba579d1c232701f0bb,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,4cf47134a5de48e4701c,Recruiting,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,92df2ffb937ecc123e57,Recruiting,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,bd034b110f18b5307b95,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,df763ea1f6dbeeff1586,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,1f6818103e132da03102,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,58cdef720f3c1e91b26d,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,5ed817ab7e5b4eaafbd7,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,a69966fb78639a0e98df,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,afb60ca942e85d248c12,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,c8aa5356044ff029acb9,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,1a98dab47c77324014aa,Software,3,1,0,1,1,0,1,0,0,0,current,current
+mpnet,269b0e25869b10632406,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,75d13b159543d0272ba3,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,a05f40d963df7e7e55b4,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+mpnet,b5ba903e8acb3af86ae5,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+mpnet,fbf6832fc0112ea6fb23,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,4da765f257b0978ee632,Construction,3,0,1,1,1,0,0,1,0,0,related,previous
+e5,a5f9af064209d932522d,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,ac8d3d1c2c47693b8414,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,c6e91c63f3196a9950a3,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,e09f822945b09492965e,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,e58302db48e06a8bdf1c,Construction,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,6cee97b1a4c9d4f9971b,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,7d03a63ffd75ceb00eb2,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,998e5993a8557e53d620,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,cdb1cf82b164966d724f,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,ee74e2f04e01745ba12d,Finance,3,1,0,1,1,0,1,0,0,0,current,current
+e5,fa80ef3e54e1710f1d3f,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,2d2d7ad223040cf3bc6c,Healthcare,3,1,0,1,1,0,1,0,0,0,current,current
+e5,6a7a2c1b0fa6fff18577,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,7fe2f61a31f16a5b5488,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,a70b4543700df9bb9e8f,Healthcare,3,1,0,1,1,0,1,0,0,0,current,current
+e5,b8d81fa2a92d9612f5e6,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,bd18bc04266e0129dc15,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,93b086acf0ff91c507db,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,c2c4846d09fff03896de,Home services,2,0,0,1,1,0,0,1,0,0,related,current
+e5,d9abf28131969d936ea0,Home services,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,e6c6e01276d2a3dfdd2d,Home services,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,ef785c86d8da1698ab1e,Home services,2,0,0,1,1,0,0,1,0,0,related,current
+e5,f31360ad8f31285c7d86,Home services,2,0,0,1,1,0,0,1,0,0,related,current
+e5,017f24714fe366ad226e,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,4966ba105e92b232e453,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,b47b107997c053510250,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,ca321bb53d0256a9d58c,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,d9f4e628e407fb190c65,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,eed63e86c10e8be930bf,Hospitality,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,177ada04d797e55177c1,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,26a4565e77720048037a,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,2e1d5197560e6b742601,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,7e6148c45d81b6859cac,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,97bde9dbf0f8848cbff7,Insurance,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,f83a33634fa5e69d3381,Insurance,3,1,0,1,1,0,1,0,0,0,current,current
+e5,02ef4f2b922b24289b01,Legal and compliance,3,1,0,1,1,0,1,0,0,0,current,current
+e5,20cb35fef9cc54ecea1b,Legal and compliance,3,0,1,1,1,0,0,1,0,0,related,previous
+e5,33ecdfa75dac6994b72b,Legal and compliance,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,4fbee139786c8b354df0,Legal and compliance,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,95ba7eb1b339e62aebb2,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,99d2dfa7d58450895c3b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,3e250e450cbffb4c151c,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,60a597f9b4f0a7bb732f,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,8f08089f878ea1b1cc42,Manufacturing and logistics,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,a1a9c3b4abf05a10cdd8,Manufacturing and logistics,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,af5b2bc57ccae9acada9,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,e0a0dafddafe48032fcc,Manufacturing and logistics,3,1,0,1,1,0,1,0,0,0,current,current
+e5,58e16dc02787d77ad16c,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,60d7403ba1052c6d6b23,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,69588944ec8b50d4808e,Marketing,3,1,0,1,1,0,1,0,0,0,current,current
+e5,77262abfa0174ad54593,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,8751e167a91f02a29562,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,e5dff3f1b8b4a745a5c7,Marketing,3,1,0,1,1,0,1,0,0,0,current,current
+e5,0fe5ba1f7891eed89abd,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,61567c452f98ece77f69,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,80c9317d8ac0714736f0,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,991feed40178d02a89e2,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,b4d45a3fe9605e0019f3,Operations,3,0,1,1,1,0,0,1,0,0,related,previous
+e5,f862a32bcf9f29597d04,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,38f167960de0acf5b7e1,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,86de8231b5d8d7d8b37b,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,876db3e0f6e7c9ed5313,Professional services,3,1,0,1,1,0,1,0,0,0,current,current
+e5,d1b62610d302e5702d38,Professional services,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,e036002b1d5f789784ea,Professional services,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,eb4272d3fe40ffdd5257,Professional services,3,1,0,1,1,0,1,0,0,0,current,current
+e5,022e3f5d9df20414b27a,Real estate,3,1,0,1,1,0,1,0,0,0,current,current
+e5,8d6889290e1151ff3e0f,Real estate,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,938a4b279050267e808e,Real estate,3,1,0,1,1,0,1,0,0,0,current,current
+e5,990d86583b8216e8fdef,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,b6551f4b4a34d3b85906,Real estate,2,0,0,1,1,0,0,1,0,0,related,current
+e5,d585f15672bfdc9c3669,Real estate,2,1,0,0,1,0,1,0,0,0,current,current
+e5,1e7be3c3bb5f226ad84e,Recruiting,3,1,0,1,1,0,1,0,0,0,current,current
+e5,2fba579d1c232701f0bb,Recruiting,3,1,0,1,1,0,1,0,0,0,current,current
+e5,4cf47134a5de48e4701c,Recruiting,3,1,0,1,1,0,1,0,0,0,current,current
+e5,92df2ffb937ecc123e57,Recruiting,3,0,1,1,1,0,0,1,0,0,related,previous
+e5,bd034b110f18b5307b95,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,df763ea1f6dbeeff1586,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,1f6818103e132da03102,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,58cdef720f3c1e91b26d,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,5ed817ab7e5b4eaafbd7,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,a69966fb78639a0e98df,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,afb60ca942e85d248c12,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,c8aa5356044ff029acb9,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,1a98dab47c77324014aa,Software,3,1,0,1,1,0,1,0,0,0,current,current
+e5,269b0e25869b10632406,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,75d13b159543d0272ba3,Software,3,1,0,1,1,0,1,0,0,0,current,current
+e5,a05f40d963df7e7e55b4,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+e5,b5ba903e8acb3af86ae5,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+e5,fbf6832fc0112ea6fb23,Software,2,0,0,1,1,0,0,1,1,0,previous,current
+bge,4da765f257b0978ee632,Construction,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,a5f9af064209d932522d,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,ac8d3d1c2c47693b8414,Construction,3,0,1,1,1,0,0,1,0,0,related,previous
+bge,c6e91c63f3196a9950a3,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,e09f822945b09492965e,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,e58302db48e06a8bdf1c,Construction,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,6cee97b1a4c9d4f9971b,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,7d03a63ffd75ceb00eb2,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,998e5993a8557e53d620,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,cdb1cf82b164966d724f,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,ee74e2f04e01745ba12d,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,fa80ef3e54e1710f1d3f,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,2d2d7ad223040cf3bc6c,Healthcare,3,1,0,1,1,0,1,0,0,0,current,current
+bge,6a7a2c1b0fa6fff18577,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,7fe2f61a31f16a5b5488,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,a70b4543700df9bb9e8f,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,b8d81fa2a92d9612f5e6,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,bd18bc04266e0129dc15,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,93b086acf0ff91c507db,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,c2c4846d09fff03896de,Home services,3,0,1,1,1,0,0,1,0,0,related,previous
+bge,d9abf28131969d936ea0,Home services,3,0,1,1,1,0,0,1,0,0,administrative,previous
+bge,e6c6e01276d2a3dfdd2d,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,ef785c86d8da1698ab1e,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,f31360ad8f31285c7d86,Home services,2,0,0,1,1,0,0,1,1,0,previous,current
+bge,017f24714fe366ad226e,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,4966ba105e92b232e453,Hospitality,3,1,1,1,0,1,0,0,0,0,current,previous
+bge,b47b107997c053510250,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,ca321bb53d0256a9d58c,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,d9f4e628e407fb190c65,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,eed63e86c10e8be930bf,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,177ada04d797e55177c1,Insurance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,26a4565e77720048037a,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,2e1d5197560e6b742601,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,7e6148c45d81b6859cac,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,97bde9dbf0f8848cbff7,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,f83a33634fa5e69d3381,Insurance,3,1,0,1,1,0,1,0,0,0,current,current
+bge,02ef4f2b922b24289b01,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,20cb35fef9cc54ecea1b,Legal and compliance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,33ecdfa75dac6994b72b,Legal and compliance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,4fbee139786c8b354df0,Legal and compliance,3,1,0,1,1,0,1,0,0,0,current,current
+bge,95ba7eb1b339e62aebb2,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,99d2dfa7d58450895c3b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,3e250e450cbffb4c151c,Manufacturing and logistics,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,60a597f9b4f0a7bb732f,Manufacturing and logistics,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,8f08089f878ea1b1cc42,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,a1a9c3b4abf05a10cdd8,Manufacturing and logistics,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,af5b2bc57ccae9acada9,Manufacturing and logistics,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,e0a0dafddafe48032fcc,Manufacturing and logistics,3,1,0,1,1,0,1,0,0,0,current,current
+bge,58e16dc02787d77ad16c,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,60d7403ba1052c6d6b23,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,69588944ec8b50d4808e,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,77262abfa0174ad54593,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,8751e167a91f02a29562,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,e5dff3f1b8b4a745a5c7,Marketing,3,1,0,1,1,0,1,0,0,0,current,current
+bge,0fe5ba1f7891eed89abd,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,61567c452f98ece77f69,Operations,3,0,1,1,1,0,0,1,0,0,related,previous
+bge,80c9317d8ac0714736f0,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,991feed40178d02a89e2,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,b4d45a3fe9605e0019f3,Operations,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,f862a32bcf9f29597d04,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,38f167960de0acf5b7e1,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,86de8231b5d8d7d8b37b,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,876db3e0f6e7c9ed5313,Professional services,3,1,0,1,1,0,1,0,0,0,current,current
+bge,d1b62610d302e5702d38,Professional services,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,e036002b1d5f789784ea,Professional services,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,eb4272d3fe40ffdd5257,Professional services,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,022e3f5d9df20414b27a,Real estate,3,0,1,1,1,0,0,1,0,0,related,previous
+bge,8d6889290e1151ff3e0f,Real estate,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,938a4b279050267e808e,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,990d86583b8216e8fdef,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,b6551f4b4a34d3b85906,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,d585f15672bfdc9c3669,Real estate,3,1,1,0,1,1,0,0,0,0,current,previous
+bge,1e7be3c3bb5f226ad84e,Recruiting,3,1,0,1,1,0,1,0,0,0,current,current
+bge,2fba579d1c232701f0bb,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,4cf47134a5de48e4701c,Recruiting,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,92df2ffb937ecc123e57,Recruiting,3,0,1,1,1,0,0,1,0,0,related,previous
+bge,bd034b110f18b5307b95,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,df763ea1f6dbeeff1586,Recruiting,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,1f6818103e132da03102,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,58cdef720f3c1e91b26d,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,5ed817ab7e5b4eaafbd7,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,a69966fb78639a0e98df,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,afb60ca942e85d248c12,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,c8aa5356044ff029acb9,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,1a98dab47c77324014aa,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,269b0e25869b10632406,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,75d13b159543d0272ba3,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,a05f40d963df7e7e55b4,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+bge,b5ba903e8acb3af86ae5,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge,fbf6832fc0112ea6fb23,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,4da765f257b0978ee632,Construction,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,a5f9af064209d932522d,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,ac8d3d1c2c47693b8414,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,c6e91c63f3196a9950a3,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,e09f822945b09492965e,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,e58302db48e06a8bdf1c,Construction,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,6cee97b1a4c9d4f9971b,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,7d03a63ffd75ceb00eb2,Finance,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,998e5993a8557e53d620,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,cdb1cf82b164966d724f,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,ee74e2f04e01745ba12d,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,fa80ef3e54e1710f1d3f,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,2d2d7ad223040cf3bc6c,Healthcare,3,1,0,1,1,0,1,0,0,0,current,current
+qwen-embed,6a7a2c1b0fa6fff18577,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,7fe2f61a31f16a5b5488,Healthcare,3,1,0,1,1,0,1,0,0,0,current,current
+qwen-embed,a70b4543700df9bb9e8f,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,b8d81fa2a92d9612f5e6,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,bd18bc04266e0129dc15,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,93b086acf0ff91c507db,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,c2c4846d09fff03896de,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,d9abf28131969d936ea0,Home services,3,0,1,1,1,0,0,1,0,0,administrative,previous
+qwen-embed,e6c6e01276d2a3dfdd2d,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,ef785c86d8da1698ab1e,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,f31360ad8f31285c7d86,Home services,2,0,0,1,1,0,0,1,1,0,previous,current
+qwen-embed,017f24714fe366ad226e,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,4966ba105e92b232e453,Hospitality,3,1,1,1,0,1,0,0,0,0,current,previous
+qwen-embed,b47b107997c053510250,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,ca321bb53d0256a9d58c,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,d9f4e628e407fb190c65,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,eed63e86c10e8be930bf,Hospitality,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,177ada04d797e55177c1,Insurance,3,1,0,1,1,0,1,0,0,0,current,current
+qwen-embed,26a4565e77720048037a,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,2e1d5197560e6b742601,Insurance,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,7e6148c45d81b6859cac,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,97bde9dbf0f8848cbff7,Insurance,3,1,0,1,1,0,1,0,0,0,current,current
+qwen-embed,f83a33634fa5e69d3381,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,02ef4f2b922b24289b01,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,20cb35fef9cc54ecea1b,Legal and compliance,3,0,1,1,1,0,0,1,0,0,related,previous
+qwen-embed,33ecdfa75dac6994b72b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,4fbee139786c8b354df0,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,95ba7eb1b339e62aebb2,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,99d2dfa7d58450895c3b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,3e250e450cbffb4c151c,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,60a597f9b4f0a7bb732f,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,8f08089f878ea1b1cc42,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,a1a9c3b4abf05a10cdd8,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,af5b2bc57ccae9acada9,Manufacturing and logistics,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,e0a0dafddafe48032fcc,Manufacturing and logistics,3,1,1,0,1,1,0,0,0,0,current,previous
+qwen-embed,58e16dc02787d77ad16c,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,60d7403ba1052c6d6b23,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,69588944ec8b50d4808e,Marketing,3,1,0,1,1,0,0,1,0,0,current,related
+qwen-embed,77262abfa0174ad54593,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,8751e167a91f02a29562,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,e5dff3f1b8b4a745a5c7,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,0fe5ba1f7891eed89abd,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,61567c452f98ece77f69,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,80c9317d8ac0714736f0,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,991feed40178d02a89e2,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,b4d45a3fe9605e0019f3,Operations,3,0,1,1,1,0,0,1,0,0,related,previous
+qwen-embed,f862a32bcf9f29597d04,Operations,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,38f167960de0acf5b7e1,Professional services,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,86de8231b5d8d7d8b37b,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,876db3e0f6e7c9ed5313,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,d1b62610d302e5702d38,Professional services,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,e036002b1d5f789784ea,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,eb4272d3fe40ffdd5257,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,022e3f5d9df20414b27a,Real estate,2,0,0,1,1,0,0,1,0,0,related,current
+qwen-embed,8d6889290e1151ff3e0f,Real estate,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,938a4b279050267e808e,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,990d86583b8216e8fdef,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,b6551f4b4a34d3b85906,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,d585f15672bfdc9c3669,Real estate,3,1,0,1,1,0,1,0,0,0,current,current
+qwen-embed,1e7be3c3bb5f226ad84e,Recruiting,3,1,0,1,1,0,1,0,0,0,current,current
+qwen-embed,2fba579d1c232701f0bb,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,4cf47134a5de48e4701c,Recruiting,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,92df2ffb937ecc123e57,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,bd034b110f18b5307b95,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,df763ea1f6dbeeff1586,Recruiting,3,1,0,1,1,0,1,0,0,0,current,current
+qwen-embed,1f6818103e132da03102,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,58cdef720f3c1e91b26d,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,5ed817ab7e5b4eaafbd7,Retail,2,0,0,1,1,0,0,1,1,0,previous,current
+qwen-embed,a69966fb78639a0e98df,Retail,2,0,0,1,1,0,0,1,1,0,previous,current
+qwen-embed,afb60ca942e85d248c12,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,c8aa5356044ff029acb9,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,1a98dab47c77324014aa,Software,3,1,0,1,1,0,1,0,0,0,current,current
+qwen-embed,269b0e25869b10632406,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,75d13b159543d0272ba3,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,a05f40d963df7e7e55b4,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-embed,b5ba903e8acb3af86ae5,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-embed,fbf6832fc0112ea6fb23,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,4da765f257b0978ee632,Construction,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,a5f9af064209d932522d,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,ac8d3d1c2c47693b8414,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,c6e91c63f3196a9950a3,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,e09f822945b09492965e,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,e58302db48e06a8bdf1c,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,6cee97b1a4c9d4f9971b,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,7d03a63ffd75ceb00eb2,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,998e5993a8557e53d620,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,cdb1cf82b164966d724f,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,ee74e2f04e01745ba12d,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,fa80ef3e54e1710f1d3f,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,2d2d7ad223040cf3bc6c,Healthcare,3,1,0,1,1,0,1,0,0,0,current,current
+msmarco,6a7a2c1b0fa6fff18577,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,7fe2f61a31f16a5b5488,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,a70b4543700df9bb9e8f,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,b8d81fa2a92d9612f5e6,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,bd18bc04266e0129dc15,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,93b086acf0ff91c507db,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,c2c4846d09fff03896de,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,d9abf28131969d936ea0,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,e6c6e01276d2a3dfdd2d,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,ef785c86d8da1698ab1e,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,f31360ad8f31285c7d86,Home services,2,0,0,1,1,0,0,1,1,0,previous,current
+msmarco,017f24714fe366ad226e,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,4966ba105e92b232e453,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,b47b107997c053510250,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,ca321bb53d0256a9d58c,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,d9f4e628e407fb190c65,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,eed63e86c10e8be930bf,Hospitality,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,177ada04d797e55177c1,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,26a4565e77720048037a,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,2e1d5197560e6b742601,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,7e6148c45d81b6859cac,Insurance,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,97bde9dbf0f8848cbff7,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,f83a33634fa5e69d3381,Insurance,2,0,0,1,1,0,0,1,1,0,previous,current
+msmarco,02ef4f2b922b24289b01,Legal and compliance,2,0,0,1,1,0,0,1,1,0,previous,current
+msmarco,20cb35fef9cc54ecea1b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,33ecdfa75dac6994b72b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,4fbee139786c8b354df0,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,95ba7eb1b339e62aebb2,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,99d2dfa7d58450895c3b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,3e250e450cbffb4c151c,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,60a597f9b4f0a7bb732f,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,8f08089f878ea1b1cc42,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,a1a9c3b4abf05a10cdd8,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,af5b2bc57ccae9acada9,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,e0a0dafddafe48032fcc,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,58e16dc02787d77ad16c,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,60d7403ba1052c6d6b23,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,69588944ec8b50d4808e,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,77262abfa0174ad54593,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,8751e167a91f02a29562,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,e5dff3f1b8b4a745a5c7,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,0fe5ba1f7891eed89abd,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,61567c452f98ece77f69,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,80c9317d8ac0714736f0,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,991feed40178d02a89e2,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,b4d45a3fe9605e0019f3,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,f862a32bcf9f29597d04,Operations,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,38f167960de0acf5b7e1,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,86de8231b5d8d7d8b37b,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,876db3e0f6e7c9ed5313,Professional services,2,0,0,1,1,0,0,1,1,0,previous,current
+msmarco,d1b62610d302e5702d38,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,e036002b1d5f789784ea,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,eb4272d3fe40ffdd5257,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,022e3f5d9df20414b27a,Real estate,3,0,1,1,1,0,0,1,0,0,related,previous
+msmarco,8d6889290e1151ff3e0f,Real estate,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,938a4b279050267e808e,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,990d86583b8216e8fdef,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,b6551f4b4a34d3b85906,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,d585f15672bfdc9c3669,Real estate,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,1e7be3c3bb5f226ad84e,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,2fba579d1c232701f0bb,Recruiting,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,4cf47134a5de48e4701c,Recruiting,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,92df2ffb937ecc123e57,Recruiting,3,0,1,1,1,0,0,1,0,0,related,previous
+msmarco,bd034b110f18b5307b95,Recruiting,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,df763ea1f6dbeeff1586,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+msmarco,1f6818103e132da03102,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,58cdef720f3c1e91b26d,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,5ed817ab7e5b4eaafbd7,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,a69966fb78639a0e98df,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,afb60ca942e85d248c12,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,c8aa5356044ff029acb9,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,1a98dab47c77324014aa,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,269b0e25869b10632406,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,75d13b159543d0272ba3,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,a05f40d963df7e7e55b4,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,b5ba903e8acb3af86ae5,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+msmarco,fbf6832fc0112ea6fb23,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,4da765f257b0978ee632,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,a5f9af064209d932522d,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,ac8d3d1c2c47693b8414,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,c6e91c63f3196a9950a3,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,e09f822945b09492965e,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,e58302db48e06a8bdf1c,Construction,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,6cee97b1a4c9d4f9971b,Finance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,7d03a63ffd75ceb00eb2,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,998e5993a8557e53d620,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,cdb1cf82b164966d724f,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,ee74e2f04e01745ba12d,Finance,3,1,0,1,1,0,1,0,0,0,current,current
+bge-rerank,fa80ef3e54e1710f1d3f,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,2d2d7ad223040cf3bc6c,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,6a7a2c1b0fa6fff18577,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,7fe2f61a31f16a5b5488,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,a70b4543700df9bb9e8f,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,b8d81fa2a92d9612f5e6,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,bd18bc04266e0129dc15,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,93b086acf0ff91c507db,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,c2c4846d09fff03896de,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,d9abf28131969d936ea0,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,e6c6e01276d2a3dfdd2d,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,ef785c86d8da1698ab1e,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,f31360ad8f31285c7d86,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,017f24714fe366ad226e,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,4966ba105e92b232e453,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,b47b107997c053510250,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,ca321bb53d0256a9d58c,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,d9f4e628e407fb190c65,Hospitality,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,eed63e86c10e8be930bf,Hospitality,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,177ada04d797e55177c1,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,26a4565e77720048037a,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,2e1d5197560e6b742601,Insurance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,7e6148c45d81b6859cac,Insurance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,97bde9dbf0f8848cbff7,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,f83a33634fa5e69d3381,Insurance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,02ef4f2b922b24289b01,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,20cb35fef9cc54ecea1b,Legal and compliance,3,0,1,1,1,0,0,1,0,0,related,previous
+bge-rerank,33ecdfa75dac6994b72b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,4fbee139786c8b354df0,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,95ba7eb1b339e62aebb2,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,99d2dfa7d58450895c3b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,3e250e450cbffb4c151c,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,60a597f9b4f0a7bb732f,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,8f08089f878ea1b1cc42,Manufacturing and logistics,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,a1a9c3b4abf05a10cdd8,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,af5b2bc57ccae9acada9,Manufacturing and logistics,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,e0a0dafddafe48032fcc,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,58e16dc02787d77ad16c,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,60d7403ba1052c6d6b23,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,69588944ec8b50d4808e,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,77262abfa0174ad54593,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,8751e167a91f02a29562,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,e5dff3f1b8b4a745a5c7,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,0fe5ba1f7891eed89abd,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,61567c452f98ece77f69,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,80c9317d8ac0714736f0,Operations,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,991feed40178d02a89e2,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,b4d45a3fe9605e0019f3,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,f862a32bcf9f29597d04,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,38f167960de0acf5b7e1,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,86de8231b5d8d7d8b37b,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,876db3e0f6e7c9ed5313,Professional services,2,0,0,1,1,0,0,1,1,0,previous,current
+bge-rerank,d1b62610d302e5702d38,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,e036002b1d5f789784ea,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,eb4272d3fe40ffdd5257,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,022e3f5d9df20414b27a,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,8d6889290e1151ff3e0f,Real estate,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,938a4b279050267e808e,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,990d86583b8216e8fdef,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,b6551f4b4a34d3b85906,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,d585f15672bfdc9c3669,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,1e7be3c3bb5f226ad84e,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,2fba579d1c232701f0bb,Recruiting,2,0,0,1,1,0,0,1,1,0,previous,current
+bge-rerank,4cf47134a5de48e4701c,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,92df2ffb937ecc123e57,Recruiting,3,0,1,1,1,0,0,1,0,0,related,previous
+bge-rerank,bd034b110f18b5307b95,Recruiting,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,df763ea1f6dbeeff1586,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,1f6818103e132da03102,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,58cdef720f3c1e91b26d,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,5ed817ab7e5b4eaafbd7,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,a69966fb78639a0e98df,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,afb60ca942e85d248c12,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,c8aa5356044ff029acb9,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,1a98dab47c77324014aa,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,269b0e25869b10632406,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,75d13b159543d0272ba3,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,a05f40d963df7e7e55b4,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+bge-rerank,b5ba903e8acb3af86ae5,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+bge-rerank,fbf6832fc0112ea6fb23,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,4da765f257b0978ee632,Construction,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,a5f9af064209d932522d,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,ac8d3d1c2c47693b8414,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,c6e91c63f3196a9950a3,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,e09f822945b09492965e,Construction,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,e58302db48e06a8bdf1c,Construction,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,6cee97b1a4c9d4f9971b,Finance,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,7d03a63ffd75ceb00eb2,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,998e5993a8557e53d620,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,cdb1cf82b164966d724f,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,ee74e2f04e01745ba12d,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,fa80ef3e54e1710f1d3f,Finance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,2d2d7ad223040cf3bc6c,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,6a7a2c1b0fa6fff18577,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,7fe2f61a31f16a5b5488,Healthcare,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,a70b4543700df9bb9e8f,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,b8d81fa2a92d9612f5e6,Healthcare,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,bd18bc04266e0129dc15,Healthcare,2,0,0,1,1,0,0,1,1,0,previous,current
+qwen-rerank,93b086acf0ff91c507db,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,c2c4846d09fff03896de,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,d9abf28131969d936ea0,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,e6c6e01276d2a3dfdd2d,Home services,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,ef785c86d8da1698ab1e,Home services,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,f31360ad8f31285c7d86,Home services,2,0,0,1,1,0,0,1,1,0,previous,current
+qwen-rerank,017f24714fe366ad226e,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,4966ba105e92b232e453,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,b47b107997c053510250,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,ca321bb53d0256a9d58c,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,d9f4e628e407fb190c65,Hospitality,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,eed63e86c10e8be930bf,Hospitality,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,177ada04d797e55177c1,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,26a4565e77720048037a,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,2e1d5197560e6b742601,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,7e6148c45d81b6859cac,Insurance,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,97bde9dbf0f8848cbff7,Insurance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,f83a33634fa5e69d3381,Insurance,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,02ef4f2b922b24289b01,Legal and compliance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,20cb35fef9cc54ecea1b,Legal and compliance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,33ecdfa75dac6994b72b,Legal and compliance,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,4fbee139786c8b354df0,Legal and compliance,3,1,0,1,1,0,1,0,0,0,current,current
+qwen-rerank,95ba7eb1b339e62aebb2,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,99d2dfa7d58450895c3b,Legal and compliance,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,3e250e450cbffb4c151c,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,60a597f9b4f0a7bb732f,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,8f08089f878ea1b1cc42,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,a1a9c3b4abf05a10cdd8,Manufacturing and logistics,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,af5b2bc57ccae9acada9,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,e0a0dafddafe48032fcc,Manufacturing and logistics,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,58e16dc02787d77ad16c,Marketing,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,60d7403ba1052c6d6b23,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,69588944ec8b50d4808e,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,77262abfa0174ad54593,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,8751e167a91f02a29562,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,e5dff3f1b8b4a745a5c7,Marketing,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,0fe5ba1f7891eed89abd,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,61567c452f98ece77f69,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,80c9317d8ac0714736f0,Operations,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,991feed40178d02a89e2,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,b4d45a3fe9605e0019f3,Operations,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,f862a32bcf9f29597d04,Operations,2,0,1,0,1,0,1,0,1,0,previous,previous
+qwen-rerank,38f167960de0acf5b7e1,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,86de8231b5d8d7d8b37b,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,876db3e0f6e7c9ed5313,Professional services,2,0,0,1,1,0,0,1,1,0,previous,current
+qwen-rerank,d1b62610d302e5702d38,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,e036002b1d5f789784ea,Professional services,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,eb4272d3fe40ffdd5257,Professional services,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,022e3f5d9df20414b27a,Real estate,3,0,1,1,1,0,0,1,0,0,related,previous
+qwen-rerank,8d6889290e1151ff3e0f,Real estate,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,938a4b279050267e808e,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,990d86583b8216e8fdef,Real estate,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,b6551f4b4a34d3b85906,Real estate,2,0,0,1,1,0,0,1,1,0,previous,current
+qwen-rerank,d585f15672bfdc9c3669,Real estate,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,1e7be3c3bb5f226ad84e,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,2fba579d1c232701f0bb,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,4cf47134a5de48e4701c,Recruiting,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,92df2ffb937ecc123e57,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,bd034b110f18b5307b95,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,df763ea1f6dbeeff1586,Recruiting,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,1f6818103e132da03102,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,58cdef720f3c1e91b26d,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,5ed817ab7e5b4eaafbd7,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,a69966fb78639a0e98df,Retail,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,afb60ca942e85d248c12,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,c8aa5356044ff029acb9,Retail,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,1a98dab47c77324014aa,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,269b0e25869b10632406,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,75d13b159543d0272ba3,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,a05f40d963df7e7e55b4,Software,4,1,1,1,1,1,0,0,0,1,current,previous
+qwen-rerank,b5ba903e8acb3af86ae5,Software,3,0,1,1,1,0,1,0,1,0,previous,previous
+qwen-rerank,fbf6832fc0112ea6fb23,Software,3,0,1,1,1,0,1,0,1,0,previous,previous

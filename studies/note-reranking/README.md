@@ -14,6 +14,18 @@ Another note in the same group says where to go today.
 
 [Switch between the current and earlier delivery instructions](https://workgrade.org/datasets/note-reranking/?utm_source=github&utm_medium=referral&utm_campaign=workgrade_datasets) · [Download the 6 data files and checksums](https://workgrade.org/datasets/note-reranking/?utm_source=github&utm_medium=referral&utm_campaign=workgrade_datasets#files)
 
+## When the first choice stays the same
+
+A guest originally requested an upper floor. Their new preference is garden level. Seven of eight trained systems put the upper-floor note first for both requests on this account. We selected this example after seeing the results.
+
+The expanded evaluation compares eight trained systems with three baselines. BGE Small got 317 of 360 individual requests right and both the current and earlier note right on 50 of 90 accounts. A rule based on the first word of each note got 61 current requests right without reading them, yet it got zero pairs right.
+
+[Compare the results](https://workgrade.org/datasets/note-reranking/?utm_source=github&utm_medium=referral&utm_campaign=note_study#study) · [Read the paper](paper/STUDY.md) · [Download the PDF](paper/workgrade-note-study.pdf) · [Reproduce the study](paper/)
+
+![Eight trained systems ranked four notes per request. BGE Small got both right on 50 of 90 accounts, E5 Base and Qwen3 Reranker on 44, MPNet and Qwen3 Embed on 38, BGE Reranker on 36, MiniLM on 33 and MS MARCO on 30.](pair-counts.png)
+
+The results below preserve the original three-system comparison. One caveat to the dock example is that the newer note applies to deliveries generally. Only the older record explicitly names fabrication.
+
 ## How often did the first note answer the question?
 
 Each of 90 fictional accounts has four notes. We asked four questions about each account, one at a time, using the same four notes in the same order each time. Each note is the answer once. A search system that always chooses the same note for one account gets one of those four questions right.
