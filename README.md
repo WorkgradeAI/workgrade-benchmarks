@@ -9,6 +9,7 @@ A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports
 ## Follow the evidence
 
 - [Try the parts order in your browser](https://cryptojim-workgrade.static.hf.space/practice.html). Pick a quantity, check the approval and compare your answer with the original replies. [Watch the 53-second walkthrough](https://www.youtube.com/watch?v=kUwdRlg9EQE).
+- [Grade a full model reply](https://openenv.workgrade.org/) or [connect an OpenEnv client or MCP assistant](integrations/openenv/). Try the 15 jobs with different records and see which decisions change.
 - [Score five prompts on Codabench](https://www.codabench.org/competitions/18914/) or [build the same practice kit offline](integrations/codabench/).
 - [Explore Wave 1 on Kaggle](https://www.kaggle.com/datasets/utlyzestudio/workgrade-ai-benchmarks-on-simulated-jobs). [Work through the invoice and recalculate 23 scores](integrations/kaggle/workgrade-wave1.ipynb) from the [three CSV files](integrations/kaggle/).
 - [When the records change](reports/2026-12/), our December technical report, compares 435 decisions one by one. Reversing the records changed the total by one correct answer. It changed which jobs passed on 23 occasions.

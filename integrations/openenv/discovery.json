@@ -1,0 +1,14 @@
+{
+  "description": "Choose the right approval, amount and action for 15 simulated jobs. Each one-step episode uses a published Workgrade prompt.",
+  "tags": [
+    "instruction-following",
+    "reasoning",
+    "work-orders",
+    "benchmark"
+  ],
+  "representative_queries": [
+    "Can a model apply only the latest approved instructions?",
+    "How do I test amounts and follow-up decisions when records change order?",
+    "Can I measure whether a model waits when approval is missing?"
+  ]
+}

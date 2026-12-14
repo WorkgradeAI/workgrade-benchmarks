@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openenv-workgrade-orders"
+version = "1.0.0"
+authors = [{ name = "Workgrade Benchmarks by Utlyze" }]
+description = "Grade 15 simulated work orders against five versions of their records."
+requires-python = ">=3.11,<3.15"
+readme = "README.md"
+dependencies = ["openenv==1.0.0"]
+
+[project.urls]
+Homepage = "https://workgrade.org/"
+Repository = "https://github.com/WorkgradeAI/workgrade-benchmarks"
+
+[project.scripts]
+server = "workgrade_orders.server.app:main"
+
+[tool.setuptools]
+packages = ["workgrade_orders", "workgrade_orders.server"]
+package-dir = { "workgrade_orders" = ".", "workgrade_orders.server" = "server" }
+
+[tool.setuptools.package-data]
+"workgrade_orders.server" = ["prompts.jsonl", "sample.json", "index.html", "workgrade.svg", "site.css", "practice.js", "scoring.mjs"]

@@ -1,0 +1,85 @@
+"""Exercise both MCP protocol generations with the public Python SDK 2.3."""
+from hashlib import sha256
+import asyncio
+import json
+import sys
+from urllib.request import urlopen, Request
+from urllib.error import HTTPError
+
+from mcp import ClientSession
+from mcp.client.streamable_http import streamable_http_client
+
+base = sys.argv[1].rstrip("/") if len(sys.argv) > 1 else "https://openenv.workgrade.org"
+
+
+def get(url):
+    with urlopen(Request(url, headers={"User-Agent":"Workgrade-practice-check/1.0"}),timeout=30) as raw:
+        return json.load(raw)
+
+
+async def exercise(modern, orders, truth):
+    async with streamable_http_client(base + "/mcp") as (read, write):
+        async with ClientSession(read, write, read_timeout_seconds=30) as client:
+            if modern:
+                version = (await client.discover()).supported_versions
+            else:
+                handshake = await client.initialize()
+                assert handshake.server_info.name == "workgrade-benchmarks"
+                version = handshake.protocol_version
+            tools = (await client.list_tools()).tools
+            assert {tool.name for tool in tools} == {"workgrade_grade","workgrade_prompt","workgrade_results"}
+
+            async def call(name, expect_error=False, **params):
+                data = await client.call_tool("workgrade_" + name, params)
+                assert bool(data.is_error) == expect_error, data.content[0].text[:180]
+                empty = json.loads(data.content[0].text)
+                if not expect_error:
+                    assert empty == data.structured_content
+                return empty
+
+            menu = await call("results")
+            assert menu["release"] == truth["source"]
+            assert {m["id"] for m in menu["models"]} == {r["model"] for r in truth["rows"]}
+            for model, study in [("gpt-5.6-luna","records"),("claude-fable-5-2","shift")]:
+                data = await call("results",model=model,study=study)
+                expected = [r for r in truth["rows"] if r["model"]==model and r["study"]==study]
+                assert expected and len(expected)==data["count"]
+                for score, raw in zip(data["rows"], expected, strict=True):
+                    for k in ("study","condition","effort","points","unit","total","passed","at"):
+                        assert score.get(k) == raw.get(k)
+            assert "error" in await call("results",expect_error=True,model="unreleased-id-check")
+            scores=[]
+            for row in orders:
+                exercise = await call("prompt",condition=row["condition"])
+                assert set(exercise)=={"condition","prompt_sha256","label","prompt"}
+                assert exercise["prompt"]==row["prompt"]
+                assert sha256(exercise["prompt"].encode()).hexdigest()==row["prompt_sha256"]
+                ref = {k:exercise[k] for k in ("condition","prompt_sha256")}
+                result = await call("grade",answer=row["sample"],**ref)
+                assert result["correct"]==sum(result["grades"].values())
+                assert len(result["missed"])==15-result["correct"]
+                scores.append(result["correct"])
+            assert scores == [14,14,15,15,15]
+            assert (await call("grade",answer="{}",**ref))["correct"]==0
+            assert "error" in await call("grade",expect_error=True,answer="{}",
+                condition="single",prompt_sha256=ref["prompt_sha256"])
+            print("Protocol", version, "tools",len(tools),"models",len(menu["models"]),"replay",scores)
+
+
+async def main():
+    truth = get("https://workgrade.org/results/scores.json")
+    orders = get(base+"/orders")["versions"]
+    for mode in (False,True):
+        await exercise(mode, orders, truth)
+    try:
+        urlopen(Request(base+"/mcp",data=b"{}",headers={
+            "Content-Type":"application/json","Origin":"https://unrelated.invalid"}),timeout=15)
+    except HTTPError as error:
+        assert error.code==403
+    else:
+        raise AssertionError("Unexpected browser origin accepted")
+    print("Confirmed independent read-only tools and browser origin handling.")
+
+
+if __name__=="__main__":
+    asyncio.run(main())

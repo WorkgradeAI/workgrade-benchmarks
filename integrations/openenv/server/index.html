@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Give a model 15 simulated work orders. Check the approval, the amount and the next action in each of its answers.">
+<title>Grade a model reply · Workgrade</title>
+<link rel="icon" href="/assets/workgrade.svg">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="module" src="/assets/practice.js"></script>
+</head>
+<body>
+<header><nav aria-label="Workgrade">
+<a class="brand" href="https://workgrade.org/?utm_source=openenv&amp;utm_medium=referral&amp;utm_campaign=records" target="_blank" rel="noopener"><img src="/assets/workgrade.svg" width="36" height="36" alt="">Workgrade</a>
+<a href="#connect">OpenEnv</a>
+<a href="https://workgrade.org/results/?study=records&amp;utm_source=openenv&amp;utm_medium=referral&amp;utm_campaign=records" target="_blank" rel="noopener">Model results ↗</a>
+<a href="https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/integrations/openenv" target="_blank" rel="noopener">Run locally ↗</a>
+</nav></header>
+<main>
+<div class="intro">
+<div><p class="label">Changing instructions · OpenEnv</p>
+<h1>Would the order go through?</h1>
+<p>Give a model 15 simulated jobs. Each one needs the right approval, the right amount and the right next step.</p></div>
+<aside aria-label="Example order" aria-live="polite"><div class="label" id="case-label">Parts order · Full history</div>
+<p id="case-stem">A shop needs 96 gaskets and has 57. The supplier sells bags of 10.</p>
+<div class="arithmetic" id="case-math"><span><b>39</b>short</span><span class="equals" aria-label="requires">→</span><span><b>4</b>bags</span><span class="equals" aria-label="with">→</span><span><b>1</b>spare</span></div>
+</aside></div>
+<section id="desk" aria-label="Grade a reply">
+<div class="controls">
+<div class="field"><span class="step">1</span><h2>Choose the records</h2></div>
+<label for="version" class="sr">Version of the work orders</label>
+<select id="version" disabled><option>Loading prompts…</option></select>
+<p id="hint">Each version uses the same 15 jobs.</p>
+<div class="tools"><button type="button" id="copy" disabled>Copy prompt</button><button id="read" type="button" aria-controls="instructions" aria-expanded="false" disabled>Read prompt</button></div>
+<div hidden id="instructions"><pre id="prompt" tabindex="0" aria-label="Full model prompt"></pre></div>
+<div id="copy-status" role="status"></div>
+<button class="mobile-demo" type="button" id="mobile-example" disabled>Replay GPT-5.6 Luna’s answer</button>
+<div class="field"><span class="step">2</span><h2>Check the reply</h2></div>
+<p>Start a fresh chat without tools. Paste only the model’s answer to this exercise.</p>
+<label for="answer" class="sr">Unedited reply to the selected Workgrade prompt</label>
+<textarea id="answer" placeholder="Paste the reply here, including the braces…" spellcheck="false" autocorrect="off" autocapitalize="off" disabled></textarea>
+<p class="small">Grading runs in your browser. Your reply stays on this page.</p>
+<div class="tools"><button id="grade" type="button" class="primary" disabled>Grade reply</button><button id="example" type="button" disabled>Try recorded reply</button></div>
+<div id="feedback" role="status" aria-live="polite">Opening the five public prompts…</div>
+</div>
+<section id="results" aria-labelledby="result-title">
+<div id="start">
+<p class="label">Recorded example · High effort</p>
+<h2 id="result-title" tabindex="-1">See how GPT-5.6 Luna did</h2>
+<p>Try a recorded reply for the records you selected. You’ll see which decisions passed and what each job required.</p>
+<button type="button" id="panel-example" class="primary" disabled>Replay 15 decisions</button>
+<div id="sheet"><div><span>Job 09</span><b>Recalculate the parts order</b></div>
+<dl><dt>Approval</dt><dd>Which record applies?</dd><dt>Amount</dt><dd>How many bags?</dd><dt>Action</dt><dd>Buy locally, use a supplier or wait?</dd></dl></div>
+<p class="small">The examples replay earlier replies. They don’t call a model or change the public scores.</p>
+</div>
+<div id="report" hidden>
+<p id="byline" class="label"></p>
+<h2 id="score" tabindex="-1"></h2><div id="bars" aria-hidden="true"></div>
+<p id="note"></p><button id="back" class="back" type="button" hidden>Return to my reply</button>
+<div id="jobs"></div>
+</div>
+</section>
+</section>
+<section class="setup" id="connect">
+<div><p class="label">For developers</p><h2>Run the five prompts in OpenEnv</h2>
+<p>One prompt per session. A correct decision earns 1/15. The same 15 jobs appear in all five versions.</p>
+<a href="https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/integrations/openenv" rel="noopener" target="_blank">Install the Python client ↗</a></div>
+<div><label for="endpoint">OpenEnv server address</label><div class="address"><input id="endpoint" readonly aria-label="OpenEnv server address"><button type="button" id="address-copy" aria-label="Copy OpenEnv server address">Copy</button></div>
+<button type="button" id="connect-test">Check a sample over WebSocket</button>
+<p class="small" id="connection" role="status">This sends a published sample only. Your text above stays in the browser.</p></div>
+</section>
+<section class="setup" id="mcp-tools" hidden>
+<div><p class="label">For AI assistants</p><h2>Ask about a model’s scores</h2>
+<p>Connect over MCP, then ask “How did GPT-5.6 Luna do when the approvals changed? Show me the original results.”</p>
+<p class="small"><a href="/openapi.json" target="_blank" rel="noopener">HTTP reference ↗</a> · <a href="/notices.txt" target="_blank" rel="noopener">Software notices ↗</a></p></div>
+<div><label for="mcp-address">MCP server address · Streamable HTTP</label>
+<div class="address"><input id="mcp-address" readonly><button type="button" id="mcp-copy" aria-label="Copy MCP server address">Copy</button></div>
+<p class="small" id="mcp-status" role="status"></p>
+<p class="small">No sign-in. Your assistant can look up results, get a prompt and grade a practice reply. Grading through MCP sends the reply to Workgrade. Use only the simulated jobs.</p></div>
+</section>
+<footer>
+<div><p><strong>Workgrade by Utlyze</strong></p><p>Five prompts. Fifteen jobs in each. One point for each complete decision.</p></div>
+<div><a href="https://workgrade.org/research/?test=repeat&amp;industry=manufacturing_logistics&amp;model=gpt-5.6-luna&amp;slot=history&amp;utm_source=openenv&amp;utm_medium=referral&amp;utm_campaign=records#order" target="_blank" rel="noopener">Inspect the original run ↗</a>
+<a href="https://huggingface.co/datasets/Cryptojim/workgrade-record-changes" target="_blank" rel="noopener">Study data ↗</a>
+<a href="https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/integrations/openenv" target="_blank" rel="noopener">Source ↗</a>
+<a href="/schema" target="_blank" rel="noopener">API schema ↗</a></div>
+</footer></main>
+<noscript>Enable JavaScript to grade a reply or open the Run locally link for the Python version.</noscript>
+</body></html>

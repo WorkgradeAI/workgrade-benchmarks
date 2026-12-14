@@ -1,0 +1,107 @@
+---
+title: Workgrade · Changing instructions
+emoji: 🧾
+colorFrom: green
+colorTo: gray
+sdk: docker
+app_port: 8000
+pinned: false
+short_description: Test 15 work orders across five versions of the records.
+tags:
+  - openenv
+  - agent-evaluation
+  - workgrade
+  - instruction-following
+  - reinforcement-learning
+datasets:
+  - Cryptojim/workgrade-record-changes
+---
+
+# Workgrade · Changing instructions
+
+Which approval is still in force? A buyer needs 39 gaskets. Buy three bags of ten and the crew will come up nine short. This exercise checks whether a model can find the right record, calculate the amount and choose the next action.
+
+[Compare published results](https://workgrade.org/results/?study=records&utm_source=openenv&utm_medium=referral&utm_campaign=records) · [Inspect the order](https://workgrade.org/research/?test=repeat&industry=manufacturing_logistics&model=gpt-5.6-luna&slot=history&utm_source=openenv&utm_medium=referral&utm_campaign=records#order) · [Study and verification](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/studies/record-changes)
+
+The five prompts ask about the same 15 simulated jobs. Every prompt gets a fresh episode and a single answer. One correct decision is worth 1/15 of the reward. Missing, malformed or incorrect decisions earn zero. An invalid overall response earns zero. A call that never returns should be recorded separately as missing.
+
+| Seed | Records |
+| --- | --- |
+| 0 | One applicable record |
+| 1 | Full history, the default |
+| 2 | The same history in reverse order |
+| 3 | Changed effective dates |
+| 4 | Special approvals and withdrawals |
+
+The browser offers five unchanged example replies from the GPT-5.6 Luna setup at high effort. It scored 14, 14, 15, 15 and 15 out of 15. This is a replay. The original study also ran the full history two more times. [Read the five-page report](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/report-2026-12-v1.0/reports/2026-12).
+
+## Try it online
+
+[Grade a reply in your browser](https://openenv.workgrade.org/) or run `python -m pip install openenv==1.0.0` and connect to Workgrade’s public endpoint. You can read the exercise and submit an empty answer without paying for model calls.
+
+```python
+from openenv.core import GenericEnvClient
+
+with GenericEnvClient(base_url="https://openenv.workgrade.org").sync() as client:
+    start = client.reset(seed=1)
+    print(start.observation["prompt"])
+    result = client.step({"answer": "{}"})
+    print(result.observation["correct"], result.reward)  # 0, 0.0
+```
+
+The hosted endpoint uses `/ws` for OpenEnv sessions. See the [HTTP reference](https://openenv.workgrade.org/openapi.json) for the independent grader, prompts and schema. The static Hugging Face edition uses the same browser scorer. Its WebSocket example connects to Workgrade. The Docker image is for running your own server.
+
+## Ask an assistant
+
+Add `https://openenv.workgrade.org/mcp` to an MCP client as a Streamable HTTP server without authentication. Try asking “How did GPT-5.6 Luna score on changing instructions? Link to the original results.” The public tools are read-only.
+
+| Tool | Result |
+| --- | --- |
+| `workgrade_results` | Lists the models in the [current table](https://workgrade.org/results/) or reads the scores for one model. For example, use `{"model":"gpt-5.6-luna","study":"records"}`. Follow `next_offset` for longer lists. |
+| `workgrade_prompt` | Returns the selected exercise and its SHA-256. Choose `single`, `history`, `reverse`, `update` or `exceptions`. |
+| `workgrade_grade` | Takes the `condition` and `prompt_sha256` from that exercise plus an unedited `answer` string. It reports each decision and the total. This does not publish a score. |
+
+MCP grading sends the practice reply to the hosted server. Keep private material out of the exercise. For the original test format, give the prompt to a separate model without tool access, then bring its reply back for grading.
+
+## Run the environment
+
+From the public [Workgrade repository](https://github.com/WorkgradeAI/workgrade-benchmarks), use Node.js 22+ and Python 3.12. These commands export the signed inputs into a fresh folder, install the client and verify the original grades.
+
+```sh
+python integrations/openenv/build.py build/workgrade_orders
+python -m pip install ./build/workgrade_orders
+python integrations/openenv/tests/check.py build/workgrade_orders
+python -m workgrade_orders.server.app
+```
+
+From a second terminal, connect a client. Replace the empty object with the model's original reply. Keep the complete prompt intact and run each condition in a fresh model conversation without tools.
+
+```python
+from workgrade_orders import WorkgradeOrdersAction, WorkgradeOrdersEnv
+
+with WorkgradeOrdersEnv(base_url="http://localhost:8000").sync() as client:
+    start = client.reset(seed=1)
+    print(start.observation.prompt)
+    result = client.step(WorkgradeOrdersAction(answer="{}"))
+    print(result.observation.correct, result.reward)
+```
+
+The app grades pasted replies in the browser. It serves each WebSocket independently. For HTTP clients, `GET /orders` lists the prompts. `POST /grade` takes `condition`, `prompt_sha256` and `answer`. A WebSocket client or direct API request sends the reply to the chosen server. Use only the synthetic exercise. Never send customer data, passwords or API keys. To run an agent privately, choose your local server.
+
+The public prompts and keys are useful for practice and reproducibility. Sharing the same cases across prompts limits what the scores say about performance elsewhere. These are developer exercises. Keep scores on unseen tests separate.
+
+## Reproduce the hosted tools
+
+In the source repository, build the Python package above first. Install `mcp==2.3.0` for the protocol check. Use Node.js 22+ with npm and the same Python environment.
+
+```sh
+python integrations/openenv/edge/build.py build/workgrade_orders build/hosted https://openenv.workgrade.org
+node integrations/openenv/tests/check-browser.mjs build/hosted
+node integrations/openenv/tests/check-results.mjs
+python integrations/openenv/tests/hosted.py https://openenv.workgrade.org
+python integrations/openenv/tests/check-mcp.py https://openenv.workgrade.org
+```
+
+The build creates a static browser exercise and a Pages project. Only the latter contains the MCP server. Its pinned dependencies and license notices are separate from the Python environment. The Python server uses OpenEnv’s native simulation API and its own default MCP route.
+
+Workgrade Benchmarks by Utlyze · December 2026 · [Source](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/integrations/openenv) · [Data](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes). The code is MIT licensed. Utlyze maintains Workgrade and builds ofONE, which was not used in this study.
