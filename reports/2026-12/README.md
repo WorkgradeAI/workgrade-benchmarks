@@ -6,6 +6,8 @@
 
 When we reversed the records for each work order, the total fell from **396 to 395 correct decisions**. But the change affected 23 decisions. Twelve went from right to wrong. Eleven went from wrong to right.
 
+**Methods note** · [Would you ship 99 pages or 109?](../../studies/record-changes/packet.md) We checked how two readings of one instruction affect the comparison. The PDF and its signed source data are unchanged.
+
 ## One service invoice
 
 A $1,290 invoice has a $345 payment and a $220 credit. The remaining $725 calls for an email. At $800 or more the clerk should call instead.
