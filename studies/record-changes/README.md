@@ -48,7 +48,11 @@ Utlyze maintains Workgrade and develops ofONE, which appears in separate retriev
 
 ## Compare the same jobs in two orders
 
-The [December technical report](../../reports/2026-12/) shows each of the 435 pairs. From the repository root, run `node studies/record-changes/pairs.mjs`. This checks the signed snapshot, matches the same setup and job across prompts and counts each change in either direction.
+The [December technical report](../../reports/2026-12/) shows each of the 435 pairs. [Cite version 1.0](https://doi.org/10.5281/zenodo.25171141). From the repository root, run `node studies/record-changes/pairs.mjs`. This checks the signed snapshot, matches the same setup and job across prompts and counts each change in either direction.
+
+## Try a full reply
+
+[Choose a prompt and check a reply in the browser](https://openenv.workgrade.org/) or [connect OpenEnv or MCP](../../integrations/openenv/). The [Hugging Face Space](https://huggingface.co/spaces/Cryptojim/workgrade_orders) includes the same practice files.
 
 ## Run the five original text prompts
 

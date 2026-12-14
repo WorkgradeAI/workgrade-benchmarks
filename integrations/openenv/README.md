@@ -10,6 +10,7 @@ short_description: Test 15 work orders across five versions of the records.
 tags:
   - openenv
   - agent-evaluation
+  - agent-environment
   - workgrade
   - instruction-following
   - reinforcement-learning
@@ -33,7 +34,7 @@ The five prompts ask about the same 15 simulated jobs. Every prompt gets a fresh
 | 3 | Changed effective dates |
 | 4 | Special approvals and withdrawals |
 
-The browser offers five unchanged example replies from the GPT-5.6 Luna setup at high effort. It scored 14, 14, 15, 15 and 15 out of 15. This is a replay. The original study also ran the full history two more times. [Read the five-page report](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/report-2026-12-v1.0/reports/2026-12).
+The browser offers five unchanged example replies from the GPT-5.6 Luna setup at high effort. It scored 14, 14, 15, 15 and 15 out of 15. This is a replay. The original study also ran the full history two more times. [Read the five-page report](https://doi.org/10.5281/zenodo.25171141).
 
 ## Try it online
 
@@ -49,11 +50,11 @@ with GenericEnvClient(base_url="https://openenv.workgrade.org").sync() as client
     print(result.observation["correct"], result.reward)  # 0, 0.0
 ```
 
-The hosted endpoint uses `/ws` for OpenEnv sessions. See the [HTTP reference](https://openenv.workgrade.org/openapi.json) for the independent grader, prompts and schema. The static Hugging Face edition uses the same browser scorer. Its WebSocket example connects to Workgrade. The Docker image is for running your own server.
+The hosted endpoint uses `/ws` for OpenEnv sessions. See the [HTTP reference](https://openenv.workgrade.org/openapi.json) for the independent grader, prompts and schema. The [Hugging Face edition](https://huggingface.co/spaces/Cryptojim/workgrade_orders) uses the same browser scorer. Its WebSocket example connects to Workgrade. The Docker image is for running your own server.
 
 ## Ask an assistant
 
-Add `https://openenv.workgrade.org/mcp` to an MCP client as a Streamable HTTP server without authentication. Try asking “How did GPT-5.6 Luna score on changing instructions? Link to the original results.” The public tools are read-only.
+Find [`org.workgrade/benchmarks` in the Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=workgrade). Add `https://openenv.workgrade.org/mcp` to an MCP client as a Streamable HTTP server without authentication. Try asking “How did GPT-5.6 Luna score on changing instructions? Link to the original results.” The public tools are read-only.
 
 | Tool | Result |
 | --- | --- |
@@ -89,6 +90,15 @@ with WorkgradeOrdersEnv(base_url="http://localhost:8000").sync() as client:
 The app grades pasted replies in the browser. It serves each WebSocket independently. For HTTP clients, `GET /orders` lists the prompts. `POST /grade` takes `condition`, `prompt_sha256` and `answer`. A WebSocket client or direct API request sends the reply to the chosen server. Use only the synthetic exercise. Never send customer data, passwords or API keys. To run an agent privately, choose your local server.
 
 The public prompts and keys are useful for practice and reproducibility. Sharing the same cases across prompts limits what the scores say about performance elsewhere. These are developer exercises. Keep scores on unseen tests separate.
+
+## Find this environment in a local catalog
+
+In a Git checkout of the public Workgrade repository, OpenEnv 1.0 can build a catalog of the committed metadata without starting the exercise.
+
+```sh
+openenv catalog build --repository . --repository-uri https://github.com/WorkgradeAI/workgrade-benchmarks.git --root integrations --publisher workgrade.org --namespace workgrade --output catalog.json
+openenv discover "work orders" --catalog catalog.json --json
+```
 
 ## Reproduce the hosted tools
 

@@ -18,4 +18,5 @@ preferred-citation:
   date-released: "2026-12-13"
   version: "1.0"
   pages: 5
-  url: "https://github.com/WorkgradeAI/workgrade-benchmarks/tree/report-2026-12-v1.0/reports/2026-12"
+  doi: "10.5281/zenodo.25171141"
+  url: "https://doi.org/10.5281/zenodo.25171141"

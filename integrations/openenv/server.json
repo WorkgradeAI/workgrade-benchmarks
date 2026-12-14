@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.workgrade/benchmarks",
+  "title": "Workgrade Benchmarks",
+  "description": "Look up AI model scores and grade 15 simulated work orders as approvals and instructions change.",
+  "version": "1.0.0",
+  "websiteUrl": "https://openenv.workgrade.org/#connect",
+  "repository": {
+    "url": "https://github.com/WorkgradeAI/workgrade-benchmarks",
+    "source": "github",
+    "subfolder": "integrations/openenv"
+  },
+  "icons": [
+    {
+      "src": "https://openenv.workgrade.org/assets/workgrade.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://openenv.workgrade.org/mcp"
+    }
+  ]
+}

@@ -76,6 +76,10 @@ Utlyze maintains Workgrade and builds ofONE. This report excludes the separate o
 
 ## Citation
 
-Workgrade Benchmarks by Utlyze. *When the records change*. Technical report 1.0, December 2026. [Permanent edition](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/report-2026-12-v1.0/reports/2026-12) · [Workgrade](https://workgrade.org/)
+Workgrade Benchmarks by Utlyze. *When the records change*. Technical report 1.0, December 2026. [DOI 10.5281/zenodo.25171141](https://doi.org/10.5281/zenodo.25171141) · [Tagged edition](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/report-2026-12-v1.0/reports/2026-12) · [Workgrade](https://workgrade.org/)
+
+The [Zenodo edition](https://doi.org/10.5281/zenodo.25171141) is the same PDF, available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The license applies to the report. The code and data retain their own licenses.
+
+The Utlyze team conducted and reviewed the research and takes responsibility for the findings. OpenAI Codex assisted with test execution, analysis, verification, writing, figures and report preparation.
 
 PDF SHA-256 · `44cf9d31bbbbbcd720307c775c902a9a927703bd07fca2700bd633767ac0a2a7`
