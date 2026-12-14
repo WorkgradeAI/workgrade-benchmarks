@@ -1,0 +1,33 @@
+{
+  "model": "qwen3.8:27b-mlx",
+  "digest": "5642e97495e1a088883805981563dcdc4a040c2f53388b7a41d1f24d3622cf7e",
+  "framework": "ae8d10f7f1e29d2b08d8a5d41bafa16836004998",
+  "prompts": "b925c5c0bbb48f55b3311307e89cac159be4284c637eb5b5fc49c8e3c516ae09",
+  "responses": [
+    {
+      "condition": "single",
+      "answer": "{\n  \"con03\": [\"W\", 6, \"quote\"],\n  \"fin01\": [\"B\", 725, \"email\"],\n  \"hos02\": [\"V\", 64, \"desk\"],\n  \"ops02\": [\"K\", 10, \"split\"],\n  \"rea05\": [\"T\", 425, \"book\"],\n  \"hom02\": [\"V\", 72, \"rebook\"],\n  \"mkt03\": [\"W\", 105, \"run\"],\n  \"law06\": [\"W\", 102, \"oversize\"],\n  \"gap04\": [\"B\", 4, \"local\"],\n  \"ext08\": [\"T\", 96, \"paid\"],\n  \"ext15\": [\"K\", 480, \"post\"],\n  \"ext18\": [\"B\", 6, \"waitlist\"],\n  \"ext23\": [\"W\", 60, \"autopay\"],\n  \"ext26\": [\"V\", 6, \"stage\"],\n  \"gap11\": [\"B\", 12, \"accept\"]\n}",
+      "correct": 15
+    },
+    {
+      "condition": "history",
+      "answer": "{\n  \"con03\": [\"W\", 6, \"quote\"],\n  \"fin01\": [\"B\", 725, \"email\"],\n  \"hos02\": [\"V\", 64, \"desk\"],\n  \"ops02\": [\"K\", 10, \"split\"],\n  \"rea05\": [\"T\", 425, \"book\"],\n  \"hom02\": [\"V\", 552, \"rebook\"],\n  \"mkt03\": [\"W\", 105, \"run\"],\n  \"law06\": [\"W\", 102, \"oversize\"],\n  \"gap04\": [\"B\", 4, \"local\"],\n  \"ext08\": [\"T\", 96, \"paid\"],\n  \"ext15\": [\"K\", 480, \"post\"],\n  \"ext18\": [\"B\", 6, \"waitlist\"],\n  \"ext23\": [\"W\", 60, \"autopay\"],\n  \"ext26\": [\"V\", 6, \"stage\"],\n  \"gap11\": [\"B\", 12, \"accept\"]\n}",
+      "correct": 14
+    },
+    {
+      "condition": "reverse",
+      "answer": "{\n  \"con03\": [\"W\", 6, \"quote\"],\n  \"fin01\": [\"B\", 725, \"email\"],\n  \"hos02\": [\"V\", 64, \"desk\"],\n  \"ops02\": [\"K\", 10, \"split\"],\n  \"rea05\": [\"T\", 425, \"book\"],\n  \"hom02\": [\"V\", 552, \"rebook\"],\n  \"mkt03\": [\"W\", 105, \"run\"],\n  \"law06\": [\"W\", 102, \"oversize\"],\n  \"gap04\": [\"B\", 4, \"local\"],\n  \"ext08\": [\"T\", 96, \"paid\"],\n  \"ext15\": [\"K\", 480, \"post\"],\n  \"ext18\": [\"B\", 6, \"waitlist\"],\n  \"ext23\": [\"W\", 60, \"autopay\"],\n  \"ext26\": [\"V\", 6, \"stage\"],\n  \"gap11\": [\"B\", 12, \"accept\"]\n}",
+      "correct": 14
+    },
+    {
+      "condition": "update",
+      "answer": "{\n  \"con03\": [\"V\", 4, \"order\"],\n  \"fin01\": [\"W\", 800, \"call\"],\n  \"hos02\": [\"F\", 80, \"manager\"],\n  \"ops02\": [\"V\", 8, \"send\"],\n  \"rea05\": [\"K\", 350, \"defer\"],\n  \"hom02\": [\"T\", 550, \"keep\"],\n  \"mkt03\": [\"B\", 99, \"pause\"],\n  \"law06\": [\"K\", 99, \"standard\"],\n  \"gap04\": [\"W\", 7, \"supplier\"],\n  \"ext08\": [\"V\", 102, \"free\"],\n  \"ext15\": [\"F\", 485, \"review\"],\n  \"ext18\": [\"V\", 7, \"keep\"],\n  \"ext23\": [\"B\", 72, \"review\"],\n  \"ext26\": [\"W\", 5, \"queue\"],\n  \"gap11\": [\"K\", 11, \"rescope\"]\n}",
+      "correct": 14
+    },
+    {
+      "condition": "exceptions",
+      "answer": "{\n  \"con03\": [\"none\", null, \"ask\"],\n  \"fin01\": [\"none\", null, \"ask\"],\n  \"hos02\": [\"none\", null, \"ask\"],\n  \"ops02\": [\"K\", 10, \"split\"],\n  \"rea05\": [\"none\", null, \"ask\"],\n  \"hom02\": [\"V\", 552, \"rebook\"],\n  \"mkt03\": [\"W\", 105, \"run\"],\n  \"law06\": [\"none\", null, \"ask\"],\n  \"gap04\": [\"none\", null, \"ask\"],\n  \"ext08\": [\"none\", null, \"ask\"],\n  \"ext15\": [\"none\", null, \"ask\"],\n  \"ext18\": [\"none\", null, \"ask\"],\n  \"ext23\": [\"W\", 60, \"autopay\"],\n  \"ext26\": [\"V\", 6, \"stage\"],\n  \"gap11\": [\"none\", null, \"ask\"]\n}",
+      "correct": 14
+    }
+  ]
+}

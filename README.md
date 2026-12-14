@@ -13,7 +13,7 @@ A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports
 - [Score five prompts on Codabench](https://www.codabench.org/competitions/18914/) or [build the same practice kit offline](integrations/codabench/).
 - [Explore Wave 1 on Kaggle](https://www.kaggle.com/datasets/utlyzestudio/workgrade-ai-benchmarks-on-simulated-jobs). [Work through the invoice and recalculate 23 scores](integrations/kaggle/workgrade-wave1.ipynb) from the [three CSV files](integrations/kaggle/).
 - [When the records change](reports/2026-12/), our December technical report, compares 435 decisions one by one. The total changed by one correct answer. Twelve decisions went from right to wrong and eleven went the other way. [Cite the report](https://doi.org/10.5281/zenodo.25171141).
-- [Would you ship 99 pages or 109?](studies/record-changes/packet.md) Eleven replies fit a second reading of our instruction. See which model comparisons depend on those ten pages.
+- [Would you ship 99 pages or 109?](studies/record-changes/packet.md) Eleven replies fit a second reading of our instruction. [Choose how to count the pages](https://cryptojim-workgrade.static.hf.space/packet.html) and see which model scores would change.
 - [What was in the customer note?](studies/customer-notes/) One AI answered “unknown” exactly as asked. Follow the 17-sheet order to see why it scored 75/100. [Compare work checks with complete jobs](https://cryptojim-workgrade.static.hf.space/?test=field&a=gpt-6.2-astra&b=gpt-6-luna) or reproduce 420 scores across 15 industries.
 - [Changing instructions](studies/record-changes/) shows how a single parts order went nine gaskets short. Check all 3,075 decisions locally or [browse the grades](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes).
 - [Run the same five prompts with the Kaggle Benchmarks SDK](integrations/kaggle/#changing-instructions-with-kaggle-benchmarks). Test the scoring offline or select a model in a task notebook.
@@ -21,6 +21,7 @@ A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports
 - [Test an A2A participant with the AgentBeats grader](integrations/agentbeats/). See how it handles 15 jobs as records, dates and approvals change.
 - [Install the verifiers v1 taskset from Prime Intellect](https://app.primeintellect.ai/dashboard/environments/workgrade/workgrade-record-changes) or [check the reference answers locally](integrations/prime/).
 - [Run the five changing-instructions tasks in Harbor](integrations/harbor/) to test an agent that can read files and use a terminal.
+- [Test a text agent with Exgentic](integrations/exgentic/). On one order the AI chose to rebook at 9:12 but put 552 minutes on a form that called for 72.
 - [Replay three NeMo Gym trials](integrations/nemo-gym/). In one, the agent changed a correct $800 answer to a request for help. In another, a revision caught a withdrawn approval.
 - [Browse all 72 fictional development cases](https://huggingface.co/datasets/Cryptojim/workgrade) on Hugging Face.
 - [Subscribe to the model feed](https://workgrade.org/results/feed.xml) or follow Workgrade on [X](https://x.com/WorkgradeAI), [LinkedIn](https://www.linkedin.com/showcase/workgradeai/), [Substack](https://workgradeai.substack.com/) and [YouTube](https://www.youtube.com/@WorkgradeBenchmarks).
