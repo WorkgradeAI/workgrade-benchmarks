@@ -2,7 +2,7 @@
 
 Ask which dock a driver should use today, then ask which dock was open before repairs. The four notes stay in the same order. A search system that always takes the first note will be right just once in four questions about that customer.
 
-[Try the dock example](https://openenv.workgrade.org/notes/?q=cdb1cf82b164966d724f&set=previous&utm_source=github&utm_medium=referral&utm_campaign=rankify_replay#exercise) · [Check your CSV in a browser](https://openenv.workgrade.org/score/?utm_source=github&utm_medium=referral&utm_campaign=rankify_replay) · [Get the source data](https://huggingface.co/datasets/Cryptojim/workgrade-note-reranking)
+[Try the dock example](https://openenv.workgrade.org/notes/?q=4da765f257b0978ee632&utm_source=github&utm_medium=referral&utm_campaign=rankify_replay#exercise) · [Check your CSV in a browser](https://openenv.workgrade.org/score/?utm_source=github&utm_medium=referral&utm_campaign=rankify_replay) · [Get the source data](https://huggingface.co/datasets/Cryptojim/workgrade-note-reranking)
 
 ## Replay the published first choices
 
