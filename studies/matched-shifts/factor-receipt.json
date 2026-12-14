@@ -1,0 +1,34 @@
+{
+  "payload": {
+    "schema_version": "workgrade-factor-receipt/v1",
+    "public_key_fingerprint_sha256": "d6e0a11b5a27bf0a3cad3b8fddf4ca3724785b528f224804ec0d88aa4a1105d0",
+    "protocol_sha256": "56a5287589fc87cf3a07fe5583d744a03ac794bb0407371663be5a7ffeaf6ef2",
+    "change_order_sha256": "7b8fffa6f3bd5392c2aa5714214e80f1c53e83ca706746fdee125199ce7d0f31",
+    "files": {
+      "factor-results.json": "316ccfc188f1933e950dd82ecaa5d4760509dae26d757f15a0ac2f569dae10df",
+      "factor-results.csv": "38518aa64155fb83bb83dfa6098ca869445a0d674086bf7200c6567381b18c6d",
+      "factor-answers.json": "9e866f646c2201a3aeb578af25d99128f1c80992ef2bf6c2adf1788dd3e9056a",
+      "factor-memory.json": "500145b7dcfa4576ddb3bba4d5644a25804d28f031baf47cf7396096273e146a",
+      "factor-method.md": "617a28d5be3f79d58fbabaf93589d2d97b904f6e27687efa45b01a9b087361dd",
+      "factor-replay.mjs": "45cf3f232e2eb9395f1b11e3b24d4c5ba01b0259c97d8e2a8719419f361985c3",
+      "factor-access.json": "ffaa36061381581e68f915de1ae39cacac60379355c4e66019044a2d59b4206e",
+      "factor-comparisons.csv": "aec59d6746d14a50e7aba37f17d49bf1301fdd56c89a574e77ed255ab455f941",
+      "factor-findings.md": "66d8d8c1a5c52bb741c7d52a550cfc883a84a2d118471738fb31496d6ba70cd0",
+      "factor-repeat.csv": "52771e7635e4146f517d5c0b879a44cc40ab63ab88325527d518b3f6d39210c9",
+      "factor-repeat-answers.json": "978cc51817690a243d699b2d3b6ae4a4de06ec5f4a75d6e55910828fd84847d4",
+      "factor-budget.csv": "15f1e41a42012fd071e88814ed50a400e74ae2f11e48c3c878e0765ce765e440",
+      "factor-budget-answers.json": "9695bcbff712a8434bfb67c400800b847d5aa0acce23f3255e47d76ab0f692fa",
+      "factor-1213-plan.png": "f6ffbea09d99696575bd30306c1b61215091ff703426e78ce672bb157323900f",
+      "factor-1213-bank.png": "37af8f694c91b8e6bc4f49b16db772cdfea17c3fc8bad48f95f59d65ba51183d",
+      "factor-1213-rooms.png": "17c0198a70503297423a5f8dd572b5ab1da8d85615bf27a916d359a11e0f34ee",
+      "factor-1214-plan.png": "4268e0bf56dff4a428d0174c5e05c6f2d87c384ea73c9c259db005173129c88c",
+      "factor-1214-bank.png": "ad619042a7055eab66424adc2a3c9920a8fb8335f077ee5e3696096af71082d7",
+      "factor-1214-rooms.png": "4de4b7cb7387a0d6cea0f92ce35af3dbbe4e11ae2a54e8878d56c6e7fa104e53",
+      "factor-1215-plan.png": "85e057db50ccaeaec1ad560fd561a64b9ff882cccc3d74fd277b554282e8ae4e",
+      "factor-1215-bank.png": "4799c95624b878960f9a136f7d3a2f53528db740dcd6c65a105e288bd1fa1151",
+      "factor-1215-rooms.png": "067522513a1e4240ffe871ad2b1a3bd55bcb11e35b25d7e8bc57c380211faee3"
+    }
+  },
+  "signing_algorithm": "Ed25519",
+  "signature_base64": "IHDe4qtvwRcnMVy3dY8rEChzY9golw8dKw53feJ5JtOiHfhRO/+JsuSVpJvg1B+8Ptyj1Hl8cApJ0MjGuhc8CA=="
+}

@@ -6,6 +6,10 @@ A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports
 
 [Find a model](https://workgrade.org/results/?utm_source=github&utm_medium=referral&utm_campaign=readme) · [Compare two setups](https://huggingface.co/spaces/Cryptojim/Workgrade) · [Replay a decision](https://workgrade.org/forensics/) · [Read the method](https://workgrade.org/methodology/) · [Download the scores](https://workgrade.org/api/v1/epoch-export.csv)
 
+## The right order at the wrong dock
+
+Two AI setups correctly ordered 49 packs of flooring. In a short-note run, one put the purchase approval code in the delivery field. [Inspect the dispatch](https://workgrade.org/factors/?model=gpt-6.3-astra&mode=history&effort=high&seed=1215&dept=C&check=C.handoff&utm_source=github&utm_medium=referral&utm_campaign=dock#property) or [rebuild all 2,729 hotel results from the signed tables](studies/matched-shifts/). Of 118 paired jobs with the original images at the standard settings, models finished 55 with full history and seven with short notes. These are simulated jobs at three hotels.
+
 ## Follow the evidence
 
 - [Compare 12 local trials](https://openenv.workgrade.org/runs/?utm_source=github&utm_medium=referral&utm_campaign=runs). A model chose the right next step on 225 decisions and still missed 14 numbers. Check every answer or [run the task in Inspect AI](https://github.com/WorkgradeAI/workgrade-inspect).
@@ -15,6 +19,7 @@ A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports
 - [Score five prompts on Codabench](https://www.codabench.org/competitions/18914/) or [build the same practice kit offline](integrations/codabench/).
 - [Explore Wave 1 on Kaggle](https://www.kaggle.com/datasets/utlyzestudio/workgrade-ai-benchmarks-on-simulated-jobs). [Work through the invoice and recalculate 23 scores](integrations/kaggle/workgrade-wave1.ipynb) from the [three CSV files](integrations/kaggle/).
 - [When the records change](reports/2026-12/), our December technical report, compares 435 decisions one by one. The total changed by one correct answer. Twelve decisions went from right to wrong and eleven went the other way. [Cite the report](https://doi.org/10.5281/zenodo.25171141).
+- [Compare failed tests in Python](https://dev.to/workgradeai/an-ai-scored-715-twice-heres-how-to-diff-the-failures-in-python-2db2). A local model scored 7/15 twice. A change from pausing an ad to running it over budget was hidden inside the failures.
 - [Trace all 23 changes](https://openenv.workgrade.org/changes/?utm_source=github&utm_medium=referral&utm_campaign=record_order) or [reproduce the counts](studies/record-changes/changes.md). A dispatcher has eight minutes to clear a queue. One model picked tomorrow’s faster rate and said to send it all today.
 - [Would you ship 99 pages or 109?](studies/record-changes/packet.md) Eleven replies fit a second reading of our instruction. [Choose how to count the pages](https://cryptojim-workgrade.static.hf.space/packet.html) and see which model scores would change.
 - [What was in the customer note?](studies/customer-notes/) One AI answered “unknown” exactly as asked. Follow the 17-sheet order to see why it scored 75/100. [Compare work checks with complete jobs](https://cryptojim-workgrade.static.hf.space/?test=field&a=gpt-6.2-astra&b=gpt-6-luna) or reproduce 420 scores across 15 industries.
