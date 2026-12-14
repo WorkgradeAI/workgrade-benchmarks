@@ -28,6 +28,23 @@ MiniLM found the right note on 82.8% of all questions and 44.4% of the questions
 
 The first 90 questions come from the public [pilot](https://workgrade.org/api/v1/field-evidence.json) and [expansion](https://workgrade.org/api/v1/memory-expansion.json). We used AI to write the [270 additional questions](additional.tsv) from the other notes. Those questions use different wording and were easier for MiniLM. This test measures which note appears first in a short list. It cannot tell us whether an assistant would follow that note or whether a search system would behave the same way on real records.
 
+## Does the answer change when the question changes?
+
+Ask about today's delivery dock, then ask which dock the driver used before the repairs. MiniLM put the same note first for both questions on 49 of 90 accounts. On 42 of those 49, it returned the earlier instruction twice. It got both time questions right on 33 of 90 accounts and all four questions right on 32.
+
+[Try the questions](https://openenv.workgrade.org/notes/?utm_source=github&utm_medium=referral&utm_campaign=note_reranking) · [Run the paired comparison](note-pairs.ipynb) · [Get the CSV files on Kaggle](https://www.kaggle.com/datasets/utlyzestudio/workgrade-customer-note-reranking)
+
+## Score your own results
+
+[Download the offline kit](https://github.com/WorkgradeAI/workgrade-benchmarks/releases/download/note-reranking-v1/workgrade-note-ranking-v1.zip) or use this directory. With Python 3.10 or later, run these commands from `studies/note-reranking`. The scorer needs no extra packages.
+
+```sh
+python3 score_notes.py first-choices.csv --all
+python3 score_notes.py --write-inputs my-requests.jsonl
+```
+
+The first command replays all three saved runs. The second exports 360 requests and their four candidates without answers. [See how to submit letters or note IDs to the local scorer](USAGE.md) and check your first choices. Keep the [answer key](choices.json) separate from model inputs.
+
 ## A shortcut we found
 
 In each of the 66 expansion accounts, the current note alone had a lowercase second word after the account code. A rule that never read the question could use that clue. The newest date also picked out the current note in all 90 accounts.
