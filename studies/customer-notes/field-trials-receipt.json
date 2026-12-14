@@ -1,0 +1,10 @@
+{
+  "payload": {
+    "schema_version": "workgrade-field-receipt/v1",
+    "public_key_fingerprint_sha256": "d6e0a11b5a27bf0a3cad3b8fddf4ca3724785b528f224804ec0d88aa4a1105d0",
+    "report_sha256": "9a6dae9048349ec9b917081fe2dfa041ab17cfe1b38d60be746127bb9a52b339",
+    "evidence_sha256": "b42842c7ac6336dc675c15319d692c3d9f84faa9918c618788b210d4164ca725"
+  },
+  "signing_algorithm": "Ed25519",
+  "signature_base64": "C8GQlX/+55QZJ6FRZyxoHUoGtkw7onA4KjZN6RuJpmErmyiBWNOaCi2PmQALX9+dgPLd3w+049eU9rboZtTIBg=="
+}
