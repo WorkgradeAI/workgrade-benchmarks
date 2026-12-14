@@ -59,6 +59,8 @@ Each case contains the starting records, conversation turns, expected actions, c
 
 The [Wave 1 release](REPORT.md) covers 12 core scenarios across four suites. A score out of 100 combines exact checks and blind review. An unauthorized action can zero the task. The pass rate answers a different question, how often a model finished acceptably. A blank means there is no measurement for that configuration.
 
+With tools and high effort, [Claude Opus 5.5 and Claude Sonnet 5.5](https://cryptojim-workgrade.static.hf.space/?test=core&a=claude-opus-5-5&b=claude-sonnet-5-5) both averaged **96/100**. Opus scored 98 to Sonnet’s 97 in finance. In hospitality, Sonnet scored 95 to Opus’s 94. Each area covers just three simulated jobs, so a one-point gap tells us little about the next job. [Sort the leaderboard by the work you do](https://cryptojim-workgrade.static.hf.space/board.html).
+
 [Original signed results](results/) include the public key, score catalog, selected incidents and verification code. The CSV is a convenience export. Compare the exact model, tool setup and thinking level before interpreting a difference. The [industry trials](https://workgrade.org/benchmarks/), [context study](https://workgrade.org/research/) and [renovation shift](https://workgrade.org/shift/) use separate protocols and scores.
 
 ### Use your own results
