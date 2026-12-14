@@ -12,6 +12,8 @@ The wall covers 576 square feet. Subtract three windows at 15 square feet each a
 
 One detail was missing from the brief. The customer had approved ash in place of the original oak sample. The instructions explicitly asked for `unknown` when the account record was absent.
 
+[Compare the brief alone with the brief and saved notes](https://workgrade.org/datasets/customer-notes/?utm_source=github&utm_medium=referral&utm_campaign=workgrade_datasets) · [Download the 2 data files and checksums](https://workgrade.org/datasets/customer-notes/?utm_source=github&utm_medium=referral&utm_campaign=workgrade_datasets#files)
+
 ## How to read a 75
 
 We ran the same 94 simulated jobs in two conditions. Here are the results for the requested GPT-6.2 Astra setup at high effort.

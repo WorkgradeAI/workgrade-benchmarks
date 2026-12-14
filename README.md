@@ -6,6 +6,8 @@ A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports
 
 [Find a model](https://workgrade.org/results/?utm_source=github&utm_medium=referral&utm_campaign=readme) · [Compare two setups](https://huggingface.co/spaces/Cryptojim/Workgrade) · [Replay a decision](https://workgrade.org/forensics/) · [Read the method](https://workgrade.org/methodology/) · [Download the scores](https://workgrade.org/api/v1/epoch-export.csv)
 
+[Browse all five datasets](https://workgrade.org/datasets/?utm_source=github&utm_medium=referral&utm_campaign=workgrade_datasets) or [try the invoice and download all 72 practice cases](https://workgrade.org/datasets/business-tasks/?utm_source=github&utm_medium=referral&utm_campaign=workgrade_datasets). Each download includes the source revision and file checksums.
+
 ## The right order at the wrong dock
 
 Two AI setups correctly ordered 49 packs of flooring. In a short-note run, one put the purchase approval code in the delivery field. [Edit the two codes](https://openenv.workgrade.org/dock/?utm_source=github&utm_medium=referral&utm_campaign=dock), [inspect the dispatch](https://workgrade.org/factors/?model=gpt-6.3-astra&mode=history&effort=high&seed=1215&dept=C&check=C.handoff&utm_source=github&utm_medium=referral&utm_campaign=dock#property) or [rebuild all 2,729 hotel results from the signed tables](studies/matched-shifts/). Of 118 paired jobs with the original images at the standard settings, models finished 55 with full history and seven with short notes. These are simulated jobs at three hotels.

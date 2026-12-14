@@ -12,6 +12,8 @@ Another note in the same group says where to go today.
 
 [Read the four notes](https://huggingface.co/datasets/Cryptojim/workgrade-note-reranking#files) · [Explore the original customer records study](https://workgrade.org/research/?utm_source=github&utm_medium=referral&utm_campaign=note_reranking#memory)
 
+[Switch between the current and earlier delivery instructions](https://workgrade.org/datasets/note-reranking/?utm_source=github&utm_medium=referral&utm_campaign=workgrade_datasets) · [Download the 6 data files and checksums](https://workgrade.org/datasets/note-reranking/?utm_source=github&utm_medium=referral&utm_campaign=workgrade_datasets#files)
+
 ## How often did the first note answer the question?
 
 Each of 90 fictional accounts has four notes. We asked four questions about each account, one at a time, using the same four notes in the same order each time. Each note is the answer once. A search system that always chooses the same note for one account gets one of those four questions right.

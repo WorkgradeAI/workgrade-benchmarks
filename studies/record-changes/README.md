@@ -14,6 +14,8 @@ The GPT-5.6 Luna setup at high effort got 14/15, 15/15 and 15/15 on three submis
 
 [Walk through all 23 changed decisions](https://openenv.workgrade.org/changes/?utm_source=github&utm_medium=referral&utm_campaign=record_order). The original lists and model replies appear alongside the answer key. Separately, [12 practice trials](https://openenv.workgrade.org/runs/?utm_source=github&utm_medium=referral&utm_campaign=runs) include six single-reply runs in [Inspect AI](https://github.com/WorkgradeAI/workgrade-inspect). [Rebuild both readers](readers/).
 
+[See why reversing five records changed the plan for sending 96 messages](https://workgrade.org/datasets/record-changes/?utm_source=github&utm_medium=referral&utm_campaign=workgrade_datasets) · [Download the 3 data files and checksums](https://workgrade.org/datasets/record-changes/?utm_source=github&utm_medium=referral&utm_campaign=workgrade_datasets#files)
+
 ## What the study counted
 
 We tested 30 model configurations. Each prompt bundled 15 fictional work orders. To pass one order, the model had to select the correct record, calculate the amount and take the right action. A missing or withdrawn approval can require the model to ask for help.

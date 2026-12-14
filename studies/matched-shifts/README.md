@@ -13,6 +13,8 @@ The run missed three checks. In a simulation of Hotel 3, GPT-6.3 Astra sent the 
 
 The short-note run also proposed closing under the finance approval code F23. The archive code was A4. The simulator checks for accepted dispatch and guest updates first. It rejected the close for missing dispatch before checking that archive field. We counted one missed closing check.
 
+[Compare the two handoffs](https://workgrade.org/datasets/matched-shifts/?utm_source=github&utm_medium=referral&utm_campaign=workgrade_datasets) · [Download the 3 data files and checksums](https://workgrade.org/datasets/matched-shifts/?utm_source=github&utm_medium=referral&utm_campaign=workgrade_datasets#files)
+
 ## Change the two codes
 
 [Try the delivery slip](https://openenv.workgrade.org/dock/?utm_source=github&utm_medium=referral&utm_campaign=dock). You can edit the final reply from the GPT-6.3 Astra short-note run above. The first four replies and every other field stay fixed.
