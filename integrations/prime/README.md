@@ -4,7 +4,7 @@ A shop needs 39 more gaskets. Its approved supplier sells bags of ten. A model f
 
 Workgrade by Utlyze measures whether a model can follow the current instruction, do the math and act on it. Each prompt contains 15 fictional jobs. A model may need to wait for approval, order supplies or correct an invoice. No real customer records or transactions are involved.
 
-[Inspect the missed order](https://workgrade.org/research/?test=repeat&industry=manufacturing_logistics&model=gpt-5.6-luna&slot=history&utm_source=primeintellect&utm_medium=referral&utm_campaign=records#order) · [Compare models](https://workgrade.org/results/?utm_source=primeintellect&utm_medium=referral&utm_campaign=records) · [Read the technical report](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/report-2026-12-v1.0/reports/2026-12)
+[Inspect the missed order](https://workgrade.org/research/?test=repeat&industry=manufacturing_logistics&model=gpt-5.6-luna&slot=history&utm_source=primeintellect&utm_medium=referral&utm_campaign=records#order) · [Compare models](https://workgrade.org/results/?utm_source=primeintellect&utm_medium=referral&utm_campaign=records) · [Report and scoring correction](https://workgrade.org/reports/when-the-records-change/?utm_source=primeintellect&utm_medium=referral&utm_campaign=records)
 
 ## Run a local check
 

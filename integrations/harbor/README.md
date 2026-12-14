@@ -18,6 +18,8 @@ Every task presents the same 15 fictional jobs. The records change across five c
 
 An agent reads `/app/orders.txt` and writes one object to `/app/answer.json`. Each order requires the exact record, integer amount and action. When approval is missing, the correct row is `["none", null, "ask"]`. One wrong field loses that order's point. An extra job identifier, a repeated JSON key or an unreadable response loses all 15. Each task returns the fraction correct and records the 15 decisions in `verifier/orders.json`.
 
+[Inspect all 435 pairs](https://openenv.workgrade.org/changes/) · [Report and scoring correction](https://workgrade.org/reports/when-the-records-change/?utm_source=github&utm_medium=referral&utm_campaign=records)
+
 ## Download the published tasks
 
 [Harbor Hub](https://hub.harborframework.com/orgs/workgrade/datasets/changing-instructions/latest/readme) hosts all five tasks. [Three runs with NeMo Gym](../nemo-gym/) show how a file edit can change the grade. With Harbor 0.28.0 and Docker installed, run the reference solution directly from the registry.
@@ -26,7 +28,7 @@ An agent reads `/app/orders.txt` and writes one object to `/app/answer.json`. Ea
 harbor run -d workgrade/changing-instructions@3 -a oracle -e docker -n 1
 ```
 
-Use revision 3 (1.0.2) or later. Repeated JSON keys invalidate the entire response. The two earlier revisions could keep the last value instead. We replayed all 205 published answers through the updated verifier. All 3,075 grades matched.
+Harbor Hub calls revision 3 **2.1.0**. The Workgrade tag for that same revision is `v1.0.2`. Repeated JSON keys invalidate the entire response. The two earlier revisions could keep the last value instead. We replayed all 205 published answers through the updated verifier. All 3,075 grades matched.
 
 In revision 1, Docker could reuse another condition's input when building from the registry. Three different input files had the same name, length and archive timestamp. Revision 2 names each source file by its content hash and verifies the bytes inside the image. Please rerun any revision 1 experiments. The signed text-only study is unchanged.
 

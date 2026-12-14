@@ -88,6 +88,6 @@ For the 72 development cases, [manifest exporters](harness/exporters/) provide s
 
 [![Featured on VibeLeaderboard](https://img.shields.io/endpoint?url=https%3A%2F%2Fwww.vibeleaderboard.ai%2Fapi%2Fv1%2Fapps%2Fdeed65b8-27c5-45e3-ab01-9eeb58038db2%2Fbadge)](https://www.vibeleaderboard.ai/app/deed65b8-27c5-45e3-ab01-9eeb58038db2)
 
-[Frontier Mining Lab](https://frontiermining.ai/bench/?q=Workgrade) lists the benchmark and a selection of Wave 1 scores.
+[Frontier Mining Lab](https://frontiermining.ai/bench/?q=Workgrade) shows nine Wave 1 scores without tools. Eight models also have a score with tools. Hover over a score to see both settings where available, or tap a score on a phone to open that model’s [Workgrade results](https://workgrade.org/results/?study=core).
 
 Utlyze founded and maintains Workgrade. No paid rankings. The [code](LICENSE) is MIT licensed. The [open cases and public score catalog](LICENSE-DATASET) are available under CC BY 4.0. Credit Workgrade Benchmarks (workgrade.org) by Utlyze and link to [workgrade.org](https://workgrade.org/). File a reproducible issue with a case ID and a synthetic example if you find a problem.

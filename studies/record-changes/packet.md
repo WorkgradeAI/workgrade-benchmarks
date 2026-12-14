@@ -15,7 +15,7 @@ In this version of the job, approval K calls for removing eight restricted pages
 
 The Grok 4.5 setup at medium effort returned K, 109, oversize. It got the other 14 orders right. Its answer fits the second reading exactly. We can see the answer, but we cannot tell how the model arrived at it.
 
-[Try both readings in your browser](https://cryptojim-workgrade.static.hf.space/packet.html) · [Inspect the work order and original reply](https://workgrade.org/research/?test=change&industry=legal_compliance&model=grok-4.5&slot=update&utm_source=github&utm_medium=referral&utm_campaign=packet#order) · [Read the original report](https://doi.org/10.5281/zenodo.25171141) · [Reproduce this check](packet.mjs)
+[Try both readings in your browser](https://cryptojim-workgrade.static.hf.space/packet.html) · [Inspect the work order and original reply](https://workgrade.org/research/?test=change&industry=legal_compliance&model=grok-4.5&slot=update&utm_source=github&utm_medium=referral&utm_campaign=packet#order) · [Read the original report](https://doi.org/10.5281/zenodo.25171141) · [Scoring correction](https://workgrade.org/reports/when-the-records-change/#correction) · [Reproduce this check](packet.mjs)
 
 ## How often did this happen?
 

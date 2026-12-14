@@ -34,7 +34,7 @@ The five prompts ask about the same 15 simulated jobs. Every prompt gets a fresh
 | 3 | Changed effective dates |
 | 4 | Special approvals and withdrawals |
 
-The browser offers five unchanged example replies from the GPT-5.6 Luna setup at high effort. It scored 14, 14, 15, 15 and 15 out of 15. This is a replay. The original study also ran the full history two more times. [Read the five-page report](https://doi.org/10.5281/zenodo.25171141).
+The browser offers five unchanged example replies from the GPT-5.6 Luna setup at high effort. It scored 14, 14, 15, 15 and 15 out of 15. This is a replay. The original study also ran the full history two more times. [Read the five-page report and correction](https://workgrade.org/reports/when-the-records-change/?utm_source=openenv&utm_medium=referral&utm_campaign=records) · [Cite version 1.0](https://doi.org/10.5281/zenodo.25171141).
 
 ## Try it online
 

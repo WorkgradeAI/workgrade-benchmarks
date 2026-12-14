@@ -4,7 +4,7 @@ Workgrade Benchmarks by Utlyze. Changing instructions, December 2026. The tasks 
 
 - [Browse the public inputs and grades](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes).
 - [Verify the study and replay the answers](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/studies/record-changes).
-- [See how the same 435 decisions changed when the record order was reversed](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/report-2026-12-v1.0/reports/2026-12).
+- [Inspect all 435 pairs](https://openenv.workgrade.org/changes/) and [read the report with its scoring correction](https://workgrade.org/reports/when-the-records-change/?utm_source=codabench&utm_medium=referral&utm_campaign=records).
 - [Compare published model scores](https://workgrade.org/results/?utm_source=codabench&utm_medium=referral&utm_campaign=records).
 - [Read the grading method](https://workgrade.org/methodology/?utm_source=codabench&utm_medium=referral&utm_campaign=records).
 

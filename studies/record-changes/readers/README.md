@@ -25,7 +25,7 @@ The 27B trials used Qwen3.8 27B MLX NVFP4 through Ollama. Inspect's 4B trials us
 
 The [record-order comparison](../changes.md) uses 29 setups with replies for all four lists. Each setup attempts the same 15 jobs. We matched decisions by setup and job, including correct and incorrect answers on both sides. Of 435 pairs, 384 passed both times and 28 failed both times. Twelve lost a point and eleven gained one. The 23 changes included ten different next actions. Five cases changed grade even on identical prompts.
 
-[Download all 435 pairs](https://openenv.workgrade.org/changes/all-pairs.csv) · [Download the 23 changes](../changed-decisions.csv) · [Check the study](../README.md) · [Cite the December report](https://doi.org/10.5281/zenodo.25171141)
+[Download all 435 pairs](https://openenv.workgrade.org/changes/all-pairs.csv) · [Download the 23 changes](../changed-decisions.csv) · [Check the study](../README.md) · [Cite the December report](https://doi.org/10.5281/zenodo.25171141) · [Scoring correction](https://workgrade.org/reports/when-the-records-change/#correction)
 
 ## Rebuild and check
 

@@ -60,7 +60,7 @@ Utlyze maintains Workgrade and develops ofONE, which appears in separate retriev
 
 ## Compare the same jobs in two orders
 
-The [December technical report](../../reports/2026-12/) shows each of the 435 pairs. [Cite version 1.0](https://doi.org/10.5281/zenodo.25171141). From the repository root, run `node studies/record-changes/pairs.mjs`. This checks the signed snapshot, matches the same setup and job across prompts and counts each change in either direction.
+[Compare all 435 pairs](https://openenv.workgrade.org/changes/) or [download the data](https://openenv.workgrade.org/changes/all-pairs.csv). [Cite version 1.0](https://doi.org/10.5281/zenodo.25171141) · [Report and correction](../../reports/2026-12/). From the repository root, run `node studies/record-changes/pairs.mjs`. This checks the signed snapshot, matches the same setup and job across prompts and counts each change in either direction.
 
 ## Try a full reply
 

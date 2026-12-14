@@ -26,7 +26,7 @@ The record, quantity and action must all match. One missed row loses one point. 
 
 The final artifact contains `score` out of `max_score` (75), `correct_by_condition` out of 15, `passed_by_job`, the version and the digest of the five prompts and keys. The 75 decisions concern 15 recurring jobs. The packet job (`law06`) removes five duplicates **from each copy** under the published key. See [why an answer can be ten pages higher](../../studies/record-changes/packet.md).
 
-The original [technical report](https://doi.org/10.5281/zenodo.25171141) describes text requests, including two extra sends of the history prompt. These practice tasks use each distinct prompt once. Report the participant version, model, effort, tools, output limit and missing calls with any new result. The grader does not enforce model settings or prevent a participant from having seen the public answer keys.
+[The report and its scoring correction](https://workgrade.org/reports/when-the-records-change/?utm_source=agentbeats&utm_medium=referral&utm_campaign=records) cover text requests, including two extra sends of the history prompt. These practice tasks use each distinct prompt once. Report the participant version, model, effort, tools, output limit and missing calls with any new result. The grader does not enforce model settings or prevent a participant from having seen the public answer keys.
 
 ## Check the public package locally
 
@@ -62,3 +62,5 @@ python3 integrations/agentbeats/check_gateway.py workgrade-local:1.0.0
 To check the manifest with the tested Amber version, run `npx --yes @rdif/amber@0.4.3 check -D warnings integrations/agentbeats/amber-manifest.json5`. We also ran a complete Amber scenario with a reference participant and received 75/75 through the exported results endpoint. We omitted the optional local log collector and supplied the generated routing plan through a Docker volume.
 
 For a direct local integration, run `python judge.py --agent-url http://127.0.0.1:9010` from the staged directory after installing the requirements. The grader listens on loopback port 9009 by default. Send an A2A text message containing `{"participants":{"agent":"http://127.0.0.1:9010"},"config":{}}`. Your participant should be listening at the supplied URL. In an Amber deployment the bound Gateway address supplies the route.
+
+[Cite the archived report](https://doi.org/10.5281/zenodo.25171141).

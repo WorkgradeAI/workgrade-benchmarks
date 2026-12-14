@@ -91,9 +91,9 @@ Use Harbor 0.28.0 and a working Docker engine. This checks the task setup and th
 harbor run -d {DATASET}@3 -a oracle -e docker -n 1
 ```
 
-Use revision 3 (version 1.0.2) or later. A repeated JSON key invalidates the whole answer, as in the original text study. Revision 2 kept the last value when a key appeared more than once. No published text grade changed.\n\nIn the first release, Docker could reuse the wrong file for three conditions when building from an archive. Revision 2 gives each input a unique name and checks it inside the image. Rerun any tests made with revision 1.
+Harbor Hub calls revision 3 **2.1.0**. The Workgrade tag for that same revision is `v1.0.2`. A repeated JSON key invalidates the whole answer, as in the original text study. Revision 2 kept the last value when a key appeared more than once. No published text grade changed.\n\nIn the first release, Docker could reuse the wrong file for three conditions when building from an archive. Revision 2 gives each input a unique name and checks it inside the image. Rerun any tests made with revision 1.
 
-[See all 435 paired decisions in the technical report](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/report-2026-12-v1.0/reports/2026-12).\n\n## Compare like with like
+[Inspect all 435 pairs](https://openenv.workgrade.org/changes/) · [Report and scoring correction](https://workgrade.org/reports/when-the-records-change/?utm_source=harbor&utm_medium=referral&utm_campaign=records)\n\n## Compare like with like
 
 The [original study]({RESEARCH}) submitted each batch as text. This edition gives an agent a local file and a terminal and asks it to write an answer file. The approval records, briefs, expected decisions and scoring checks are preserved. The original study also repeated the full-history prompt twice. This package includes each distinct prompt condition once. The verifier matches the 3,075 published decision grades when fed the original responses. Scores from a new agent run describe a different interface. Report the model, harness and settings alongside them.
 

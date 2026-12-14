@@ -17,7 +17,7 @@ dependencies = ["verifiers>=0.5.1,<0.6"]
 [project.urls]
 Homepage = "https://workgrade.org/research/"
 Source = "https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/integrations/prime"
-Report = "https://github.com/WorkgradeAI/workgrade-benchmarks/tree/report-2026-12-v1.0/reports/2026-12"
+Report = "https://workgrade.org/reports/when-the-records-change/"
 Dataset = "https://huggingface.co/datasets/Cryptojim/workgrade-record-changes/viewer/prompts/test"
 Issues = "https://github.com/WorkgradeAI/workgrade-benchmarks/issues"
 

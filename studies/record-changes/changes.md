@@ -62,4 +62,4 @@ node --require ./harness/deny-network.cjs studies/record-changes/changes.mjs wor
 
 The output includes `changed-decisions.csv`, `all-pairs.csv` and `changes.json`. Each CSV links the four observations to the website. The hashes identify complete 15-job replies. Empty fields beside an invalid result indicate an unreadable answer. A missing call earns no grade.
 
-Workgrade Benchmarks by Utlyze · December 2026 · [Technical report](https://doi.org/10.5281/zenodo.25171141) · [Public tables](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes) · [All results](https://workgrade.org/results/?study=records&utm_source=github&utm_medium=referral&utm_campaign=record_order)
+Workgrade Benchmarks by Utlyze · December 2026 · [Technical report](https://doi.org/10.5281/zenodo.25171141) · [Scoring correction](https://workgrade.org/reports/when-the-records-change/#correction) · [Public tables](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes) · [All results](https://workgrade.org/results/?study=records&utm_source=github&utm_medium=referral&utm_campaign=record_order)
