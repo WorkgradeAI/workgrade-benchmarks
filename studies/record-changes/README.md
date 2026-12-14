@@ -32,6 +32,10 @@ We tested 30 model configurations. Each prompt bundled 15 fictional work orders.
 - Five of the 29 setups with all three history submissions had different total scores across those submissions. Seven of the 435 model and job combinations changed between pass and fail. These are repeated observations on 15 work orders. They do not estimate an error rate for a business.
 - Labels identify the requested setup. Some providers did not return a separate model identifier. The score alone cannot establish which underlying model version served a call.
 
+## When the list ran backwards
+
+[Trace the 23 decisions](changes.md) that changed grade when we reversed the same records. The next action changed in ten cases. Compare each with two extra submissions of the original prompt or [download all 23 cases](changed-decisions.csv).
+
 ## A wording issue in the packet job
 
 [Would you ship 99 pages or 109?](packet.md) The duplicate count in `law06` can be read two ways. Eleven replies from five setups match the second calculation. The note shows what changes if either answer counts or if we leave that job out. The original grades above still use the published key.
