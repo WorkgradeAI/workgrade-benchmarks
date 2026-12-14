@@ -2,7 +2,7 @@
 
 [Compare 12 local trials](https://openenv.workgrade.org/runs/?utm_source=github&utm_medium=referral&utm_campaign=runs) · [Trace 23 changed decisions](https://openenv.workgrade.org/changes/?utm_source=github&utm_medium=referral&utm_campaign=record_order) · [Grade a reply](https://openenv.workgrade.org/)
 
-A crew arrives at 9:12 a.m. The dispatcher asks for the number of minutes after 8:00. The answer **72** and the choice to rebook together make a useful reply. A model wrote **552** and chose to rebook. That number fits a clock starting at midnight. On the dispatcher's form it would schedule the crew for 5:12 p.m.
+[A crew arrives at 9:12 a.m.](../dispatch.md) The dispatcher asks for the number of minutes after 8:00. The answer **72** and the choice to rebook together make a useful reply. A model wrote **552** and chose to rebook. That number fits a clock starting at midnight. On the dispatcher's form it would schedule the crew for 5:12 p.m.
 
 ## Twelve practice trials
 

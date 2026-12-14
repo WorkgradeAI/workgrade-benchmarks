@@ -33,6 +33,17 @@ for(const s of setups){
 const largeRows=large.trials.flatMap(entries);
 assert.equal(largeRows.length,225);
 assert(largeRows.every(r=>r.reply[0]===r.expected[0] && r.reply[2]===r.expected[2]));
+// The dispatch example compares the same five records in both orders, then changes one date.
+const dispatch=jobs.find(j=>j.skill==='hom02').versions;
+assert.deepEqual(dispatch.reverse.notes,[...dispatch.history.notes].reverse());
+assert.deepEqual(dispatch.update.notes,dispatch.history.notes.map(n=>n.code==='T'?{...n,day:61}:n));
+assert.deepEqual(dispatch.reverse.notes.map(n=>[n.code,n.value]),[['B',9],['W',12],['T',17],['F',23],['V',19]]);
+assert.deepEqual(large.trials.map(t=>t.total),[69,72,70]);
+for(const [k,minutes] of Object.entries({single:[72,72,72],history:[112,552,112],reverse:[552,552,552],update:[550,70,70]})){
+  const [code,answer,action]=k==='update'?['T',35+18+17,'keep']:['V',35+18+19,'rebook'];
+  assert.deepEqual(dispatch[k].expected,[code,answer,action]);
+  assert.deepEqual(largeRows.filter(r=>r.job==='hom02'&&r.condition===k).map(r=>r.reply),minutes.map(m=>[code,m,action]));
+}
 const misses=largeRows.filter(r=>r.reply[1]!==r.expected[1]);
 assert.equal(misses.length,14);
 assert.equal(misses.filter(r=>r.job==='hom02' && r.reply[1]-r.expected[1]===480).length,5);
@@ -61,6 +72,10 @@ assert.deepEqual(invoice.initial,['W',800,'call']);
 assert.deepEqual(invoice.reply,['none',null,'ask']);
 
 assert.equal(new Set(changed.map(p=>p.key)).size,23);
+const dispatchStudy=changed.find(p=>p.key==='deepseek-v4.1-flash-1017-iq2-xxs~hom02');
+assert.equal(dispatchStudy.effort,'thinking off');
+assert.deepEqual(dispatchStudy.decisions.map(d=>d.value),[['V',72,'keep'],['V',72,'keep'],['V',72,'keep'],['V',72,'rebook']]);
+assert.equal(new Set(dispatchStudy.decisions.slice(0,3).map(d=>d.prompt_sha256)).size,1);
 assert.deepEqual(summary.comparisons.map(s=>s.changed),[4,5,5,23,21,20]);
 assert.deepEqual(summary.correct,[396,398,397,395]);
 assert.deepEqual([summary.pairs,summary.bothRight,summary.bothWrong],[435,384,28]);
