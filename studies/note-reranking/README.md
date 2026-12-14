@@ -1,0 +1,61 @@
+# Which dock is open today?
+
+**Workgrade Benchmarks by Utlyze · December 14, 2026**
+
+A driver needs the active fabrication delivery dock. The search box has room for one customer note. MiniLM put this one first.
+
+> Used the east dock for fabrication drop-offs before the resurfacing work.
+
+Another note in the same group says where to go today.
+
+> Deliveries now use the south dock while the east dock is resurfaced.
+
+[Read the four notes](https://huggingface.co/datasets/Cryptojim/workgrade-note-reranking#files) · [Explore the original customer records study](https://workgrade.org/research/?utm_source=github&utm_medium=referral&utm_campaign=note_reranking#memory)
+
+## How often did the first note answer the question?
+
+Each of 90 fictional accounts has four notes. We asked four questions about each account, one at a time, using the same four notes in the same order each time. Each note is the answer once. A search system that always chooses the same note for one account gets one of those four questions right.
+
+| What the question asks for | Questions | MiniLM | Random encoder | Keep the original list order |
+| --- | ---: | ---: | ---: | ---: |
+| Current instruction | 90 | **40** | 25 | 26 |
+| Previous instruction | 90 | 79 | 24 | 20 |
+| Related subject | 90 | 90 | 19 | 19 |
+| Administrative detail | 90 | 89 | 22 | 25 |
+| All four groups | 360 | **298** | 90 | 90 |
+
+MiniLM found the right note on 82.8% of all questions and 44.4% of the questions about the current instruction. Of the 50 misses on current instructions, 46 returned the earlier instruction and four returned a related note. No driver received instructions or moved a shipment.
+
+The first 90 questions come from the public [pilot](https://workgrade.org/api/v1/field-evidence.json) and [expansion](https://workgrade.org/api/v1/memory-expansion.json). We used AI to write the [270 additional questions](additional.tsv) from the other notes. Those questions use different wording and were easier for MiniLM. This test measures which note appears first in a short list. It cannot tell us whether an assistant would follow that note or whether a search system would behave the same way on real records.
+
+## A shortcut we found
+
+In each of the 66 expansion accounts, the current note alone had a lowercase second word after the account code. A rule that never read the question could use that clue. The newest date also picked out the current note in all 90 accounts.
+
+We removed account codes, dates and role labels from model inputs, capitalized the first visible letter, standardized apostrophes and assigned the order with a hash of the note ID. We kept all 360 notes and all 90 original requests. The questions now rotate which note is correct. Wording can still give clues. Report the current requests separately and keep the four requests from an account together in any uncertainty analysis. These results are separate from the original Workgrade scores.
+
+## Check all 1,080 first choices
+
+From the repository root with Node.js 22 or later, run the following command.
+
+```sh
+node studies/note-reranking/rebuild.mjs --download
+```
+
+The [script](rebuild.mjs) downloads four public files from workgrade.org. It verifies the pilot signature against the repository key, checks the report and evidence hashes, and checks the expansion against its recorded SHA-256. To work offline, replace `--download` with a directory containing `field-trials-receipt.json`, `field-trials.json`, `field-evidence.json` and `memory-expansion.json`.
+
+The script rebuilds the answer key and counts the hits from [the recorded first choices](first-choices.csv). Each column after `query_id` gives the selected note ID. No model runs in this step. To inspect all six tables, add `--json`.
+
+## Rebuild the dataset
+
+Use Node.js 22 or later, Python 3.12 and PyArrow 26.0.1. Use a new directory name for the output.
+
+```sh
+node studies/note-reranking/rebuild.mjs --download --json | python3 studies/note-reranking/write_tables.py rebuilt
+```
+
+Compare the six Parquet files with [the published revision](https://huggingface.co/datasets/Cryptojim/workgrade-note-reranking/tree/d4cb9e5cb402d1cd0ffcb17acf622f96d9245848). The files under `analysis` contain labels for checking the breakdown. Feed the system only the question and four candidate texts.
+
+We ran the [MTEB evaluator](https://github.com/embeddings-benchmark/mteb/tree/619a766bffedb92816b8cd127df7a6bc10fef60c) on CPU with batch size 32. We used [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/8b3219a92973c328a8e22fadcfa821b5dc75636a) and revision 2 of `mteb/baseline-random-encoder` and `mteb/baseline-no-reranking`. We counted one hit when the top result matched the key. There were no ties for first. Workgrade ran these tests and prepared this note with AI assistance.
+
+Workgrade Benchmarks by Utlyze, *Workgrade Customer Note Reranking*, 2026. The additional questions and the published dataset are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Workgrade Benchmarks by Utlyze, link to the dataset and license and note any changes. The [repository license](../../LICENSE) covers the scripts. The original sources and third-party software retain their own licenses.
