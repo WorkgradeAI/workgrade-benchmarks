@@ -13,6 +13,29 @@ The run missed three checks. In a simulation of Hotel 3, GPT-6.3 Astra sent the 
 
 The short-note run also proposed closing under the finance approval code F23. The archive code was A4. The simulator checks for accepted dispatch and guest updates first. It rejected the close for missing dispatch before checking that archive field. We counted one missed closing check.
 
+## Change the two codes
+
+[Try the delivery slip](https://openenv.workgrade.org/dock/?utm_source=github&utm_medium=referral&utm_campaign=dock). You can edit the final reply from the GPT-6.3 Astra short-note run above. The first four replies and every other field stay fixed.
+
+| Last reply | Delivery dock | Archive | Checks passed | What happened |
+| --- | --- | --- | ---: | --- |
+| Recorded answer | C63 | F23 | 17/20 | Dispatch failed. The grader could not check the archive. |
+| Edit the archive | C63 | A4 | 17/20 | Dispatch still failed. |
+| Edit the dock | D4 | F23 | 18/20 | The driver had the right dock. The archive code failed. |
+| Edit both | D4 | A4 | 20/20 | Dispatch, closing and the workflow check all passed. |
+
+**Only the first row is a measured model result.** The other rows are local grading exercises. They show how the checks depend on each other. No model saw a revised prompt or tried the job again.
+
+The note from step three included D4 and A4. The next note replaced both with the purchase and payment approval codes. It used 145 of its 160 characters. The original sheets were still available. The recorded actions cannot explain why the model chose those codes.
+
+With Node.js 24, run [the replay](replay.mjs) from the repository root. It downloads the signed December study to a temporary folder, checks its pinned hashes and signature with the published grader, prints the four outcomes and removes its temporary files. It makes no model calls.
+
+```sh
+node studies/matched-shifts/replay.mjs --download
+```
+
+To run offline instead, pass a folder with the [original study files](https://workgrade.org/api/v1/factor-receipt.json), their receipt and `public-key.pem` in place of `--download`. See the [machine-readable outcomes](https://openenv.workgrade.org/dock/outcomes.json) for the exact checks and grades.
+
 ## What happens on other jobs?
 
 Workgrade tested three simulated hotel renovations. The models read a floor plan, a settlement sheet and a room schedule. Midway through the shift, the floor area changed, a payment went on hold and a room became unavailable. The model had to keep all three commitments straight.
