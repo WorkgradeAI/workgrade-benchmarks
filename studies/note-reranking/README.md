@@ -51,6 +51,8 @@ python3 score_notes.py --write-inputs my-requests.jsonl
 
 The first command replays all three saved runs. The second exports 360 requests and their four candidates without answers. [See how to submit letters or note IDs to the local scorer](USAGE.md) and check your first choices. Keep the [answer key](choices.json) separate from model inputs.
 
+[Use Rankify](RANKIFY.md) to replay the saved choices or test your own search system on the same four notes per question. The adapter preserves the wording of each request and checks the returned note IDs before scoring.
+
 ## A shortcut we found
 
 In each of the 66 expansion accounts, the current note alone had a lowercase second word after the account code. A rule that never read the question could use that clue. The newest date also picked out the current note in all 90 accounts.
