@@ -18,6 +18,7 @@ A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports
 - [Changing instructions](studies/record-changes/) shows how a single parts order went nine gaskets short. Check all 3,075 decisions locally or [browse the grades](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes).
 - [Run the same five prompts with the Kaggle Benchmarks SDK](integrations/kaggle/#changing-instructions-with-kaggle-benchmarks). Test the scoring offline or select a model in a task notebook.
 - [Try the five original text prompts in LM Evaluation Harness](integrations/lm-eval/) to score a model on 75 decisions or verify every published grade.
+- [Test an A2A participant with the AgentBeats grader](integrations/agentbeats/). See how it handles 15 jobs as records, dates and approvals change.
 - [Install the verifiers v1 taskset from Prime Intellect](https://app.primeintellect.ai/dashboard/environments/workgrade/workgrade-record-changes) or [check the reference answers locally](integrations/prime/).
 - [Run the five changing-instructions tasks in Harbor](integrations/harbor/) to test an agent that can read files and use a terminal.
 - [Browse all 72 fictional development cases](https://huggingface.co/datasets/Cryptojim/workgrade) on Hugging Face.

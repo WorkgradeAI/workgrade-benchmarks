@@ -1,0 +1,50 @@
+{
+  "manifest_version": "0.1.0",
+  "config_schema": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  },
+  "slots": {
+    "proxy": {
+      "kind": "a2a"
+    }
+  },
+  "program": {
+    "image": "cr.hf.co/cryptojim/workgrade-changing-instructions@sha256:60776ae212be51d130d84649ccda3724a290c8f071a15a0951ffbaf1054dd0bf",
+    "entrypoint": [
+      "python",
+      "judge.py",
+      "--host",
+      "0.0.0.0",
+      "--port",
+      "9009"
+    ],
+    "env": {
+      "WORKGRADE_GATEWAY": "${slots.proxy.url}"
+    },
+    "network": {
+      "endpoints": [
+        {
+          "name": "assessment",
+          "port": 9009
+        }
+      ]
+    }
+  },
+  "provides": {
+    "a2a": {
+      "kind": "a2a",
+      "endpoint": "assessment"
+    }
+  },
+  "exports": {
+    "a2a": "a2a"
+  },
+  "metadata": {
+    "assessment_config": {},
+    "participant_roles": [
+      "agent"
+    ]
+  }
+}

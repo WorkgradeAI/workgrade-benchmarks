@@ -10,7 +10,7 @@ The GPT-5.6 Luna setup at high effort got 14/15, 15/15 and 15/15 on three submis
 
 [Inspect the order and answer](https://workgrade.org/research/?test=repeat&industry=manufacturing_logistics&model=gpt-5.6-luna&slot=history&utm_source=github&utm_medium=referral&utm_campaign=record_changes#order) · [See the model record](https://workgrade.org/results/?study=records&utm_source=github&utm_medium=referral&utm_campaign=record_changes#model-gpt-5.6-luna)
 
-[Test a text model with LM Evaluation Harness](../../integrations/lm-eval/) or [try a file-based agent in Harbor](../../integrations/harbor/). Both versions have the same 15 jobs in five conditions.
+[Test a text model with LM Evaluation Harness](../../integrations/lm-eval/), [connect a participant through AgentBeats](../../integrations/agentbeats/) or [try a file-based agent in Harbor](../../integrations/harbor/). All three use the same 15 jobs in five conditions.
 
 ## What the study counted
 
