@@ -36,6 +36,10 @@ Ask about today's delivery dock, then ask which dock the driver used before the 
 
 ## Score your own results
 
+[Use the browser scorer](https://openenv.workgrade.org/score/?utm_source=github&utm_medium=referral&utm_campaign=note_reranking) to compare up to eight systems in one CSV. Download the 360 questions and the four candidate notes for each one. Record the first choice for every question. Your browser checks the file locally and lets you inspect the misses.
+
+The example file always chooses the first note. It gets 90 of 360 right, including 26 of the 90 requests for the current instruction. Compare your result with those two counts. [Explore the same test on Kaggle](https://www.kaggle.com/datasets/utlyzestudio/workgrade-customer-note-reranking).
+
 [Download the offline kit](https://github.com/WorkgradeAI/workgrade-benchmarks/releases/download/note-reranking-v1/workgrade-note-ranking-v1.zip) or use this directory. With Python 3.10 or later, run these commands from `studies/note-reranking`. The scorer needs no extra packages.
 
 ```sh
