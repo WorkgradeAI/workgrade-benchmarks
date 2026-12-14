@@ -12,6 +12,8 @@ Two AI setups correctly ordered 49 packs of flooring. In a short-note run, one p
 
 ## Follow the evidence
 
+- [Who can release the payment?](studies/approvals/) Two replies got the same $16,206 invoice total. Only one held the check for approval. Inspect the four recorded replies and run 167 local checks on invoices and change orders.
+
 - [Compare 12 local trials](https://openenv.workgrade.org/runs/?utm_source=github&utm_medium=referral&utm_campaign=runs). A model chose the right next step on 225 decisions and still missed 14 numbers. Check every answer or [run the task in Inspect AI](https://github.com/WorkgradeAI/workgrade-inspect).
 
 - [Try the parts order in your browser](https://cryptojim-workgrade.static.hf.space/practice.html). Pick a quantity, check the approval and compare your answer with the original replies. [Watch the 53-second walkthrough](https://www.youtube.com/watch?v=kUwdRlg9EQE).
