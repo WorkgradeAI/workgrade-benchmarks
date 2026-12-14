@@ -68,6 +68,14 @@ Find [`org.workgrade/benchmarks` in the Official MCP Registry](https://registry.
 
 MCP grading sends the practice reply to the hosted server. Keep private material out of the exercise. For the original test format, give the prompt to a separate model without tool access, then bring its reply back for grading.
 
+### Check the connection
+
+[Copy the server address](https://openenv.workgrade.org/#mcp-tools) and open the tool list in your client. You should see three Workgrade tools. Ask for the changing-instructions scores for `gpt-5.6-luna`, then compare the result with the [published measurements](https://workgrade.org/results/). A lookup reads the existing scores without running the model.
+
+On December 13, 2026, we tested the remote connection with a local Docker MCP Gateway catalog. It returned the seven published changing-instructions rows for that model and graded the five sample replies at 14, 14, 15, 15 and 15 out of 15. An empty answer earned zero. See the [public replies and scoring method](../../studies/record-changes/).
+
+For a private concern, use the [Workgrade reporting contact](../../SECURITY.md).
+
 ## Run the environment
 
 From the public [Workgrade repository](https://github.com/WorkgradeAI/workgrade-benchmarks), use Node.js 22+ and Python 3.12. These commands export the signed inputs into a fresh folder, install the client and verify the original grades.
