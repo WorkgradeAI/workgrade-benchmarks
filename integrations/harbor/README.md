@@ -57,3 +57,5 @@ The original study sent text directly to models. The Harbor edition gives an age
 Report the dataset revision, model, agent, effort, tool access, attempts, scores by condition and any missing runs. Keep these file-based results separate from the [published text-only results](https://workgrade.org/results/?study=records&utm_source=github&utm_medium=referral&utm_campaign=harbor).
 
 Please credit Workgrade Benchmarks (workgrade.org) by Utlyze. All records are fictional.
+
+The five synthetic prompts and answer keys are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Credit Workgrade Benchmarks by Utlyze](https://github.com/WorkgradeAI/workgrade-benchmarks/blob/main/LICENSE-DATASET), link to the license and describe any changes. Raw model replies and code are outside this data grant.

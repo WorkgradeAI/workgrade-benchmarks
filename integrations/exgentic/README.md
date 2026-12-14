@@ -83,3 +83,5 @@ The adapter writes `run.json` under that directory. An incomplete run raises an 
 - **Grading.** A submitted reply with invalid JSON earns zero for the batch. A missing reply leaves the session incomplete. The grader stores each decision separately. The aggregation checks the job IDs, counts, fractions and success flag.
 
 Workgrade Benchmarks by Utlyze · December 2026. [Adapter license](../../LICENSE) · [Source dataset](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes) · [Methodology](https://workgrade.org/methodology/?utm_source=github&utm_medium=referral&utm_campaign=exgentic)
+
+The five synthetic prompts and answer keys are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Credit Workgrade Benchmarks by Utlyze](https://github.com/WorkgradeAI/workgrade-benchmarks/blob/main/LICENSE-DATASET), link to the license and describe any changes. Raw model replies and code are outside this data grant.

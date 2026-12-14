@@ -31,3 +31,5 @@ Keep `--include_path integrations/lm-eval --tasks workgrade_record_changes` and 
 A single run covers 15 recurring jobs in five conditions. It cannot measure repeatability. The original study sent the full history two more times. Report [Harbor](../harbor/) file-based runs and the [Wave 1](../../REPORT.md) scores separately.
 
 Workgrade by Utlyze publishes and maintains this adapter independently. The [upstream proposal](https://github.com/EleutherAI/lm-evaluation-harness/pull/4850) is separate. Credit the [report](../../reports/2026-12/) and [Workgrade](https://workgrade.org/) when sharing results.
+
+The five synthetic prompts and answer keys are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Credit Workgrade Benchmarks by Utlyze](https://github.com/WorkgradeAI/workgrade-benchmarks/blob/main/LICENSE-DATASET), link to the license and describe any changes. Raw model replies and code are outside this data grant.

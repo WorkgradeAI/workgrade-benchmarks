@@ -97,6 +97,8 @@ Harbor Hub calls revision 3 **2.1.0**. The Workgrade tag for that same revision 
 
 The [original study]({RESEARCH}) submitted each batch as text. This edition gives an agent a local file and a terminal and asks it to write an answer file. The approval records, briefs, expected decisions and scoring checks are preserved. The original study also repeated the full-history prompt twice. This package includes each distinct prompt condition once. The verifier matches the 3,075 published decision grades when fed the original responses. Scores from a new agent run describe a different interface. Report the model, harness and settings alongside them.
 
+The five synthetic prompts and answer keys are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Credit Workgrade Benchmarks by Utlyze](https://github.com/WorkgradeAI/workgrade-benchmarks/blob/main/LICENSE-DATASET), link to the license and describe any changes. Raw model replies and code are outside this data grant.
+
 Workgrade by Utlyze · December 2026. These fictional examples are for evaluation. Utlyze develops ofONE, which does not participate in this test. The [separate 72-case development set](https://huggingface.co/datasets/Cryptojim/workgrade) uses a different scoring method.
 """
 

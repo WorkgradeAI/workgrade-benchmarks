@@ -93,3 +93,9 @@ node --require ./harness/deny-network.cjs studies/record-changes/tables.mjs work
 ```
 
 Each row of `calls.jsonl` describes one planned setup and condition. The five missing responses have null scores and zero graded decisions. The 3,075 rows of `decisions.jsonl` show which record, quantity and action checks passed for each returned work order. Join the files on `setup` and `condition`. The model identifiers refer to requested configurations. The repeated prompts have the same SHA-256 digest.
+
+## Reuse the public tables
+
+The [five prompts and answer keys, 210 planned call summaries and 3,075 graded decisions](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes) are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [data license](../../LICENSE-DATASET) also covers copies in the practice tools. This grant excludes raw model replies, private logs and code. The [code license](../../LICENSE) is MIT.
+
+Credit **Workgrade Benchmarks by Utlyze, Changing instructions, December 2026**. Link to [Workgrade](https://workgrade.org/research/) and the license, and describe any changes.

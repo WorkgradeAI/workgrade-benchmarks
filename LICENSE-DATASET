@@ -5,6 +5,21 @@ Copyright (c) 2026 Utlyze and Workgrade Contributors
 This license applies to all public benchmark suite datasets under
 suites-public/, the preview catalog test fixture and public catalog snapshots in results/.
 
+This license also covers the following public data from Changing instructions
+by Workgrade Benchmarks by Utlyze, released in December 2026:
+
+  * The five distinct synthetic prompts and their answer keys (prompts.jsonl).
+  * The 210 planned call summaries (calls.jsonl), including missing calls.
+  * The 3,075 graded decisions (decisions.jsonl).
+
+This grant includes copies of those materials in the practice tools and the
+same data exported from studies/record-changes/ by tables.mjs and prompts.mjs.
+The tables are available at
+https://huggingface.co/datasets/Cryptojim/workgrade-record-changes.
+It excludes raw model replies, private logs and code. Other contents of the
+signed study file are outside this grant. The request about training below is
+voluntary for these materials and adds no condition to CC BY 4.0.
+
 You are free to:
 
   * Share: copy and redistribute the material in any medium or format for any

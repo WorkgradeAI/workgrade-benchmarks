@@ -91,3 +91,5 @@ Our test used the local OpenAI-compatible Ollama 0.40.15 endpoint through Gym's 
 Downloads and the separate build of tmux 3.3a use the network. The terminal binary and its libraries are mounted read-only for the model run. The host contacts the local model at `127.0.0.1:11434`. Docker inspection and network events showed the `none` network on all 20 task containers across the reference check and the three trials.
 
 Workgrade Benchmarks by Utlyze · December 2026. [MIT-licensed adapter](../../LICENSE). The tasks use the prompts and keys from the [signed public study](../../studies/record-changes/research-receipt.json).
+
+The five synthetic prompts and answer keys are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Credit Workgrade Benchmarks by Utlyze](https://github.com/WorkgradeAI/workgrade-benchmarks/blob/main/LICENSE-DATASET), link to the license and describe any changes. Raw model replies and code are outside this data grant.

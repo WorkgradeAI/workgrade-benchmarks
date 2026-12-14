@@ -47,3 +47,5 @@ Workgrade Benchmarks by Utlyze. Changing instructions, December 2026. The tasks 
 - [Read the grading method](https://workgrade.org/methodology/?utm_source=codabench&utm_medium=referral&utm_campaign=records).
 
 The scoring code uses Workgrade's MIT license. The prompts are identical to the five unique inputs recorded in the public study. Job scores on this practice board have no effect on the signed study.
+
+The five synthetic prompts and answer keys are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Credit Workgrade Benchmarks by Utlyze](https://github.com/WorkgradeAI/workgrade-benchmarks/blob/main/LICENSE-DATASET), link to the license and describe any changes. Raw model replies and code are outside this data grant.

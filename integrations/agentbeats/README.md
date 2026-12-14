@@ -64,3 +64,5 @@ To check the manifest with the tested Amber version, run `npx --yes @rdif/amber@
 For a direct local integration, run `python judge.py --agent-url http://127.0.0.1:9010` from the staged directory after installing the requirements. The grader listens on loopback port 9009 by default. Send an A2A text message containing `{"participants":{"agent":"http://127.0.0.1:9010"},"config":{}}`. Your participant should be listening at the supplied URL. In an Amber deployment the bound Gateway address supplies the route.
 
 [Cite the archived report](https://doi.org/10.5281/zenodo.25171141).
+
+The five synthetic prompts and answer keys are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Credit Workgrade Benchmarks by Utlyze](https://github.com/WorkgradeAI/workgrade-benchmarks/blob/main/LICENSE-DATASET), link to the license and describe any changes. Raw model replies and code are outside this data grant.
