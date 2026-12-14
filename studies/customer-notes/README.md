@@ -28,6 +28,19 @@ Each of the three work checks earned 25 points. The fourth check compared the an
 
 Each condition used three batches of 35, 24 and 35 jobs, with one recorded reply per batch. We put the correct note directly into the second set of prompts. This comparison measures what the answers contained when the input changed. It cannot tell us whether a system could find the right note on its own. All examples are fictional. The provider did not return a separate model ID for these replies.
 
+## When does the crew get back?
+
+[Compare two models on the same jobs](https://cryptojim-workgrade.static.hf.space/?test=field&a=gpt-6.2-astra&b=gpt-6-luna). In the **Customer note** row, GPT-6.2 Astra and GPT-6 Luna both matched all 94 saved details. At high effort, Astra passed 282 work checks and Luna passed 273. That left 94 complete jobs for Astra and 89 for Luna.
+
+The [dispatch order after a bridge closure](https://workgrade.org/benchmarks/?industry=home_services&task=hom02&a=gpt-6.2-astra%2Cmemory&b=gpt-6-luna%2Cmemory&utm_source=github&utm_medium=referral&utm_campaign=customer_notes#skill-panel) shows where the scores diverge. Both models put returned parts on the dock cart, as requested. The dispatcher also needs the route that gets the crew back to the depot first.
+
+| Route | Arrive at second job | Finish 22 minutes of work | Drive back | Reach depot |
+| --- | ---: | ---: | ---: | ---: |
+| West | 9:55 | 10:17 | 18 minutes | 10:35 |
+| North | 10:00 | 10:22 | 9 minutes | **10:31** |
+
+Both routes meet the 10:00 deadline. Astra chose north and reported 10:31. Luna chose west and reported 10:17, the time that crew finishes the second job. The 18-minute drive back still lies ahead. Open **Inspect the work order and answers** to check the four fields. These are two recorded replies on one simulated job.
+
 ## What the download covers
 
 The December 2026 release covers 30 requested model setups, 94 jobs, 90 skills and 15 industries. Use the labels in [the signed report](field-trials.json) to identify the settings. Model IDs are requests. See the provider responses in [the evidence](field-evidence.json) for the reported identities, where available.
