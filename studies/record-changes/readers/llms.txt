@@ -1,0 +1,27 @@
+# Workgrade public practice
+
+> Workgrade is a benchmark initiative of Utlyze. These 15 simulated jobs test whether an AI assistant can find the approval that applies, calculate the amount in the requested unit and choose the next action. A decision earns one point when all three fields match. Each practice run has 75 decisions on five prompts.
+
+## Practice trials
+
+- [Compare 12 trials](https://openenv.workgrade.org/runs/) · Two Qwen models, four setups and three trials per setup. The trials are examples on public questions. Different frameworks and model configurations limit comparisons.
+- [All 900 grades](https://openenv.workgrade.org/runs/decisions.csv) · The keys, final replies and source links. Blank amounts can be correct when a job requires a request for help.
+- [Try the grader](https://openenv.workgrade.org/) · Grade a model reply or replay an example.
+- [Integrate a client](https://openenv.workgrade.org/#connect) · OpenEnv sessions and three read-only MCP tools for results, prompts and grading.
+- [HTTP reference](https://openenv.workgrade.org/openapi.json)
+
+## Signed study
+
+- [Compare record order](https://openenv.workgrade.org/changes/) · Three replies to the same prompt and one reply with the records reversed. The 23 changes compare original A with the reversed list. The A, B and C labels carry no timing information.
+- [All 435 pairs](https://openenv.workgrade.org/changes/all-pairs.csv) · One row per model setup and job.
+- [The 23 grade changes](https://openenv.workgrade.org/changes/changed-decisions.csv) · Subset of the full file. Twelve lost a point and eleven gained one. Ten changed the next action.
+- [Study methods and primary evidence](https://workgrade.org/research/)
+- [December report](https://doi.org/10.5281/zenodo.25171141)
+- [Reproduce the tables](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/studies/record-changes/readers)
+
+## Other results
+
+- [Workgrade public score table](https://workgrade.org/results/) · Keep each study's settings, units and denominators with its scores.
+- [Machine-readable score table](https://workgrade.org/results/scores.json)
+- [Model feed](https://workgrade.org/results/feed.xml)
+- [Workgrade](https://workgrade.org/)

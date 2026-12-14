@@ -52,6 +52,6 @@ node --require ./harness/deny-network.cjs "$reader/attach.mjs" build/hosted/page
 node --require ./harness/deny-network.cjs "$reader/check.mjs" build/hosted/pages
 ```
 
-The builder checks the study signature and the hashes of the released responses. It derives the applicable records, recalculates the 75 answers, scores the final replies and compares the 23 cases with the original download. The separate check reads the generated files and verifies the displayed totals, examples and exceptions. The website loads the data locally in the browser. Selecting a case adds its identifiers to the URL.
+The builder checks the study signature and the hashes of the released responses. It derives the applicable records, recalculates the 75 answers, scores the final replies and compares the 23 cases with the original download. The separate check reads the generated files and verifies the displayed totals, examples and exceptions. Each report includes structured dataset metadata and direct links to the CSV files. The practice site includes a sitemap and a [plain text guide](https://openenv.workgrade.org/llms.txt). The website loads the data locally in the browser. Selecting a case adds its identifiers to the URL.
 
 Workgrade Benchmarks by Utlyze · [Results and methods](https://workgrade.org/results/)

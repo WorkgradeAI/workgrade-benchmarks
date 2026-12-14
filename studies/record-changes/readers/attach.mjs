@@ -3,7 +3,7 @@ import {strict as assert} from 'node:assert';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {join,resolve} from 'node:path';
-import {readFileSync,writeFileSync} from 'node:fs';
+import {copyFileSync,readFileSync,writeFileSync} from 'node:fs';
 
 assert.equal(process.argv.length,4,'Supply the practice site folder and the Inspect v1.0.0 checkout');
 const path=resolve(process.argv[2]);
@@ -31,6 +31,7 @@ if(!style.includes('.case-links'))writeFileSync(css,style.trimEnd()+`
 .case-links a{font-weight:620;font-size:.95rem;display:inline-flex;align-items:center;min-height:2.25rem}
 @media(max-width:640px){.case-links{gap:.15rem 1.1rem}.case-links a{font-size:.91rem}}
 `);
+copyFileSync(new URL('./llms.txt',import.meta.url),join(path,'llms.txt'));
 const navigation=['','runs/','changes/'].map(route=>'  <url><loc>'+new URL(route,base).href+'</loc></url>').join('\n');
 writeFileSync(join(path,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+navigation+'\n</urlset>\n');
 writeFileSync(join(path,'robots.txt'),'User-agent: *\nAllow: /\nSitemap: '+new URL('sitemap.xml',base).href+'\n');

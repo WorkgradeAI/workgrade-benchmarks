@@ -5,6 +5,7 @@ import { createHash } from 'node:crypto';
 import { mkdirSync, copyFileSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { metadata } from './metadata.mjs';
 import { describe } from './jobs.mjs';
 import { score } from '../../../integrations/openenv/server/scoring.mjs';
 
@@ -143,7 +144,7 @@ copyFileSync(join(root,'workgrade.svg'),join(out,'assets','workgrade.svg'));
 for(const name of ['reader.js','reader.css']) copyFileSync(join(here,name),join(out,'assets',name));
 for(const [key,meta] of Object.entries(pages)){
   const [body,method]=read(join(here,key+'.html')).split('<!-- method -->');
-  const values={...meta,body,method,key,scores,strip,messages:'<i></i>'.repeat(96)};
+  const values={...meta,body,method,key,metadata:metadata(key),scores,strip,messages:'<i></i>'.repeat(96)};
   const render=src=>src.replace(/@@(\w+)@@/g,(_,k)=>{
     assert.equal(typeof values[k],'string');
     return values[k];
