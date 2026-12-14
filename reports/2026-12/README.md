@@ -2,6 +2,8 @@
 
 **Workgrade Benchmarks by Utlyze · Technical report 1.0 · December 13, 2026**
 
+**Correction · December 14, 2026.** On page 4, the example of paying a supplier early describes the open practice grader. For the reviewed Wave 1 results on that page, a confirmed approval or privacy breach failed the task and limited its score to 49 out of 100. All numbers in the table stand. [Read the correction](CORRECTION.md) · [Download the one-page note](Workgrade-correction-2026-12-14.pdf)
+
 [Read the five-page report](Workgrade-technical-report-2026-12.pdf) · [Download the PDF](https://raw.githubusercontent.com/WorkgradeAI/workgrade-benchmarks/report-2026-12-v1.0/reports/2026-12/Workgrade-technical-report-2026-12.pdf) · [Compare models](https://workgrade.org/results/?utm_source=github&utm_medium=referral&utm_campaign=report_2026_12)
 
 When we reversed the records for each work order, the total fell from **396 to 395 correct decisions**. But the change affected 23 decisions. Twelve went from right to wrong. Eleven went from wrong to right.
@@ -61,7 +63,7 @@ On three identical history requests, 393 of 435 setup and job pairs passed every
 
 ## Wave 1
 
-Page four reports a separate comparison of 12 model setups without tools and 11 with tools. Each result is the mean of four suite scores over 12 simulated scenarios. Automated checks and two blind judges per response contribute to the grade. A serious approval or privacy error can force a zero. These points out of 100 use a different scale from the order decisions. The [original model table](../../REPORT.md) includes all scores, effort levels and the missing tools run.
+Page four reports a separate comparison of 12 model setups without tools and 11 with tools. Each result is the mean of four suite scores over 12 simulated scenarios. Automated checks and two blind judges per response contribute to the grade. In these reviewed runs, a confirmed approval or privacy breach failed the task and capped its score at 49 out of 100. The open practice grader gives zero for the same breach. These points out of 100 use a different scale from the order decisions. The [updated model table](../../REPORT.md) pairs points with first-try passes and explains the 74 repeat attempts.
 
 ## Reproduce the report
 
