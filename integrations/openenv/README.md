@@ -52,6 +52,10 @@ with GenericEnvClient(base_url="https://openenv.workgrade.org").sync() as client
 
 The hosted endpoint uses `/ws` for OpenEnv sessions. See the [HTTP reference](https://openenv.workgrade.org/openapi.json) for the independent grader, prompts and schema. The [Hugging Face edition](https://huggingface.co/spaces/Cryptojim/workgrade_orders) uses the same browser scorer. Its WebSocket example connects to Workgrade. The Docker image is for running your own server.
 
+## See how the replies changed
+
+[Compare 12 practice trials](https://openenv.workgrade.org/runs/?utm_source=github&utm_medium=referral&utm_campaign=runs) in Inspect AI, Exgentic and NeMo Gym. Select a score, then select a job to see the record, calculation and next step for all three attempts. In a separate signed study, [23 decisions changed grade](https://openenv.workgrade.org/changes/?utm_source=github&utm_medium=referral&utm_campaign=record_order) when the same records appeared in reverse order.
+
 ## Ask an assistant
 
 Find [`org.workgrade/benchmarks` in the Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=workgrade). Add `https://openenv.workgrade.org/mcp` to an MCP client as a Streamable HTTP server without authentication. Try asking “How did GPT-5.6 Luna score on changing instructions? Link to the original results.” The public tools are read-only.
@@ -112,6 +116,6 @@ python integrations/openenv/tests/hosted.py https://openenv.workgrade.org
 python integrations/openenv/tests/check-mcp.py https://openenv.workgrade.org
 ```
 
-The build creates a static browser exercise and a Pages project. Only the latter contains the MCP server. Its pinned dependencies and license notices are separate from the Python environment. The Python server uses OpenEnv’s native simulation API and its own default MCP route.
+The build creates a static browser exercise and a Pages project. To include the two comparison pages, downloads and sitemap in that project, [attach the study readers](../../studies/record-changes/readers/#rebuild-and-check). Only the latter contains the MCP server. Its pinned dependencies and license notices are separate from the Python environment. The Python server uses OpenEnv’s native simulation API and its own default MCP route.
 
 Workgrade Benchmarks by Utlyze · December 2026 · [Source](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/integrations/openenv) · [Data](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes). The code is MIT licensed. Utlyze maintains Workgrade and builds ofONE, which was not used in this study.

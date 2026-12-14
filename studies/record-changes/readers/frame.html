@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" data-reader="@@key@@">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@@title@@ · Workgrade</title>
+<meta name="description" content="@@description@@">
+<link rel="canonical" href="https://openenv.workgrade.org/@@key@@/">
+<meta property="og:title" content="@@title@@">
+<meta property="og:description" content="@@description@@">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Workgrade by Utlyze">
+<meta property="og:url" content="https://openenv.workgrade.org/@@key@@/">
+<meta property="og:image" content="https://openenv.workgrade.org/@@key@@/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="@@alt@@">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@WorkgradeAI">
+<meta name="twitter:image" content="https://openenv.workgrade.org/@@key@@/preview.png">
+<meta name="twitter:image:alt" content="@@alt@@">
+<link rel="icon" href="/assets/workgrade.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/reader.css">
+<script type="module" src="/assets/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the study</a>
+<header>
+<nav class="wrap" aria-label="Workgrade">
+<a class="brand" aria-label="Workgrade" href="https://workgrade.org/?utm_source=openenv&amp;utm_medium=referral&amp;utm_campaign=@@key@@"><img alt="" width="34" height="34" src="/assets/workgrade.svg">Workgrade</a>
+<div class="navlinks">
+<a href="/runs/" data-site="runs">Trials</a>
+<a href="/changes/" data-site="changes">Record order</a>
+<a href="/">Practice</a>
+<a class="allresults" href="https://workgrade.org/results/?utm_source=openenv&amp;utm_medium=referral&amp;utm_campaign=@@key@@">All results <span aria-hidden="true">↗</span></a>
+</div>
+</nav>
+</header>
+<main class="wrap" id="main">
+@@body@@
+<section id="decision" class="decision" tabindex="-1" aria-labelledby="decision-label">
+<div class="sectiontitle">
+<div><p class="eyebrow" id="case-number">Decision details</p>
+<h2 id="decision-label">@@caseTitle@@</h2></div>
+<div class="share-wrap">
+<button class="subtle" type="button" id="share" disabled>Copy case link</button>
+<span role="status" id="share-status"></span>
+</div>
+</div>
+<div id="case-controls"></div>
+<div class="readout" id="readout" aria-busy="true">
+<p id="loading" role="status">Loading the job and replies…</p>
+</div>
+<div class="stepper" id="stepper" hidden>
+<button type="button" id="back-case" class="subtle">← Previous</button>
+<span id="position" aria-live="polite"></span>
+<button type="button" id="next-case" class="subtle">Next →</button>
+</div>
+<p class="return"><a href="#results">Back to @@resultsName@@ ↑</a></p>
+</section>
+@@method@@
+<noscript><p>Enable JavaScript to compare individual replies. The CSV files and the links to the study also work without JavaScript.</p></noscript>
+</main>
+<footer><div class="wrap">
+<div><b>Workgrade by Utlyze</b><p>Simulated work orders · December 2026</p></div>
+<div><a href="https://workgrade.org/research/?utm_source=openenv&amp;utm_medium=referral&amp;utm_campaign=@@key@@">Original study</a>
+<a href="https://workgrade.org/methodology/?utm_source=openenv&amp;utm_medium=referral&amp;utm_campaign=@@key@@">Method</a>
+<a href="https://doi.org/10.5281/zenodo.25171141">Cite the report</a>
+<a href="https://workgrade.org/results/feed.xml">Results feed</a></div>
+</div></footer>
+</body>
+</html>

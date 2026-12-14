@@ -8,6 +8,8 @@ The GPT-6 Luna setup at high effort chose the right rate and split the queue on 
 
 [Read the reversed list and reply](https://workgrade.org/research/?test=order&industry=dynamic-ops&model=gpt-6-luna&slot=reverse&utm_source=github&utm_medium=referral&utm_campaign=record_order#order) · [See the original order](https://workgrade.org/research/?test=order&industry=dynamic-ops&model=gpt-6-luna&slot=history&utm_source=github&utm_medium=referral&utm_campaign=record_order#order) · [Download the 23 cases](changed-decisions.csv)
 
+[Inspect every changed decision](https://openenv.workgrade.org/changes/?utm_source=github&utm_medium=referral&utm_campaign=record_order). Switch between the two orders, filter to the ten changes in next action, or look at the five examples where the grade also varied on identical prompts.
+
 ## What the totals hide
 
 The original list scored **396 out of 435**. The reversed list scored **395**. Twelve decisions went from right to wrong, and eleven went from wrong to right. Another 384 passed both times and 28 failed both times. Those last 28 may still have given different answers. We counted changes in pass or fail.

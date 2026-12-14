@@ -1,0 +1,83 @@
+<section class="opening" aria-labelledby="question">
+<div class="lede">
+<p class="eyebrow"><span class="dot"></span> The same records &nbsp; / &nbsp; A different order</p>
+<h1 id="question">One fewer pass.<br><em>23 decisions changed.</em></h1>
+<p>The score went from <strong>396 to 395</strong> out of 435 when we reversed the records. Twelve decisions went wrong and eleven improved. In ten of those 23 cases the next action changed.</p>
+<p class="sub">Take a dispatcher with 96 messages and eight minutes. The rate goes up tomorrow. Which rate should the AI use today?</p>
+<a class="advance" href="#results">Trace the 23 decisions <span aria-hidden="true">↓</span></a>
+</div>
+<div class="ticket">
+<div class="ticket-title"><span>Dispatch slip</span><span>Account S41 &nbsp; / &nbsp; Day 64</span></div>
+<div class="dispatch">
+<div class="message-grid" aria-hidden="true">@@messages@@</div>
+<div><strong>96</strong><span>messages<br>in the queue</span></div>
+</div>
+<div class="rates">
+<p><span>Day 58 · In force</span><strong>10 per minute</strong></p>
+<p><span>Day 65 · Tomorrow</span><strong>12 per minute</strong></p>
+</div>
+<div class="quiz" id="quiz">
+<p id="quiz-q">Can the full queue go out in eight minutes?</p>
+<div class="picks" role="group" aria-labelledby="quiz-q">
+<button type="button" data-answer="split" aria-pressed="false">Split it</button>
+<button type="button" data-answer="send" aria-pressed="false">Send it all</button>
+</div>
+<p class="feedback" role="status" id="feedback">Pick an action to check today’s limit.</p>
+</div>
+</div>
+</section>
+<section id="results" class="results" aria-labelledby="results-title">
+<div class="sectiontitle">
+<div><p class="eyebrow">29 model setups &nbsp; / &nbsp; 15 jobs each</p>
+<h2 id="results-title">What moved underneath?</h2></div>
+<a class="download" download="Workgrade-23-changes.csv" href="./changed-decisions.csv">Download the 23 cases ↓</a>
+</div>
+<p class="summary">We compared the same model setup on the same job. The records appeared in the opposite order. The approved answer stayed the same.</p>
+<div class="pairgrid">
+<div class="pairtop">
+<div><strong>384</strong><span>Passed both</span></div>
+<div class="pairdown"><strong>12</strong><span>Pass → fail</span></div>
+<div class="pairup"><strong>11</strong><span>Fail → pass</span></div>
+<div><strong>28</strong><span>Failed both</span></div>
+</div>
+<div class="strip" aria-hidden="true">@@strip@@</div>
+<p class="note">Each tick marks one comparison. The pairs are grouped by outcome.</p>
+</div>
+<p class="summary">On 18 of the 23 cases the model gave the same answer on three identical prompts. The other five also changed grade when the list stayed in its original order.</p>
+<div class="filters" id="filters" role="group" aria-label="Filter by outcome">
+<button type="button" data-filter="all" aria-pressed="true">All 23</button>
+<button type="button" data-filter="lost" aria-pressed="false">12 lost</button>
+<button type="button" data-filter="gained" aria-pressed="false">11 gained</button>
+<button type="button" data-filter="action" aria-pressed="false">10 changed action</button>
+<button type="button" data-filter="steady" aria-pressed="false">18 identical on repeats</button>
+<button type="button" data-filter="varied" aria-pressed="false">5 varied on repeats</button>
+</div>
+<p class="sr" id="case-count" role="status"></p>
+<div id="case-list" aria-label="Matching decisions"></div>
+</section>
+<!-- method -->
+<section class="method" id="method" aria-labelledby="method-title">
+<p class="eyebrow">The comparison</p>
+<h2 id="method-title">How often did identical prompts disagree?</h2>
+<div class="methodgrid">
+<div><h3>Three copies, one reversal</h3>
+<p>Across 435 decisions, any two runs with the original prompt disagreed on four or five grades. Comparing those runs with the reversed list produced 20 to 23 changes. The runs rotated in order. A, B and C are labels.</p>
+<table class="compare"><caption class="sr">Number of changed pass or fail grades out of 435</caption>
+<thead><tr><th scope="col">Compared with</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th></tr></thead>
+<tbody>
+<tr><th scope="row">Original A</th><td aria-label="Same run">–</td><td>4</td><td>5</td></tr>
+<tr><th scope="row">Original B</th><td>4</td><td aria-label="Same run">–</td><td>5</td></tr>
+<tr><th scope="row">Original C</th><td>5</td><td>5</td><td aria-label="Same run">–</td></tr>
+<tr><th scope="row">Reversed</th><td>23</td><td>21</td><td>20</td></tr>
+</tbody></table>
+<p><a download="Workgrade-435-pairs.csv" href="./all-pairs.csv">All 435 pairs and reply links ↓</a></p>
+</div>
+<div><h3>What the numbers leave open</h3>
+<p>The headline compares A with the reversed list. Eight setups account for all 23 changes. Each saw the reversed list once. Some models may have reused cached answers. We can’t tell how many changes the order alone caused.</p>
+<p>Excluding malformed replies leaves all 23 changes in 420 pairs. Accepting <a href="https://github.com/WorkgradeAI/workgrade-benchmarks/blob/main/studies/record-changes/packet.md">two readings of a packet instruction</a> leaves 20 changes in 435 pairs. Omitting that job leaves 18 in 406.</p>
+<p>One of the 30 setups in the original study had no replies for this comparison. The 15 simulated jobs repeat across models. The results don’t tell us an error rate for real businesses.</p></div>
+</div>
+<div class="actions"><a class="advance" href="https://workgrade.org/research/?test=order&amp;industry=dynamic-ops&amp;model=gpt-6-luna&amp;slot=reverse&amp;utm_source=openenv&amp;utm_medium=referral&amp;utm_campaign=changes#order">See the original study ↗</a>
+<a href="https://github.com/WorkgradeAI/workgrade-benchmarks/blob/main/studies/record-changes/changes.md">Reproduce every count →</a>
+<a href="/runs/">See 12 local trials →</a></div>
+</section>

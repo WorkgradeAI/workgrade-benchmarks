@@ -8,12 +8,14 @@ A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports
 
 ## Follow the evidence
 
+- [Compare 12 local trials](https://openenv.workgrade.org/runs/?utm_source=github&utm_medium=referral&utm_campaign=runs). A model chose the right next step on 225 decisions and still missed 14 numbers. Check every answer or [run the task in Inspect AI](https://github.com/WorkgradeAI/workgrade-inspect).
+
 - [Try the parts order in your browser](https://cryptojim-workgrade.static.hf.space/practice.html). Pick a quantity, check the approval and compare your answer with the original replies. [Watch the 53-second walkthrough](https://www.youtube.com/watch?v=kUwdRlg9EQE).
 - [Grade a full model reply](https://openenv.workgrade.org/) or [connect an OpenEnv client or MCP assistant](integrations/openenv/). Try the 15 jobs with different records and see which decisions change.
 - [Score five prompts on Codabench](https://www.codabench.org/competitions/18914/) or [build the same practice kit offline](integrations/codabench/).
 - [Explore Wave 1 on Kaggle](https://www.kaggle.com/datasets/utlyzestudio/workgrade-ai-benchmarks-on-simulated-jobs). [Work through the invoice and recalculate 23 scores](integrations/kaggle/workgrade-wave1.ipynb) from the [three CSV files](integrations/kaggle/).
 - [When the records change](reports/2026-12/), our December technical report, compares 435 decisions one by one. The total changed by one correct answer. Twelve decisions went from right to wrong and eleven went the other way. [Cite the report](https://doi.org/10.5281/zenodo.25171141).
-- [Trace all 23 changes](studies/record-changes/changes.md). A dispatcher has eight minutes to clear a queue. One model picked tomorrow’s faster rate and said to send it all today.
+- [Trace all 23 changes](https://openenv.workgrade.org/changes/?utm_source=github&utm_medium=referral&utm_campaign=record_order) or [reproduce the counts](studies/record-changes/changes.md). A dispatcher has eight minutes to clear a queue. One model picked tomorrow’s faster rate and said to send it all today.
 - [Would you ship 99 pages or 109?](studies/record-changes/packet.md) Eleven replies fit a second reading of our instruction. [Choose how to count the pages](https://cryptojim-workgrade.static.hf.space/packet.html) and see which model scores would change.
 - [What was in the customer note?](studies/customer-notes/) One AI answered “unknown” exactly as asked. Follow the 17-sheet order to see why it scored 75/100. [Compare work checks with complete jobs](https://cryptojim-workgrade.static.hf.space/?test=field&a=gpt-6.2-astra&b=gpt-6-luna) or reproduce 420 scores across 15 industries.
 - [Changing instructions](studies/record-changes/) shows how a single parts order went nine gaskets short. Check all 3,075 decisions locally or [browse the grades](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes).
@@ -66,5 +68,9 @@ Give the model only the scenario, starting state and conversation turns, reveali
 For the 72 development cases, [manifest exporters](harness/exporters/) provide starting points for Inspect AI and Harbor. The [changing-instructions adapter](integrations/harbor/) includes runnable tasks, a verifier and a reference solution.
 
 ## Stewardship
+
+[![Featured on VibeLeaderboard](https://img.shields.io/endpoint?url=https%3A%2F%2Fwww.vibeleaderboard.ai%2Fapi%2Fv1%2Fapps%2Fdeed65b8-27c5-45e3-ab01-9eeb58038db2%2Fbadge)](https://www.vibeleaderboard.ai/app/deed65b8-27c5-45e3-ab01-9eeb58038db2)
+
+[Frontier Mining Lab](https://frontiermining.ai/bench/?q=Workgrade) lists the benchmark and a selection of Wave 1 scores.
 
 Utlyze founded and maintains Workgrade. No paid rankings. The [code](LICENSE) is MIT licensed. The [open cases and public score catalog](LICENSE-DATASET) are available under CC BY 4.0. Credit Workgrade Benchmarks (workgrade.org) by Utlyze and link to [workgrade.org](https://workgrade.org/). File a reproducible issue with a case ID and a synthetic example if you find a problem.

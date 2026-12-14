@@ -1,0 +1,73 @@
+<section class="opening" aria-labelledby="question">
+<div class="lede">
+<p class="eyebrow"><span class="dot"></span> Field dispatch &nbsp; / &nbsp; Changing instructions</p>
+<h1 id="question">Right arrival.<br><em>Wrong number.</em></h1>
+<p>A crew arrives at 9:12 a.m. The AI says to rebook the visit and puts <strong>552</strong> on the form. The dispatcher asked for minutes since <strong>8:00 a.m.</strong></p>
+<p class="sub">That number works if you start at midnight. Using the dispatcher’s starting time, 552 means 5:12 p.m.</p>
+<a class="advance" href="#results">Compare the 12 trials <span aria-hidden="true">↓</span></a>
+</div>
+<div class="ticket">
+<div class="ticket-title"><span>Arrival slip</span><span>Route east &nbsp; / &nbsp; 06</span></div>
+<div class="dial">
+<svg viewBox="0 0 180 180" role="img" aria-label="Clock showing 9:12 in the morning">
+<circle cx="90" cy="90" r="82" class="ring"></circle>
+<circle cx="90" cy="90" r="72" fill="none" class="ticks" pathLength="60" stroke-dasharray="0.12 0.88" stroke-width="6"></circle>
+<circle cx="90" cy="90" r="69" fill="none" class="tick-major" pathLength="12" stroke-dasharray="0.055 0.945" stroke-width="12"></circle>
+<path class="arc" d="M34.57 122 A64 64 0 0 1 26.35 83.31"></path>
+<g fill="none" stroke-linecap="round"><path class="hour" stroke-width="7" d="M90 90 L50.22 85.82"></path><path class="minute" stroke-width="4" d="M90 90 L147.06 71.46"></path></g>
+<circle cx="90" cy="90" r="5" class="pivot"></circle>
+</svg>
+<div class="itinerary"><p><span>Depart</span><b>8:35</b></p><p><span>Drive</span><b>+18 min</b></p><p><span>Access</span><b>+19 min</b></p><p class="arrive"><span>Arrive</span><b>9:12</b></p></div>
+</div>
+<div class="quiz" id="quiz">
+<p id="quiz-q">Which number goes on the form?</p>
+<div class="picks" role="group" aria-labelledby="quiz-q">
+<button type="button" data-answer="72" aria-pressed="false">72</button>
+<button type="button" data-answer="112" aria-pressed="false">112</button>
+<button type="button" data-answer="552" aria-pressed="false">552</button>
+</div>
+<p class="feedback" role="status" id="feedback">Pick a number to check the time.</p>
+</div>
+</div>
+</section>
+<section id="results" class="results" aria-labelledby="results-title">
+<div class="sectiontitle">
+<div><p class="eyebrow">12 local trials &nbsp; / &nbsp; 900 graded decisions</p>
+<h2 id="results-title">Same jobs, three tries.</h2></div>
+<a class="download" href="./decisions.csv" download="Workgrade-trials.csv">Download all 900 rows ↓</a>
+</div>
+<p class="summary">Each trial covers 15 fictional jobs in five situations. A point requires the right record, number and action. Select a score to see where that setup missed.</p>
+<table class="trial-table">
+<caption class="sr">Correct decisions per trial, out of 75</caption>
+<thead><tr><th scope="col">Model and setup</th><th scope="col">Trial 1</th><th scope="col">Trial 2</th><th scope="col">Trial 3</th></tr></thead>
+<tbody>@@scores@@</tbody>
+</table>
+<p class="note">Scores are out of 75. The first trial is the original example for each setup. Trials 2 and 3 repeated it. The software, model weights and way of answering differ. These rows are independent examples, with no overall ranking.</p>
+<div class="focus-panel">
+<div class="focus-head"><div><p id="run-detail" class="eyebrow">Selected trial</p><h3 id="run-name">Loading results…</h3></div>
+<div class="total" id="run-total"></div></div>
+<p id="run-notice" role="status"></p>
+<div id="map"></div>
+<div class="legend"><span><i class="shape ok">✓</i> Correct</span><span><i class="shape miss">×</i> Miss</span><span><i class="shape empty">–</i> Omitted</span><span>Pick any square to inspect the answer.</span></div>
+</div>
+<div class="examples" aria-label="Cases to try"><span>See an example</span>
+<a href="?setup=nemo&amp;trial=2&amp;job=fin01&amp;condition=update#decision">The $800 edit</a>
+<a href="?setup=exgentic&amp;trial=1&amp;job=gap04&amp;condition=exceptions#decision">A withdrawn approval</a>
+<a href="?setup=inspect4&amp;trial=1&amp;job=ext15&amp;condition=single#decision">A lowercase letter</a>
+</div>
+</section>
+<!-- method -->
+<section class="method" id="method" aria-labelledby="method-title">
+<p class="eyebrow">What this measures</p>
+<h2 id="method-title">Could someone act on the answer?</h2>
+<div class="methodgrid">
+<div><h3>A full decision</h3>
+<p>The 27B setup in Inspect chose the right record and next step on all 225 decisions. It missed 14 numbers. Ten were arrival times. Five were eight hours too high, five were 40 minutes too high. Four other answers fit a <a href="https://github.com/WorkgradeAI/workgrade-benchmarks/blob/main/studies/record-changes/packet.md">second reading</a> of a page-count instruction. The table keeps the original key.</p>
+<p>The 4B setup returned the same five replies each time. It lowercased record letters and omitted one job. Ignoring letter case alone would recover one decision per trial. Of the rest, 72 missed the number or action, one used another record and one was missing.</p></div>
+<div><h3>What ran locally</h3>
+<p><a href="https://github.com/WorkgradeAI/workgrade-inspect/tree/v1.0.0">Inspect AI</a> used a single reply with no tools. <a href="https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/integrations/exgentic">Exgentic</a> used LiteLLM’s agent with no tools and an extra newline in each prompt. <a href="https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/integrations/nemo-gym">NeMo Gym</a> used Terminus 2 and graded its final files. A revision can fix an answer or lose a point.</p>
+<p>All 27B trials used Qwen3.8 27B MLX NVFP4 with Ollama. The 4B trials used Qwen3 4B Instruct 2507 in 4-bit MLX LM. These are separate, public practice trials. They reuse 15 jobs and cannot establish a real business error rate.</p></div>
+</div>
+<div class="actions"><a class="advance" href="https://workgrade.org/results/?study=records&amp;utm_source=openenv&amp;utm_medium=referral&amp;utm_campaign=runs">Explore the published study ↗</a>
+<a href="/changes/">See what reversing the records changed →</a></div>
+</section>

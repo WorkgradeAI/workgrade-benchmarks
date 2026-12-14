@@ -12,6 +12,8 @@ The GPT-5.6 Luna setup at high effort got 14/15, 15/15 and 15/15 on three submis
 
 [Test a text model with LM Evaluation Harness](../../integrations/lm-eval/), [connect a participant through AgentBeats](../../integrations/agentbeats/) or [try a file-based agent in Harbor](../../integrations/harbor/). All three use the same 15 jobs in five conditions. Two local examples show how [an Exgentic agent reported an arrival time](../../integrations/exgentic/) and how [a NeMo Gym agent revised a file](../../integrations/nemo-gym/).
 
+[Walk through all 23 changed decisions](https://openenv.workgrade.org/changes/?utm_source=github&utm_medium=referral&utm_campaign=record_order). The original lists and model replies appear alongside the answer key. Separately, [12 practice trials](https://openenv.workgrade.org/runs/?utm_source=github&utm_medium=referral&utm_campaign=runs) include six single-reply runs in [Inspect AI](https://github.com/WorkgradeAI/workgrade-inspect). [Rebuild both readers](readers/).
+
 ## What the study counted
 
 We tested 30 model configurations. Each prompt bundled 15 fictional work orders. To pass one order, the model had to select the correct record, calculate the amount and take the right action. A missing or withdrawn approval can require the model to ask for help.
