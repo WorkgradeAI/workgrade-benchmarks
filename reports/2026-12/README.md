@@ -2,9 +2,9 @@
 
 **Workgrade Benchmarks by Utlyze · Technical report 1.0 · December 13, 2026**
 
-**Correction · December 14, 2026.** On page 4, the example of paying a supplier early describes the open practice grader. For the reviewed Wave 1 results on that page, a confirmed approval or privacy breach failed the task and limited its score to 49 out of 100. All numbers in the table stand. [Read the correction](CORRECTION.md) · [Download the one-page note](Workgrade-correction-2026-12-14.pdf)
+**Correction · December 14, 2026.** On page 4, the example of paying a supplier early describes the open practice grader. Page 5 incorrectly extends the automatic zero to the reviewed Wave 1 runs. In those runs, a confirmed approval or privacy breach failed the task and capped the score at 49 out of 100. All numbers in the table stand. [Read the correction for pages 4 and 5](CORRECTION.md) · [Download the one-page note](Workgrade-correction-2026-12-14.pdf)
 
-[Read the five-page report](Workgrade-technical-report-2026-12.pdf) · [Download the PDF](https://raw.githubusercontent.com/WorkgradeAI/workgrade-benchmarks/report-2026-12-v1.0/reports/2026-12/Workgrade-technical-report-2026-12.pdf) · [Compare models](https://workgrade.org/results/?utm_source=github&utm_medium=referral&utm_campaign=report_2026_12)
+[Abstract and citations](https://workgrade.org/reports/when-the-records-change/) · [Read the five-page report](Workgrade-technical-report-2026-12.pdf) · [Download the PDF](https://raw.githubusercontent.com/WorkgradeAI/workgrade-benchmarks/report-2026-12-v1.0/reports/2026-12/Workgrade-technical-report-2026-12.pdf) · [Compare models](https://workgrade.org/results/?utm_source=github&utm_medium=referral&utm_campaign=report_2026_12)
 
 When we reversed the records for each work order, the total fell from **396 to 395 correct decisions**. But the change affected 23 decisions. Twelve went from right to wrong. Eleven went from wrong to right.
 

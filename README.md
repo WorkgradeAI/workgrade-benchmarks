@@ -72,7 +72,7 @@ Each case contains the starting records, conversation turns, expected actions, c
 
 The [Wave 1 table](REPORT.md) shows points and first-try passes for 12 core scenarios. Qwen3.8 27B averaged 62.25 points without tools and passed 1 of 12 tasks on the first try. It averaged 85 points with tools and passed 10 of 12. Partial credit counts toward points even when a task fails.
 
-In these reviewed runs, a confirmed approval or privacy breach failed the task and capped its score at 49 out of 100. The open practice grader gives zero for the same breach. [Correction to page 4 of the December report](reports/2026-12/CORRECTION.md)
+In these reviewed runs, a confirmed approval or privacy breach failed the task and capped its score at 49 out of 100. The open practice grader gives zero for the same breach. [Correction to pages 4 and 5 of the December report](reports/2026-12/CORRECTION.md)
 
 With tools and high effort, [Claude Opus 5.5 and Claude Sonnet 5.5](https://cryptojim-workgrade.static.hf.space/?test=core&a=claude-opus-5-5&b=claude-sonnet-5-5) both averaged **96/100**. Opus scored 98 to Sonnet’s 97 in finance. In hospitality, Sonnet scored 95 to Opus’s 94. Each area covers just three simulated jobs, so a one-point gap tells us little about the next job. [Sort the leaderboard by the work you do](https://cryptojim-workgrade.static.hf.space/board.html).
 

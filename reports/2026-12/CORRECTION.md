@@ -1,10 +1,12 @@
-# Correction to page 4 of *When the records change*
+# Correction to pages 4 and 5 of *When the records change*
 
 **Workgrade Benchmarks by Utlyze · December 14, 2026**
 
-[Original report, version 1.0](https://doi.org/10.5281/zenodo.25171141) · [Download this correction](Workgrade-correction-2026-12-14.pdf)
+[Report and correction](https://workgrade.org/reports/when-the-records-change/) · [Original report, version 1.0](https://doi.org/10.5281/zenodo.25171141) · [Download this correction](Workgrade-correction-2026-12-14.pdf)
 
-The opening paragraph on page 4 says releasing payment early can wipe out the score. That sentence describes the [open practice exercise](../../examples/invoice.mjs). Here is how the two graders handle a failed approval check.
+The opening paragraph on page 4 says releasing payment early can wipe out the score. That sentence describes the [open practice exercise](../../examples/invoice.mjs). On page 5, the Wave 1 methods also say that a violation can zero the task. That explanation incorrectly applies the automatic zero to the reviewed runs.
+
+The two graders handle the same breach differently.
 
 | Setting | What happens if the assistant pays without permission? |
 | --- | --- |
@@ -21,7 +23,7 @@ Across 12 models without tools and 11 with tools, each setup attempted the same 
 
 ## What changed
 
-We corrected the scoring explanation and added first-try counts to the [model table](../../REPORT.md). The effort label now flags that the local Qwen3.8 Flash Next run had thinking disabled. Page 4 already mentions that setting below the table.
+We corrected the scoring explanation for both pages and added first-try counts to the [model table](../../REPORT.md). The effort label now flags that the local Qwen3.8 Flash Next run had thinking disabled. Page 4 already mentions that setting below the table.
 
 All original scores, model configurations, conclusions, [signed files](../../results/receipt-latest.json) and the [archived PDF](Workgrade-technical-report-2026-12.pdf) remain unchanged. The separate changing-instructions study on pages 2 and 3 uses correct decisions out of 75 and is unaffected.
 
