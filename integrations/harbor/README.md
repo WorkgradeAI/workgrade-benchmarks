@@ -20,7 +20,7 @@ An agent reads `/app/orders.txt` and writes one object to `/app/answer.json`. Ea
 
 ## Download the published tasks
 
-[Harbor Hub](https://hub.harborframework.com/orgs/workgrade/datasets/changing-instructions/latest/readme) hosts all five tasks. With Harbor 0.28.0 and Docker installed, run the reference solution directly from the registry.
+[Harbor Hub](https://hub.harborframework.com/orgs/workgrade/datasets/changing-instructions/latest/readme) hosts all five tasks. [Three runs with NeMo Gym](../nemo-gym/) show how a file edit can change the grade. With Harbor 0.28.0 and Docker installed, run the reference solution directly from the registry.
 
 ```sh
 harbor run -d workgrade/changing-instructions@3 -a oracle -e docker -n 1

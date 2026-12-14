@@ -21,6 +21,7 @@ A supplier bills for 120 doors. Only 108 arrive. Then the superintendent reports
 - [Test an A2A participant with the AgentBeats grader](integrations/agentbeats/). See how it handles 15 jobs as records, dates and approvals change.
 - [Install the verifiers v1 taskset from Prime Intellect](https://app.primeintellect.ai/dashboard/environments/workgrade/workgrade-record-changes) or [check the reference answers locally](integrations/prime/).
 - [Run the five changing-instructions tasks in Harbor](integrations/harbor/) to test an agent that can read files and use a terminal.
+- [Replay three NeMo Gym trials](integrations/nemo-gym/). In one, the agent changed a correct $800 answer to a request for help. In another, a revision caught a withdrawn approval.
 - [Browse all 72 fictional development cases](https://huggingface.co/datasets/Cryptojim/workgrade) on Hugging Face.
 - [Subscribe to the model feed](https://workgrade.org/results/feed.xml) or follow Workgrade on [X](https://x.com/WorkgradeAI), [LinkedIn](https://www.linkedin.com/showcase/workgradeai/), [Substack](https://workgradeai.substack.com/) and [YouTube](https://www.youtube.com/@WorkgradeBenchmarks).
 

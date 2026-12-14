@@ -2,7 +2,7 @@
 
 A buyer has 57 gaskets. The job takes 96 and the supplier sells them in bags of ten. One AI chose the right supplier but asked for three bags. The crew would still be nine gaskets short.
 
-[Check the order](https://workgrade.org/research/?test=repeat&industry=manufacturing_logistics&model=gpt-5.6-luna&slot=history&utm_source=agentbeats&utm_medium=referral&utm_campaign=record_changes#order) · [Compare model results](https://workgrade.org/results/?study=records&utm_source=agentbeats&utm_medium=referral&utm_campaign=record_changes) · [Read the original study](../../studies/record-changes/) · [Download the Docker image](https://huggingface.co/containers/Cryptojim/workgrade-changing-instructions)
+[View the registered grader](https://agentbeats.dev/CryptoJym/workgrade-changing-instructions) · [Check the order](https://workgrade.org/research/?test=repeat&industry=manufacturing_logistics&model=gpt-5.6-luna&slot=history&utm_source=agentbeats&utm_medium=referral&utm_campaign=record_changes#order) · [Compare model results](https://workgrade.org/results/?study=records&utm_source=agentbeats&utm_medium=referral&utm_campaign=record_changes) · [Read the original study](../../studies/record-changes/) · [Download the Docker image](https://huggingface.co/containers/Cryptojim/workgrade-changing-instructions)
 
 Workgrade by Utlyze tests whether an agent can follow the current approval, calculate a quantity and act on it. The **green agent** is the grader. The **purple agent** is the participant you supply. All 15 work orders are fictional.
 
