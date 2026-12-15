@@ -1,4 +1,24 @@
-"""Zero-shot customer note selection for LightEval 0.13.0."""
+"""
+name:
+Workgrade Customer Note Reranking
+
+dataset:
+Cryptojim/workgrade-note-reranking
+
+abstract:
+Given four customer notes, choose the one that answers a request.
+Each of 90 fictional accounts has four questions. Each note is right once.
+The model scores four letter choices with zero examples.
+
+languages:
+english
+
+tags:
+multiple-choice, synthetic, customer service
+
+paper:
+https://workgrade.org/reports/paired-reranking/
+"""
 
 from functools import cache
 from math import isfinite
@@ -6,10 +26,7 @@ from math import isfinite
 import numpy as np
 from datasets import load_dataset
 from lighteval.metrics.metrics_sample import SampleLevelComputation
-from lighteval.metrics.utils.metric_utils import (
-    SampleLevelMetricGrouping,
-    SamplingMethod,
-)
+from lighteval.metrics.utils.metric_utils import SampleLevelMetric, SamplingMethod
 from lighteval.tasks.lighteval_task import LightevalTaskConfig
 from lighteval.tasks.requests import Doc
 
@@ -20,6 +37,8 @@ LETTERS = "ABCD"
 
 def _index(config, key, value):
     rows = load_dataset(REPO, config, revision=REVISION, split="test")
+    if config == "qrels" and any(row["score"] != 1 for row in rows):
+        raise ValueError("Each question needs exactly one relevant note.")
     items = {row[key]: row[value] for row in rows}
     if len(rows) != 360 or len(items) != len(rows):
         raise ValueError(f"Expected 360 unique keys in {config}.")
@@ -36,6 +55,11 @@ def _tables():
 
 
 def prompt(line, task_name="workgrade_notes"):
+    if line.get("__few_shots"):
+        raise ValueError(
+            "Use workgrade_notes|0. The only available examples are test questions, "
+            "so a worked example could reveal the answer."
+        )
     questions, notes, answers = _tables()
     qid = line["query-id"]
     ids = line["corpus-ids"]
@@ -43,7 +67,7 @@ def prompt(line, task_name="workgrade_notes"):
         raise ValueError("Expected four distinct notes including the reference.")
 
     # Keep the published order. The model only sees one question and four notes.
-    options = "\n".join(f"{letter}. {notes[key]}" for letter, key in zip(LETTERS, ids))
+    options = "\n".join(f"{letter}. {notes[key]}" for letter, key in zip(LETTERS, ids, strict=True))
     text = (
         "Which customer note best answers the request? Choose A, B, C or D.\n\n"
         f"Request: {questions[qid]}\n\n{options}\n\nAnswer:"
@@ -62,7 +86,7 @@ def prompt(line, task_name="workgrade_notes"):
 
 def first_choice(scores, order):
     """Return the best choice and whether it tied, following the report's TREC convention."""
-    if len(scores) != 4 or not all(map(isfinite, scores)):
+    if len(scores) != 4 or any(isinstance(x, (bool, np.bool_)) or not isfinite(x) for x in scores):
         raise ValueError("A complete result needs four finite choice scores.")
     if sorted(order) != list(range(4)):
         raise ValueError("Invalid tie order.")
@@ -72,20 +96,36 @@ def first_choice(scores, order):
     return winner, tied
 
 
-class NoteScore(SampleLevelComputation):
-    """First-choice accuracy and the fraction of requests with a tied top score."""
+class CorrectNote(SampleLevelComputation):
+    """Did the highest scoring letter identify the reference note?"""
 
     def compute(self, doc, model_response, **kwargs):
-        winner, tied = first_choice(model_response.logprobs, doc.specific["tie_order"])
-        return {"acc": int(winner == doc.gold_index), "top_tie_rate": int(tied)}
+        winner, _ = first_choice(model_response.logprobs, doc.specific["tie_order"])
+        return int(winner == doc.gold_index)
 
 
-score = SampleLevelMetricGrouping(
-    metric_name=["acc", "top_tie_rate"],
-    sample_level_fn=NoteScore(),
+class TiedNotes(SampleLevelComputation):
+    """Did more than one letter share the highest score?"""
+
+    def compute(self, doc, model_response, **kwargs):
+        _, tied = first_choice(model_response.logprobs, doc.specific["tie_order"])
+        return int(tied)
+
+
+# LightEval 0.13 looks up each metric by name when metric_options is set.
+accuracy = SampleLevelMetric(
+    metric_name="acc",
+    sample_level_fn=CorrectNote(),
     category=SamplingMethod.LOGPROBS,
-    corpus_level_fn={"acc": np.mean, "top_tie_rate": np.mean},
-    higher_is_better={"acc": True, "top_tie_rate": False},
+    corpus_level_fn=np.mean,
+    higher_is_better=True,
+)
+ties = SampleLevelMetric(
+    metric_name="top_tie_rate",
+    sample_level_fn=TiedNotes(),
+    category=SamplingMethod.LOGPROBS,
+    corpus_level_fn=np.mean,
+    higher_is_better=False,
 )
 
 
@@ -99,7 +139,7 @@ TASKS_TABLE = [
         hf_avail_splits=["test"],
         evaluation_splits=["test"],
         num_fewshots=0,
-        metrics=[score],
-        version=1,
+        metrics=[accuracy, ties],
+        version=2,
     )
 ]

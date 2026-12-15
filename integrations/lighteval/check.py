@@ -35,7 +35,16 @@ def main():
     totals = records("scores.csv")
     selections = {(r["system"], r["query_id"]): r for r in records("predictions.csv")}
     assert len(totals) == 11 and len(selections) == 3960
-    (metric,) = task.metrics
+    assert {m.metric_name for m in task.metrics} == {"acc", "top_tie_rate"}
+    # LightEval tries to draw demonstrations from the test split by default.
+    demo = "workgrade_notes|1"
+    try:
+        other = Registry(tasks=demo, custom_tasks=str(HERE / "workgrade_notes.py")).load_tasks()
+        other[demo].get_docs(max_samples=1)
+    except ValueError as error:
+        assert "Use workgrade_notes|0" in str(error)
+    else:
+        raise AssertionError("A test answer could be used as a worked example.")
     for row in totals:
         system = row["system"]
         file = PAPER / "recorded" / system / "WorkgradeNoteReranking_predictions.json"
@@ -53,7 +62,9 @@ def main():
             ref = selections[system, qid]
             assert ids[choice] == ref["picked"] and ids[doc.gold_index] == ref["answer"]
             response = ModelResponse(logprobs=scores)
-            scored = metric.compute_sample(doc=doc, model_response=response)
+            scored = {}
+            for metric in task.metrics:
+                scored.update(metric.compute_sample(doc=doc, model_response=response))
             assert scored["acc"] == int(ref["first_correct"])
             assert scored["top_tie_rate"] == tied == (int(ref["top_ties"]) > 1)
             details.append({"doc": asdict(doc), "metric": scored})
@@ -62,16 +73,21 @@ def main():
             first_position.append(
                 Metrics.loglikelihood_acc.value.compute_sample(doc=doc, model_response=response)["acc"]
             )
-        total, both, tied_count = summarize(details, questions, pairs)
-        assert total == sum(hits) == int(row["hits"])
-        assert both == int(row["both"]) and tied_count == sum(ties)
+        result = summarize(details, questions, pairs)
+        assert result.correct == sum(hits) == int(row["hits"])
+        assert result.both == int(row["both"]) and result.ties == sum(ties)
+        for role in ("current", "previous", "related", "administrative"):
+            assert result.by_role[role] == int(row[role])
         assert round(task.aggregation()["acc"](hits) * len(hits)) == sum(hits)
         assert round(task.aggregation()["top_tie_rate"](ties) * len(ties)) == sum(ties)
         if system == "bm25":
             assert (sum(hits), sum(first_position), sum(ties)) == (307, 306, 4)
         else:
             assert sum(ties) == 0 and first_position == hits
-        print(f"{system:14}  {total:3}/360    {both:2}/90 pairs    {tied_count} tied at the top")
+        print(
+            f"{system:14}  {result.correct:3}/360    {result.by_role['current']:2}/90 current"
+            f"    {result.both:2}/90 pairs    {result.ties} tied at the top"
+        )
     print("All 3,960 saved first choices match. No new model was evaluated.")
 
 

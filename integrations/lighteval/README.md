@@ -17,19 +17,19 @@ python -m pip install -r integrations/lighteval/requirements.txt
 python integrations/lighteval/check.py
 ```
 
-The check loads `workgrade_notes|0` through LightEval and compares all 3,960 saved first choices from [the study](../../studies/note-reranking/paper/). It checks the text and order of all four notes, the reference answer, each score, each top tie and the paired counts. It also checks that the model gets zero worked examples. The framework can warn that only a test split exists.
+The check loads `workgrade_notes|0` through LightEval and compares all 3,960 saved first choices from [the study](../../studies/note-reranking/paper/). It checks the text and order of all four notes, each answer, ties and the counts for each kind of question. LightEval may warn that only a test split exists. The task rejects worked examples because they could give away a test answer.
 
-| Saved system | Correct first choices | Both time periods correct | Ties for first |
-|---|---:|---:|---:|
-| First note every time | 90/360 | 0/90 | 0 |
-| BM25 | 307/360 | 39/90 | 4 |
-| BGE Small | 317/360 | 50/90 | 0 |
+| Saved system | All questions | Current request | Both time periods correct | Ties for first |
+|---|---:|---:|---:|---:|
+| First note every time | 90/360 | 26/90 | 0/90 | 0 |
+| BM25 | 307/360 | 46/90 | 39/90 | 4 |
+| BGE Small | 317/360 | 57/90 | 50/90 | 0 |
 
 These are replays of saved rankings. A language model choosing among four letters gets a different input from a search model scoring each note. Report the two methods separately.
 
 ## Test a local model
 
-Use a causal language model that can score the four answer continuations. Set `MODEL_PATH` to its local directory. Use zero examples and keep the supplied candidate order. The prompt gives the request and the four notes. The answer key and tie order stay with the scorer.
+Use a causal language model that can score the four answer continuations. Set `MODEL_PATH` to its local directory. The command below uses the Transformers backend on CPU. A service that only generates text cannot run this task. Use zero examples and keep the supplied candidate order. The prompt gives the request and the four notes. The answer key and tie order stay with the scorer.
 
 ```sh
 lighteval accelerate "model_name=${MODEL_PATH:?Set MODEL_PATH to a local model directory},device=cpu,dtype=float32,batch_size=1" \
@@ -46,7 +46,11 @@ To count how often the model got **both** time periods right, pass the results d
 python integrations/lighteval/pairs.py note-results
 ```
 
-The reader needs one complete set of 360 responses. It uses the recorded per-question grades so rounded scores in an exported file cannot introduce new ties. Keep the details file local. It includes the prompts and reference answers. When reporting a result, name the model and revision, the zero-shot letter-scoring setup, the tie count and the two denominators.
+The reader needs one complete set of 360 responses. It uses the recorded grades so rounding in an exported file cannot introduce new ties. Keep the details file local. It includes the prompts and reference answers.
+
+Report the model and revision, the zero-shot letter-scoring setup, the tie count, the overall score and the paired score. Include the **current** score separately. For example, BGE Small answered 317 of 360 questions correctly, but only 57 of 90 about the current request. The reader also shows earlier, related and administrative questions.
+
+The four questions about one account share the same notes. For uncertainty estimates, resample complete accounts together. LightEval’s per-question standard error treats those questions as independent.
 
 ## Scope and credit
 
