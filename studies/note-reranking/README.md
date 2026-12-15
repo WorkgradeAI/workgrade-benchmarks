@@ -48,6 +48,23 @@ Ask about today's delivery dock, then ask which dock the driver used before the 
 
 [Try the questions](https://openenv.workgrade.org/notes/?utm_source=github&utm_medium=referral&utm_campaign=note_reranking) · [Run the paired comparison](note-pairs.ipynb) · [Get the CSV files on Kaggle](https://www.kaggle.com/datasets/utlyzestudio/workgrade-customer-note-reranking)
 
+## How many customers are new to the test?
+
+Take four questions about a fictional hotel guest. One asks [which floor the guest wants now](https://openenv.workgrade.org/notes/?q=eed63e86c10e8be930bf&utm_source=github&utm_medium=referral&utm_campaign=customer_split#exercise). Another asks about the first visit. Both show the same four notes.
+
+We set 72 questions aside in two ways. Here is how many of those questions shared notes with the other 288.
+
+| How we picked the 72 questions | Customers in the 72 | Questions with all four notes in the other set | Customers absent from the other set |
+| --- | ---: | ---: | ---: |
+| Shuffle questions, take 72 | 54 | 72 | 0 |
+| Shuffle customers, take 18 with all four questions each | 18 | 0 | 18 |
+
+The table shows one fixed shuffle. For a uniformly random split by question, consider one of the 72 questions we set aside. All three of its siblings have to land in the remaining 71 spots to avoid sharing notes. The chance of overlap for **that question** is 1 − (71/359 × 70/358 × 69/357), or 99.25%.
+
+To reproduce the table, keep [split_example.py](split_example.py) beside [choices.json](choices.json) and run `python3 split_example.py` with Python 3.10 or later. It uses only the standard library.
+
+This is a test design example. We ran no models for it. The [published study](paper/) scored all 360 questions independently. The example tells us nothing about what any model saw during training.
+
 ## Score your own results
 
 [Use the browser scorer](https://openenv.workgrade.org/score/?utm_source=github&utm_medium=referral&utm_campaign=note_reranking) to compare up to eight systems in one CSV. Download the 360 questions and the four candidate notes for each one. Record the first choice for every question. Your browser checks the file locally and lets you inspect the misses.
