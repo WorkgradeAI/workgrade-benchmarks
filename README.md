@@ -39,6 +39,7 @@ Two AI setups correctly ordered 49 packs of flooring. In a short-note run, one p
 - [Run the five changing-instructions tasks in Harbor](integrations/harbor/) to test an agent that can read files and use a terminal.
 - [Test a text agent with Exgentic](integrations/exgentic/). On one order the AI chose to rebook at 9:12 but put 552 minutes on a form that called for 72.
 - [Replay three NeMo Gym trials](integrations/nemo-gym/). In one, the agent changed a correct $800 answer to a request for help. In another, a revision caught a withdrawn approval.
+- [Start with a hotel request](https://huggingface.co/Workgrade) or [open the collection](https://huggingface.co/collections/Workgrade/try-the-workgrade-tests) to compare five datasets and try two practice tools.
 - [Browse all 72 fictional development cases](https://huggingface.co/datasets/Cryptojim/workgrade) on Hugging Face.
 - [Subscribe to the model feed](https://workgrade.org/results/feed.xml) or follow Workgrade on [X](https://x.com/WorkgradeAI), [LinkedIn](https://www.linkedin.com/showcase/workgradeai/), [Substack](https://workgradeai.substack.com/) and [YouTube](https://www.youtube.com/@WorkgradeBenchmarks).
 
