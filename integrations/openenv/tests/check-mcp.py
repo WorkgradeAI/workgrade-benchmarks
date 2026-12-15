@@ -61,6 +61,19 @@ async def exercise(modern, orders, truth):
                         assert query["slot"] == [raw["condition"]] and query["model"] == [model]
                     else:
                         assert "example" not in score
+            short = await call("results",model="Qwen3.8 27B",study="records")
+            assert short["id"]=="qwen3.8:27b-mlx"
+            assert short["recordCoverage"]["scored"]==2 and len(short["recordCoverage"]["missing"])==5
+            assert all(row["reply"]=="unreadable" and "misses" not in row for row in short["rows"])
+            assert "error" in await call("results",expect_error=True,model="qwen3.8-27b",study="records")
+            packet = await call("results",model="Grok 4.5",study="records")
+            assert packet["packetScoringNote"].endswith("/studies/record-changes/packet.md")
+            row = next(row for row in packet["rows"] if row["condition"]=="update")
+            assert row["points"]==14 and len(row["misses"])==1
+            url=urlsplit(row["misses"][0]["evidence"])
+            assert url.hostname=="workgrade.org" and url.fragment=="order"
+            assert parse_qs(url.query)["industry"]==["legal_compliance"]
+            assert parse_qs(url.query)["slot"]==["update"]
             assert "error" in await call("results",expect_error=True,model="unreleased-id-check")
             scores=[]
             for row in orders:

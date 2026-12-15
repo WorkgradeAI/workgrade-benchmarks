@@ -25,10 +25,10 @@ footer{justify-content:space-between;gap:1rem;border-top:1px solid var(--line);p
 .setup{border-block-start:1px solid var(--line);margin-top:2rem;padding-top:1.9rem;display:grid;grid-template-columns:1fr 1fr;gap:3rem}
 .setup h2{margin-top:.4rem}.setup>div{min-width:0}.setup p:not(.label){color:var(--dim);margin:.6rem 0}.setup label{font-size:.9rem;font-weight:680}
 .address{display:flex;gap:.5rem;margin:.55rem 0}.address input{flex:1 1 auto;min-width:0;border:1px solid var(--line);padding:.65rem .8rem;border-radius:5px;font: .88rem ui-monospace,SFMono-Regular,monospace;background:var(--card);color:var(--ink)}
-#connection{min-height:2.75em}.setup button{font-size:.9rem}
+.setup p[role="status"]:empty{margin:0}.setup p[role="status"]:not(:empty){min-height:1.55em}.setup button{font-size:.9rem}
 @media(max-width:800px){.setup{grid-template-columns:1fr;gap:1.3rem}nav{gap:.7rem}.setup label{font-size:.91rem}nav a{white-space:nowrap}}
 @media(max-width:400px){.brand{font-size:1rem}nav a{font-size:.75rem}.brand img{width:25px;height:25px}nav{gap:.52rem}.address input{font-size:.78rem;padding:.45rem}}
-@media(max-width:355px){nav a:nth-child(2){display:none}}
+@media(max-width:355px){nav{flex-wrap:wrap;padding-block:.5rem}nav a{display:inline-flex;align-items:center;min-height:44px}}
 /* Both addresses start alike. Keep the /mcp suffix visible on phones. */
 @media(max-width:510px),(min-width:801px) and (max-width:1000px){
   .setup .address{display:grid;grid-template-columns:minmax(0,1fr)}

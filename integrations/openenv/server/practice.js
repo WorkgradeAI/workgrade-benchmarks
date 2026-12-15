@@ -243,13 +243,14 @@ if (!get('mcp-tools').hidden) {
   });
 }
 get('address-copy').addEventListener('click', async () => {
+  const status = get('address-status') || get('connection');
   try {
     await navigator.clipboard.writeText(endpoint);
-    get('connection').textContent = 'Address copied. Pass it as base_url in the Python client.';
+    status.textContent = 'Address copied. Pass it as base_url in the Python client.';
   } catch {
     get('endpoint').focus();
     get('endpoint').select();
-    get('connection').textContent = 'Address selected. Use your browser’s Copy command.';
+    status.textContent = 'Address selected. Use your browser’s Copy command.';
   }
 });
 get('connect-test').addEventListener('click', () => {

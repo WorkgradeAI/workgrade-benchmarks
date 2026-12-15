@@ -40,6 +40,41 @@ const other=selectResults({...snapshot,rows:[{...demo[0],study:'shift',condition
 assert.equal(other.rows[0].label,'Full history');
 checkExample(other.rows[0],other.id);
 const menu=selectResults(d);
+// Exact IDs and display names can identify different setups even though
+// stripping punctuation makes them look identical. Resolve before filtering.
+const qid='qwen3.8-27b', otherID='qwen3.8:27b-mlx';
+assert.equal(selectResults(d,{model:'Qwen3.8 27B'}).id,otherID);
+assert.equal(selectResults(d,{model:qid}).id,qid);
+assert(selectResults(d,{model:qid,study:'records'}).error);
+assert(selectResults(d,{model:'Qwen3.8 27B',study:'core'}).error);
+assert(selectResults(d,{model:'qwen3827b'}).error);
+const partial=selectResults(d,{model:otherID,study:'records'});
+assert.deepEqual(partial.recordCoverage,{conditions:7,scored:2,missing:['history','repeat2','repeat3','reverse','update']});
+assert.equal(partial.rows.length,2);
+assert.equal(selectResults(d,{study:'records'}).models.find(m=>m.id===otherID).count,2);
+assert.equal(selectResults(d,{model:otherID}).studyCounts.records,2);
+assert.equal(selectResults(d,{model:qid}).recordCoverage,undefined);
+for(const model of ['Qwen3.8 Flash Next (UD-Q4_K_XL Local)','Qwen3.8 Flash Next']){
+ for(const study of ['core','records','matched',undefined]){
+  assert.equal(selectResults(d,{model,study}).id,'qwen3.8-flash-next-ud-q4-k-xl');
+ }
+}
+for(const bad of [-1,1.5,'0',NaN,Infinity]){
+ assert(selectResults(d,{model:otherID,offset:bad}).error);
+}
+assert(selectResults(d,{model:2}).error);
+assert(selectResults(d,{study:'unrecognized'}).error);
+assert(selectResults({...d,rows:[{...demo[0],model:'a'},{...demo[0],model:'b'}]},{model:'Example'}).error);
+for(const {id,name} of menu.models){
+ const all=d.rows.filter(r=>r.model===id);
+ assert.equal(name,all[0].name);
+ for(const alias of new Set(all.map(r=>r.name))){
+  if(d.rows.some(r=>r.name===alias&&r.model!==id))continue;
+  for(const study of [undefined,...new Set(all.map(r=>r.study))]){
+   assert.equal(selectResults(d,{model:alias,study}).id,id,alias);
+  }
+ }
+}
 const ids=new Set(d.rows.map(row=>row.model));
 assert.equal(ids.size,d.modelCount);
 assert.equal(menu.models.length,ids.size);
@@ -111,8 +146,36 @@ try{
     assert.equal(result.count,1);
     assert.equal(gets.length,2);
   }
+  fake.points=14;gets=[];
+  const grades=Array.from({length:15},(_,i)=>({skill:'job'+i,passed:i!==2,format_error:null}));
+  const tasks=grades.map(({skill})=>({skill,slug:skill,title:'Check '+skill}));
+  const evidence={calls:[{...attempt,grades}],tasks};
+  globalThis.fetch=async url=>Response.json(url===source ? {...snapshot,rows:[fake]} : evidence);
+  const missed=await lookup({model:fake.model});
+  assert.equal(missed.rows[0].misses.length,1);
+  assert.equal(missed.rows[0].misses[0].job,'Check job2');
+  const u=new URL(missed.rows[0].misses[0].evidence);
+  assert.equal(u.searchParams.get('industry'),'job2');
+  assert.equal(u.searchParams.get('slot'),fake.condition);
+  assert.equal(u.searchParams.get('model'),fake.model);
+  assert.equal(u.searchParams.get('test'),'repeat');
+  assert.equal(u.hash,'#order');
+  for (const x of [
+    {calls:[]},
+    {...evidence,calls:[{...attempt,grades:grades.map(g=>({...g,passed:true}))}]},
+    {...evidence,tasks:tasks.slice(4)},
+    {...evidence,calls:[{...attempt,grades:grades.slice().fill(grades[2],0,2)}]},
+    {...evidence,calls:[{...attempt,grades,attempts:[]}]}
+  ]){
+    globalThis.fetch=async url=>Response.json(url===source ? {...snapshot,rows:[fake]} : x);
+    const response=await lookup({model:fake.model});
+    assert.equal(response.rows[0].points,14);
+    assert.equal(response.rows[0].misses,undefined);
+  }
+  fake.points=15;
+  globalThis.fetch=async url=>{gets.push(url);return Response.json({...snapshot,rows:[fake]})};
   for(const args of [{},{model:'not listed'},{model:fake.model,study:'core'},{model:fake.model}]){
-    fake.points=12;gets=[];
+    gets=[];
     await lookup(args);
     assert.deepEqual(gets,[source]);
   }
