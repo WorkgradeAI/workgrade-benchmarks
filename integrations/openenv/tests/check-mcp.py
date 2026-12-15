@@ -68,6 +68,8 @@ async def exercise(modern, orders, truth):
                         assert (guest.netloc, guest.path, guest.fragment) == ("workgrade.org", "/benchmarks/", "trial")
                         params = parse_qs(guest.query)
                         assert params["a"] == [model + "," + raw["condition"]]
+                        if raw["condition"] == "requested":
+                            assert params["b"] == [model + ",lookup-ofone_provider_pair"]
                         assert params["task"] == ["hos04"] and params["metric"] == ["recall"]
                     else:
                         assert "guestExample" not in score and "customerNote" not in score

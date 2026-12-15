@@ -51,6 +51,20 @@ const fieldFixture=(model,condition,total=94,effort='high')=>({
   ...demo[0],model,condition,study:'field',total,unit:'jobs',effort
 });
 const selected=rows=>selectResults({...snapshot,rows},{model:rows[0].model}).rows[0];
+// The optional tool replays the paired history. A row for the newest note
+// can have the same total and effort while using a different source.
+const request=fieldFixture('Example','requested',24);
+const supplied=fieldFixture('Example','lookup-ofone_provider_pair',24);
+const recent=fieldFixture('Example','lookup-recency',24);
+for(const rows of [[request,supplied],[request,recent,supplied]]){
+  assert.equal(new URL(selected(rows).guestExample).searchParams.get('b'),
+    'Example,lookup-ofone_provider_pair');
+}
+for(const rows of [[request,recent],[request,recent,{...supplied,effort:'medium'}],
+  [request,recent,{...supplied,total:94}],[request,supplied,supplied]]){
+  assert.equal(selected(rows).customerNote,'model chooses tools');
+  assert(!selected(rows).guestExample);
+}
 const pair=['tools','combined'].map(n=>fieldFixture('one:2 +α',n));
 assert.equal(new URL(selected(pair).guestExample).searchParams.get('a'),'one:2 +α,tools');
 for(const rows of [[pair[0]],[pair[0],{...pair[1],effort:'medium'}],
@@ -133,6 +147,7 @@ for (const id of ids) {
           assert.equal(params.utm_campaign,'results');
           const peer=rows.find(r=>r.study==='field' && r.model+','+r.condition===params.b);
           assert(peer && peer.condition!==out.condition);
+          if(out.condition==='requested') assert.equal(peer.condition,'lookup-ofone_provider_pair');
           assert.equal(peer.effort,out.effort);
           assert.equal(peer.total,out.total);
           const note=['baseline','tools'].includes(raw.condition)?'withheld':
