@@ -32,6 +32,7 @@ Two AI setups correctly ordered 49 packs of flooring. In a short-note run, one p
 
 - [What was in the customer note?](studies/customer-notes/) One AI answered “unknown” exactly as asked. Follow the 17-sheet order to see why it scored 75/100. [Compare work checks with complete jobs](https://cryptojim-workgrade.static.hf.space/?test=field&a=gpt-6.2-astra&b=gpt-6-luna) or reproduce 420 scores across 15 industries.
 - [Changing instructions](studies/record-changes/) shows how a single parts order went nine gaskets short. Check all 3,075 decisions locally or [browse the grades](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes).
+- [Why did the higher score switch sides?](studies/record-changes/compare-records.ipynb) Compare the same 29 setups on the same jobs with [the Kaggle data](https://www.kaggle.com/datasets/utlyzestudio/workgrade-changing-instructions). The notebook runs without calling a model.
 - [Run the same five prompts with the Kaggle Benchmarks SDK](integrations/kaggle/#changing-instructions-with-kaggle-benchmarks). Test the scoring offline or select a model in a task notebook.
 - [Try the five original text prompts in LM Evaluation Harness](integrations/lm-eval/) to score a model on 75 decisions or verify every published grade.
 - [Test an A2A participant with the AgentBeats grader](integrations/agentbeats/). See how it handles 15 jobs as records, dates and approvals change.

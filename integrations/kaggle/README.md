@@ -32,6 +32,16 @@ Join the two score tables on `model_id` and `condition`. The Wave 1 score is the
 
 Source data and credit belong to Workgrade Benchmarks by Utlyze and Workgrade Contributors under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The conversion reorganizes the [v1.0.0 catalog](../../results/catalog.json) and preserves the [reported scores](../../REPORT.md). Kaggle hosts the public data. This release makes no claim of inclusion in its separate Benchmarks program.
 
+## Compare two prompts using recorded grades
+
+[Open the analysis notebook](../../studies/record-changes/compare-records.ipynb) · [Get the six files on Kaggle](https://www.kaggle.com/datasets/utlyzestudio/workgrade-changing-instructions) · [See the dispatch decision](https://workgrade.org/research/?test=noise&industry=dynamic-ops&model=qwen4-35b-a3b-obliterated&slot=single&utm_source=github&utm_medium=referral&utm_campaign=matched_decisions#order)
+
+A dispatcher needs ten minutes to clear the queue. The deadline is eight minutes. One setup got the time right twice but chose to send the whole queue when shown four more records.
+
+The [Changing instructions study](../../studies/record-changes/) includes 30 setups. One had a reply with one record and none with the full history. Comparing the same 29 setups on both sides changes which prompt had the higher pass rate. The notebook shows the 435 pairs, all five setups with different totals and a check without the ambiguous packet job.
+
+In Jupyter, use Python 3 and pandas. On Kaggle, attach version 1 of the dataset. For offline use, unzip it into `workgrade-changing-instructions/` beside the notebook. Without a local copy the first cell fetches the public version from Kaggle. All three input tables are checked against their published file hashes. The analysis uses existing grades and makes no new model calls.
+
 ## Changing instructions with Kaggle Benchmarks
 
 [Open the task notebook](workgrade-changing-instructions.ipynb) · [Read the study](../../studies/record-changes/) · [Check a recorded response](https://www.codabench.org/competitions/18914/detailed_results/1109879/)

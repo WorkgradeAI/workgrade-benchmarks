@@ -36,6 +36,14 @@ We tested 30 model configurations. Each prompt bundled 15 fictional work orders.
 - Five of the 29 setups with all three history submissions had different total scores across those submissions. Seven of the 435 model and job combinations changed between pass and fail. These are repeated observations on 15 work orders. They do not estimate an error rate for a business.
 - Labels identify the requested setup. Some providers did not return a separate model identifier. The score alone cannot establish which underlying model version served a call.
 
+## When one reply changes the comparison
+
+Full history scored 91.03% across the replies we received, just above one record at 90.44%. One setup returned unreadable JSON with a single record and had no recorded reply with full history. It contributed 15 failures to just one side of that comparison.
+
+With the same 29 setups on both sides, **one record scored 407/435 (93.56%) and full history scored 396/435 (91.03%)**. Three setups passed more jobs with one record, two passed more with the full history and 24 tied. These observations cover 15 simulated jobs. The difference cannot tell us that extra records caused a mistake.
+
+[Inspect the eight-minute dispatch decision](https://workgrade.org/research/?test=noise&industry=dynamic-ops&model=qwen4-35b-a3b-obliterated&slot=single&utm_source=github&utm_medium=referral&utm_campaign=matched_decisions#order) · [Run the comparison in Python](compare-records.ipynb) · [Get the Kaggle files](https://www.kaggle.com/datasets/utlyzestudio/workgrade-changing-instructions)
+
 ## When the list ran backwards
 
 [Trace the 23 decisions](changes.md) that changed grade when we reversed the same records. The next action changed in ten cases. Compare each with two extra submissions of the original prompt or [download all 23 cases](changed-decisions.csv).
