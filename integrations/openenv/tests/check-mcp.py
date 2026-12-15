@@ -41,7 +41,7 @@ async def exercise(modern, orders, truth):
             menu = await call("results")
             assert menu["release"] == truth["source"]
             assert {m["id"] for m in menu["models"]} == {r["model"] for r in truth["rows"]}
-            for model, study in [("gpt-5.6-luna","records"),("claude-fable-5-2","shift"),
+            for model, study in [("gpt-5.6-luna","records"),("gpt-5.6-luna","field"),("claude-fable-5-2","shift"),
                                  ("qwen3.8-flash-next-ud-q4-k-xl","core")]:
                 data = await call("results",model=model,study=study)
                 expected = [r for r in truth["rows"] if r["model"]==model and r["study"]==study]
@@ -61,6 +61,16 @@ async def exercise(modern, orders, truth):
                         assert query["slot"] == [raw["condition"]] and query["model"] == [model]
                     else:
                         assert "example" not in score
+                    if study == "field":
+                        assert score["label"] == raw["label"]
+                        assert (score["customerNote"] == "withheld") == (raw["condition"] in {"tools", "baseline"})
+                        guest = urlsplit(score["guestExample"])
+                        assert (guest.netloc, guest.path, guest.fragment) == ("workgrade.org", "/benchmarks/", "trial")
+                        params = parse_qs(guest.query)
+                        assert params["a"] == [model + "," + raw["condition"]]
+                        assert params["task"] == ["hos04"] and params["metric"] == ["recall"]
+                    else:
+                        assert "guestExample" not in score and "customerNote" not in score
             short = await call("results",model="Qwen3.8 27B",study="records")
             assert short["id"]=="qwen3.8:27b-mlx"
             assert short["recordCoverage"]["scored"]==2 and len(short["recordCoverage"]["missing"])==5

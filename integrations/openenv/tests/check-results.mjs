@@ -40,6 +40,28 @@ const other=selectResults({...snapshot,rows:[{...demo[0],study:'shift',condition
 assert.equal(other.rows[0].label,'Full history');
 checkExample(other.rows[0],other.id);
 const menu=selectResults(d);
+// Each guest link compares exactly one setup against a peer on the same
+// cohort and effort. The other studies must not inherit note availability.
+const guestStudy=selectResults(d,{model:'gpt-5.6-luna',study:'field'});
+assert.match(guestStudy.studies.field,/unknown/);
+const guest=guestStudy.rows.find(r=>r.condition==='tools');
+assert.equal(guest.customerNote,'withheld');
+assert.equal(new URL(guest.guestExample).searchParams.get('b'),'gpt-5.6-luna,combined');
+const fieldFixture=(model,condition,total=94,effort='high')=>({
+  ...demo[0],model,condition,study:'field',total,unit:'jobs',effort
+});
+const selected=rows=>selectResults({...snapshot,rows},{model:rows[0].model}).rows[0];
+const pair=['tools','combined'].map(n=>fieldFixture('one:2 +α',n));
+assert.equal(new URL(selected(pair).guestExample).searchParams.get('a'),'one:2 +α,tools');
+for(const rows of [[pair[0]],[pair[0],{...pair[1],effort:'medium'}],
+  [pair[0],{...pair[1],total:24}],[...pair,pair[1]],pair.map(r=>({...r,model:'two,three'}))]){
+  assert.equal(selected(rows).customerNote,'withheld');
+  assert(!selected(rows).guestExample);
+}
+for(const row of [fieldFixture('A','future'),fieldFixture('B','tools',12),{...pair[0],study:'other'}]){
+  assert(!selected([row]).customerNote);
+  assert(!selected([row]).guestExample);
+}
 // Exact IDs and display names can identify different setups even though
 // stripping punctuation makes them look identical. Resolve before filtering.
 const qid='qwen3.8-27b', otherID='qwen3.8:27b-mlx';
@@ -97,6 +119,29 @@ for (const id of ids) {
       for (const out of result.rows) {
         const raw=expected[offset++];
         checkExample(out,result.id);
+        if(out.study==='field' && ['baseline','tools','memory','combined','requested'].includes(out.condition) ||
+           out.study==='field' && out.condition.startsWith('lookup-')){
+          const u=new URL(out.guestExample);
+          assert.equal(u.origin+u.pathname+u.hash,'https://workgrade.org/benchmarks/#trial');
+          const params=Object.fromEntries(u.searchParams);
+          assert.equal(params.a,result.id+','+out.condition);
+          assert.equal(params.industry,'hospitality');
+          assert.equal(params.task,'hos04');
+          assert.equal(params.metric,'recall');
+          assert.equal(params.utm_source,'mcp');
+          assert.equal(params.utm_medium,'referral');
+          assert.equal(params.utm_campaign,'results');
+          const peer=rows.find(r=>r.study==='field' && r.model+','+r.condition===params.b);
+          assert(peer && peer.condition!==out.condition);
+          assert.equal(peer.effort,out.effort);
+          assert.equal(peer.total,out.total);
+          const note=['baseline','tools'].includes(raw.condition)?'withheld':
+            ['combined','memory'].includes(raw.condition)?'supplied':
+            raw.condition==='requested'?'model chooses tools':'search';
+          assert.equal(out.customerNote,note);
+        }else if(out.study!=='field'){
+          assert(!Object.hasOwn(out,'guestExample')&&!Object.hasOwn(out,'customerNote'));
+        }
         const {model,name,key,fingerprint,...rest}=raw;
         assert.equal(model,result.id);
         for(const k of Object.keys(rest)) assert.deepEqual(out[k],raw[k],k);

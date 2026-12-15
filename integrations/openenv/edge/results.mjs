@@ -4,7 +4,7 @@ export const studies = {
   core: 'The score averages four sets of tasks. The separate firstAttempts count shows how many of the 12 simulated jobs passed on the first try. Getting the arithmetic right earns credit. Exceeding an approval limit can wipe out a task score.',
   records: 'Each prompt covers the same 15 simulated jobs. A point requires the right record, amount and action. Full history A, B and C label replies to the same prompt. Call order varied. The “at” timestamp marks the start of the final attempt. Each example shows the parts order. When available, “misses” links to the jobs that lost credit. An unreadable reply earns zero for all 15. A missing reply has no score.',
   shift: 'One simulated hotel renovation links the booking, the work order and the bill. All 20 checks must pass. The handoff uses a short note and fresh records. Each setup ran once per condition.',
-  field: 'A complete job needs three work details, one customer detail and no policy breach. Some conditions leave out the customer detail on purpose. The 94-job runs include four pilot jobs. Shorter runs cover subsets. Utlyze also develops ofONE.',
+  field: 'Points count complete jobs. Each needs three work answers, one customer detail and no policy breach. Brief only and Tools withheld the note. Answering “unknown” followed instructions but earned no recall credit. The 94-job runs include four pilots. The 24-job runs use a subset. Each guestExample opens one room request with the selected setup first. Its 0–100 score gives partial credit. Utlyze also develops ofONE.',
   matched: 'A full hotel shift has 20 checks. A checkpoint starts with correct drafts and tests the last eight decisions. Compare like tasks at the same property, input, effort and output limit. Utlyze also develops ofONE.',
 };
 const labels = {
@@ -29,6 +29,37 @@ function example(row,test,industry='manufacturing_logistics') {
     slot:row.condition,utm_source:'mcp',utm_medium:'referral',utm_campaign:'results'});
   u.hash = 'order';
   return u.href;
+}
+// The same guest order is in both sets. Keep the raw condition and label so
+// existing score-table consumers can continue to join rows without changes.
+const fieldModes = new Map([
+  ['baseline', ['withheld','memory',94]], ['memory', ['supplied','baseline',94]],
+  ['tools', ['withheld','combined',94]],  ['combined', ['supplied','tools',94]],
+  ['requested', ['model chooses tools','lookup-recency',24]],
+  ['lookup-recency', ['search','lookup-sqlite_fts5',24]],
+  ...['sqlite_fts5','gbrain_keyword','hindsight_chunks','nomic_dense','ofone_lexical',
+      'ofone_hybrid','ofone_temporal','ofone_provider_pair'].map(key=>
+        ['lookup-'+key,['search','lookup-recency',24]])
+]);
+function guestContext(row,available) {
+  const mode=fieldModes.get(row.condition);
+  if (!mode || row.total!==mode[2] || row.unit!=='jobs') return {};
+  const [customerNote,peer]=mode;
+  const same=r=>r.study==='field' && r.total===row.total && r.effort===row.effort &&
+    r.unit===row.unit && r.model===row.model;
+  // The explorer selects by model and condition only. Omit a link if it
+  // cannot identify both runs without guessing.
+  const uniqueRun=condition=>{
+    const matches=available.filter(r=>r.study==='field' && r.condition===condition);
+    return matches.length===1 && same(matches[0]);
+  };
+  if (row.model.includes(',') || !uniqueRun(row.condition) || !uniqueRun(peer)) return {customerNote};
+  const u=new URL('https://workgrade.org/benchmarks/');
+  u.search=new URLSearchParams({industry:'hospitality',task:'hos04',metric:'recall',
+    a:row.model+','+row.condition,b:row.model+','+peer,
+    utm_source:'mcp',utm_medium:'referral',utm_campaign:'results'});
+  u.hash='trial';
+  return {customerNote,guestExample:u.href};
 }
 export function link(study, model) {
   const url = new URL('https://workgrade.org/results/');
@@ -105,6 +136,7 @@ export function selectResults(data, {model, study, offset=0}={}) {
     const version = r.study==='records' && versions.get(condition);
     const label=version ? version[0] : r.label || (r.study!=='matched' && labels[condition]);
     if (label) out.label=label;
+    if (study==='field') Object.assign(out,guestContext(r,available));
     if (version) out.example=example(r,version[1]);
     for (const k of ['passed','suites','firstAttempts','thinking','arm','property','task','input','output_limit']) {
       if (r[k] !== undefined) out[k]=r[k];
