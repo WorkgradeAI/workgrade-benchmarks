@@ -29,18 +29,19 @@ These are replays of saved rankings. A language model choosing among four letter
 
 ## Test a local model
 
-Use a causal language model that can score the four answer continuations. Set `MODEL_PATH` to its local directory. The command below uses the Transformers backend on CPU. A service that only generates text cannot run this task. Use zero examples and keep the supplied candidate order. The prompt gives the request and the four notes. The answer key and tie order stay with the scorer.
+Use a local Transformers model that can score the four answer continuations. Set `MODEL_PATH` to the directory containing its configuration, weights and tokenizer. The model sees the request and four notes in the published order, with no worked examples. The scorer keeps the answer key and tie order.
 
 ```sh
-lighteval accelerate "model_name=${MODEL_PATH:?Set MODEL_PATH to a local model directory},device=cpu,dtype=float32,batch_size=1" \
-  'workgrade_notes|0' \
-  --custom-tasks integrations/lighteval/workgrade_notes.py \
-  --output-dir note-results --save-details
+python integrations/lighteval/run_local.py "${MODEL_PATH:?Set MODEL_PATH to a local model directory}"
 ```
+
+The [runner](run_local.py) invokes `lighteval accelerate` with `workgrade_notes|0` on the CPU. It scores one request at a time in float32 and prints the totals. Each run gets a new folder under `note-results` and a temporary prediction cache. The runner uses a temporary symbolic link so it can read models from read-only storage. Your system must support directory symlinks.
+
+LightEval 0.13.0 can write predictions inside a model folder when given an absolute model path. It can also select the GPU despite `device=cpu`. The runner supplies a relative model name and sets `ACCELERATE_USE_CPU=true` only for its own process.
 
 `acc` is the fraction of 360 requests with the right note first. `top_tie_rate` is the fraction with an exact tie for the highest score. The scoring function uses the largest note identifier among tied options, following the [report’s scoring rule](../../studies/note-reranking/paper/ANALYSIS.md). Picking the first displayed option in a tie would change the saved BM25 result from 307 to 306.
 
-To count how often the model got **both** time periods right, pass the results directory to the reader. If it contains several runs, pass the quoted path of a single Workgrade details file instead.
+To recheck how often the model got **both** time periods right, pass the saved directory to the reader. If you have several runs, use the specific subfolder the runner printed.
 
 ```sh
 python integrations/lighteval/pairs.py note-results
