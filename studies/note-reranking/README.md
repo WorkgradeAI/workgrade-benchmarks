@@ -63,6 +63,8 @@ python3 score_notes.py --write-inputs my-requests.jsonl
 
 The first command replays all three saved runs. The second exports 360 requests and their four candidates without answers. [See how to submit letters or note IDs to the local scorer](USAGE.md) and check your first choices. Keep the [answer key](choices.json) separate from model inputs.
 
+[Try the four choices with LightEval](../../integrations/lighteval/). Use a local language model or check all 3,960 saved first choices. The reader counts how often the model chose both the current and earlier instructions correctly for the same account.
+
 [Use Rankify](RANKIFY.md) to replay the saved choices or test your own search system on the same four notes per question. The adapter preserves the wording of each request and checks the returned note IDs before scoring.
 
 ## A shortcut we found

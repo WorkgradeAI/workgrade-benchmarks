@@ -1,0 +1,6 @@
+# Tested with Python 3.12. Use the Hub API and hashing behavior expected by this LightEval release.
+lighteval==0.13.0
+huggingface-hub==1.33.0
+datasets==4.8.5
+xxhash==3.6.0
+transformers==5.24.1
