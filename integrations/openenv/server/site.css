@@ -29,3 +29,8 @@ footer{justify-content:space-between;gap:1rem;border-top:1px solid var(--line);p
 @media(max-width:800px){.setup{grid-template-columns:1fr;gap:1.3rem}nav{gap:.7rem}.setup label{font-size:.91rem}nav a{white-space:nowrap}}
 @media(max-width:400px){.brand{font-size:1rem}nav a{font-size:.75rem}.brand img{width:25px;height:25px}nav{gap:.52rem}.address input{font-size:.78rem;padding:.45rem}}
 @media(max-width:355px){nav a:nth-child(2){display:none}}
+/* Both addresses start alike. Keep the /mcp suffix visible on phones. */
+@media(max-width:510px),(min-width:801px) and (max-width:1000px){
+  .setup .address{display:grid;grid-template-columns:minmax(0,1fr)}
+  .setup .address input{width:100%;font-size:clamp(.77rem,3.7vw,.88rem)}
+}

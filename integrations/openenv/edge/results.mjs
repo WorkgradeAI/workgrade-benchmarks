@@ -1,20 +1,35 @@
-// Read the public table once per lookup. Only the fixed, anonymous GET travels
-// upstream. Queries, model replies and client headers stay out of that request.
+// Fetch only fixed public files, never client headers, filters or user replies.
 export const source = 'https://workgrade.org/results/scores.json';
 export const studies = {
-  core: 'We averaged four sets of scores over 12 simulated business tasks. Getting the arithmetic right earns credit. Exceeding an approval limit can wipe out a task score.',
-  records: 'Fifteen work orders share one prompt. A decision counts only if the model picks the right record, calculates the amount and takes the right next step. The versions reuse the same jobs.',
+  core: 'The score averages four sets of tasks. The separate firstAttempts count shows how many of the 12 simulated jobs passed on the first try. Getting the arithmetic right earns credit. Exceeding an approval limit can wipe out a task score.',
+  records: 'Each prompt covers the same 15 simulated jobs. A point requires the right record, amount and action. Full history A, B and C label replies to the same prompt. Call order varied. Each example shows the parts order, one of 15 jobs. An unreadable reply earns zero for all 15. A missing reply has no score.',
   shift: 'One simulated hotel renovation links the booking, the work order and the bill. All 20 checks must pass. The handoff uses a short note and fresh records. Each setup ran once per condition.',
   field: 'A complete job needs three work details, one customer detail and no policy breach. Some conditions leave out the customer detail on purpose. The 94-job runs include four pilot jobs. Shorter runs cover subsets. Utlyze also develops ofONE.',
   matched: 'A full hotel shift has 20 checks. A checkpoint starts with correct drafts and tests the last eight decisions. Compare like tasks at the same property, input, effort and output limit. Utlyze also develops ofONE.',
 };
 const labels = {
-  bare:'Without tools', equipped:'With tools', single:'One applicable record',
-  history:'Full history', reverse:'History in reverse order', update:'Effective date changed',
-  exceptions:'Special approvals and withdrawals', repeat2:'Same full history, second run',
-  repeat3:'Same full history, third run', vision:'Full history with images',
+  bare:'Without tools', equipped:'With tools',
+  history:'Full history', vision:'Full history with images',
   handoff:'Short handoff with images', text:'Transcribed records'
 };
+// These names and views match the seven links in the public score table.
+// The order of the calls varied across models, so keep the original slot IDs.
+const versions = new Map([
+  ['single',     ['One record',     'noise']],
+  ['history',    ['Full history A', 'repeat']],
+  ['repeat2',    ['Full history B', 'repeat']],
+  ['repeat3',    ['Full history C', 'repeat']],
+  ['reverse',    ['Order reversed', 'order']],
+  ['exceptions', ['Approval check', 'permission']],
+  ['update',     ['Earlier date',   'change']]
+]);
+function example(row,test) {
+  const u = new URL('https://workgrade.org/research/');
+  u.search = new URLSearchParams({test,industry:'manufacturing_logistics',model:row.model,
+    slot:row.condition,utm_source:'mcp',utm_medium:'referral',utm_campaign:'results'});
+  u.hash = 'order';
+  return u.href;
+}
 export function link(study, model) {
   const url = new URL('https://workgrade.org/results/');
   if (study) url.searchParams.set('study', study);
@@ -63,9 +78,11 @@ export function selectResults(data, {model, study, offset=0}={}) {
   const rows=available.slice(offset,offset+20).map(r=>{
     const {study,condition,effort,points,total,unit,at} = r;
     const out = {study,condition,effort,points,total,unit,at};
-    const label=r.label || (r.study!=='matched' && labels[condition]);
+    const version = r.study==='records' && versions.get(condition);
+    const label=version ? version[0] : r.label || (r.study!=='matched' && labels[condition]);
     if (label) out.label=label;
-    for (const k of ['passed','suites','arm','property','task','input','output_limit']) {
+    if (version) out.example=example(r,version[1]);
+    for (const k of ['passed','suites','firstAttempts','thinking','arm','property','task','input','output_limit']) {
       if (r[k] !== undefined) out[k]=r[k];
     }
     return out;
@@ -76,5 +93,27 @@ export function selectResults(data, {model, study, offset=0}={}) {
 export async function lookup(args) {
   const response = await fetch(source, {headers:{Accept:'application/json'}, redirect:'manual', signal:AbortSignal.timeout(12000)});
   if (!response.ok) throw new Error('The public score table is unavailable.');
-  return selectResults(await response.json(),args);
+  const result=selectResults(await response.json(),args);
+  const zeros=result.rows?.filter(r=>r.study==='records' && r.points===0);
+  if (!zeros?.length) return result;
+  // A valid reply can also miss every job. Attribute a format error only
+  // when this exact scored attempt has a matching set of published grades.
+  try {
+    const evidence=await fetch('https://workgrade.org/api/v1/context-study.json',
+      {headers:{Accept:'application/json'},redirect:'manual',signal:AbortSignal.timeout(3500)});
+    if (!evidence.ok) return result;
+    const {calls}=await evidence.json();
+    for (const row of zeros) {
+      const matches=calls.filter(c=>c.model===result.id && c.variant===row.condition &&
+        c.attempts?.map(a=>a.started_at).sort().at(-1)===row.at);
+      if (matches.length!==1) continue;
+      const grades=matches[0].grades;
+      if (grades?.length===row.total && grades.every(g=>g.passed===false && g.format_error==='invalid_json')) {
+        row.reply='unreadable';
+      }
+    }
+  } catch {
+    // The score is still available when its separate evidence file is offline.
+  }
+  return result;
 }

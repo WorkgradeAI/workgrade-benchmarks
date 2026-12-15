@@ -63,6 +63,7 @@
 </section>
 <section class="setup" id="connect">
 <div><p class="label">For developers</p><h2>Run the five prompts in OpenEnv</h2>
+<p id="mcp-jump" hidden><a href="#mcp-tools">Find the MCP address for an assistant ↓</a></p>
 <p>One prompt per session. A correct decision earns 1/15. The same 15 jobs appear in all five versions.</p>
 <a href="https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/integrations/openenv" rel="noopener" target="_blank">Install the Python client ↗</a></div>
 <div><label for="endpoint">OpenEnv server address</label><div class="address"><input id="endpoint" readonly aria-label="OpenEnv server address"><button type="button" id="address-copy" aria-label="Copy OpenEnv server address">Copy</button></div>
@@ -71,7 +72,8 @@
 </section>
 <section class="setup" id="mcp-tools" hidden>
 <div><p class="label">For AI assistants</p><h2>Ask about a model’s scores</h2>
-<p>Connect over MCP, then ask “How did GPT-5.6 Luna do when the approvals changed? Show me the original results.”</p>
+<p>Ask “How did GPT-5.6 Luna do on three tries at the same 15 jobs? Show me the parts order.”</p>
+<p>Buy three bags of gaskets or four? <a href="https://workgrade.org/research/?test=repeat&amp;industry=manufacturing_logistics&amp;model=gpt-5.6-luna&amp;slot=repeat2&amp;utm_source=openenv&amp;utm_medium=referral&amp;utm_campaign=mcp#order">Compare replies A, B and C</a> to the same order.</p>
 <p class="small"><a href="/openapi.json" target="_blank" rel="noopener">HTTP reference ↗</a> · <a href="/notices.txt" target="_blank" rel="noopener">Software notices ↗</a></p></div>
 <div><label for="mcp-address">MCP server address · Streamable HTTP</label>
 <div class="address"><input id="mcp-address" readonly><button type="button" id="mcp-copy" aria-label="Copy MCP server address">Copy</button></div>

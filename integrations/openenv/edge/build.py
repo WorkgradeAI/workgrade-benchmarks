@@ -74,6 +74,7 @@ for prefix in ("pages", "static"):
         html = html.replace('href="/schema"', f'href="{endpoint}/schema"')
     html = html.replace("<head>", f'<head>\n<link rel="canonical" href="{endpoint}/">')
     html = html.replace('id="mcp-tools" hidden','id="mcp-tools"')
+    html = html.replace('id="mcp-jump" hidden','id="mcp-jump"')
     html = html.replace('href="#connect">OpenEnv</a>', 'href="#connect">Connect</a>')
     html = html.replace('href="/openapi.json"', f'href="{endpoint}/openapi.json"')
     html = html.replace('href="/notices.txt"', f'href="{endpoint}/notices.txt"')

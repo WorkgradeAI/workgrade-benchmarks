@@ -3,6 +3,7 @@ from hashlib import sha256
 import asyncio
 import json
 import sys
+from urllib.parse import parse_qs, urlsplit
 from urllib.request import urlopen, Request
 from urllib.error import HTTPError
 
@@ -40,13 +41,26 @@ async def exercise(modern, orders, truth):
             menu = await call("results")
             assert menu["release"] == truth["source"]
             assert {m["id"] for m in menu["models"]} == {r["model"] for r in truth["rows"]}
-            for model, study in [("gpt-5.6-luna","records"),("claude-fable-5-2","shift")]:
+            for model, study in [("gpt-5.6-luna","records"),("claude-fable-5-2","shift"),
+                                 ("qwen3.8-flash-next-ud-q4-k-xl","core")]:
                 data = await call("results",model=model,study=study)
                 expected = [r for r in truth["rows"] if r["model"]==model and r["study"]==study]
                 assert expected and len(expected)==data["count"]
                 for score, raw in zip(data["rows"], expected, strict=True):
-                    for k in ("study","condition","effort","points","unit","total","passed","at"):
+                    for k in ("study","condition","effort","points","unit","total","passed","at",
+                              "suites","firstAttempts","thinking"):
                         assert score.get(k) == raw.get(k)
+                    if study == "records":
+                        labels = {"history":"A", "repeat2":"B", "repeat3":"C"}
+                        if raw["condition"] in labels:
+                            assert score["label"] == "Full history " + labels[raw["condition"]]
+                        url = urlsplit(score["example"])
+                        assert (url.scheme,url.netloc,url.path,url.fragment) == (
+                            "https","workgrade.org","/research/","order")
+                        query = parse_qs(url.query)
+                        assert query["slot"] == [raw["condition"]] and query["model"] == [model]
+                    else:
+                        assert "example" not in score
             assert "error" in await call("results",expect_error=True,model="unreleased-id-check")
             scores=[]
             for row in orders:

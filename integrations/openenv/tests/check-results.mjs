@@ -1,10 +1,44 @@
 // Compare every page and study filter against the unmodified public score file.
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {selectResults,source} from '../edge/results.mjs';
+import {selectResults,source,lookup} from '../edge/results.mjs';
 
 const d=process.argv[2] ? JSON.parse(readFileSync(process.argv[2],'utf8')) :
   await (await fetch(source)).json();
+// Names of repeated calls must stay fixed when timestamps or input order change.
+const versions=new Map([
+  ['history',['Full history A','repeat']],['repeat2',['Full history B','repeat']],
+  ['repeat3',['Full history C','repeat']],['exceptions',['Approval check','permission']],
+  ['single',['One record','noise']],['reverse',['Order reversed','order']],['update',['Earlier date','change']]
+]);
+function checkExample(row,model) {
+  if(row.study!=='records'||!versions.has(row.condition)){
+    assert(!Object.hasOwn(row,'example'));
+    return;
+  }
+  const [label,test]=versions.get(row.condition);
+  assert.equal(row.label,label);
+  const url=new URL(row.example);
+  assert.equal(url.origin,'https://workgrade.org');
+  assert.equal(url.pathname,'/research/');
+  assert.equal(url.hash,'#order');
+  for(const [k,v] of Object.entries({test,industry:'manufacturing_logistics',model,slot:row.condition,utm_source:'mcp'})){
+    assert.deepEqual(url.searchParams.getAll(k),[v]);
+  }
+}
+const demo=['repeat2','repeat3','history'].map((condition,i)=>({
+  model:'example:2 plus',name:'Example',study:'records',condition,effort:'high',
+  at:new Date(1e12+i*1000).toISOString(),points:12+i,total:15,unit:'decisions'
+}));
+const snapshot={...d,modelCount:1,rows:demo};
+for(const rows of [demo,[...demo].reverse()]){
+  const reply=selectResults({...snapshot,rows},{model:demo[0].model});
+  assert.match(reply.studies.records,/order varied/);
+  for(const row of reply.rows)checkExample(row,reply.id);
+}
+const other=selectResults({...snapshot,rows:[{...demo[0],study:'shift',condition:'history'}]},{model:demo[0].model});
+assert.equal(other.rows[0].label,'Full history');
+checkExample(other.rows[0],other.id);
 const menu=selectResults(d);
 const ids=new Set(d.rows.map(row=>row.model));
 assert.equal(ids.size,d.modelCount);
@@ -27,6 +61,7 @@ for (const id of ids) {
       assert.ok(result.results.endsWith('#model-'+id.toLowerCase().replace(/[^a-z0-9._-]+/g,'-')));
       for (const out of result.rows) {
         const raw=expected[offset++];
+        checkExample(out,result.id);
         const {model,name,key,fingerprint,...rest}=raw;
         assert.equal(model,result.id);
         for(const k of Object.keys(rest)) assert.deepEqual(out[k],raw[k],k);
@@ -42,4 +77,44 @@ assert(selectResults(d,{model:'unpublished-model-for-test'}).error);
 assert(selectResults(d,{model:'gpt-5.6-luna',offset:1000000}).error);
 assert.throws(()=>selectResults({...d, rows:[{...d.rows[0],points:null}]}));
 assert.throws(()=>selectResults({...d, rows:[{...d.rows[0],total:0}]}));
+// Absence, a scored zero and an unreadable reply have different meanings.
+const fake={...demo[0],points:0};
+const attempt={model:fake.model,variant:fake.condition,attempts:[{started_at:fake.at}],
+  grades:Array.from({length:15},()=>({passed:false,format_error:'invalid_json'}))};
+const saved=globalThis.fetch;
+let secondary,gets;
+try{
+  globalThis.fetch=async(url,settings)=>{
+    assert.equal(settings.redirect,'manual');
+    assert.deepEqual(settings.headers,{Accept:'application/json'});
+    gets.push(url);
+    if(url===source)return Response.json({...snapshot,rows:[fake]});
+    assert.equal(url,'https://workgrade.org/api/v1/context-study.json');
+    if(secondary instanceof Error)throw secondary;
+    return Response.json({calls:secondary});
+  };
+  for(const [calls,reason]of [
+    [[attempt],'unreadable'],
+    [[{...attempt,grades:attempt.grades.map(()=>({passed:false,format_error:null}))}],undefined],
+    [[{...attempt,grades:attempt.grades.slice(1)}],undefined],
+    [[{...attempt,variant:'single'}],undefined],
+    [[{...attempt,attempts:[{started_at:'2026-10-01T00:00:00Z'}]}],undefined],
+    [[{...attempt,model:'another'}],undefined],
+    [[attempt,attempt],undefined],
+    [[],undefined],
+    [new Error('offline'),undefined]
+  ]){
+    secondary=calls;gets=[];
+    const result=await lookup({model:fake.model,study:'records'});
+    assert.equal(result.rows[0].points,0);
+    assert.equal(result.rows[0].reply,reason);
+    assert.equal(result.count,1);
+    assert.equal(gets.length,2);
+  }
+  for(const args of [{},{model:'not listed'},{model:fake.model,study:'core'},{model:fake.model}]){
+    fake.points=12;gets=[];
+    await lookup(args);
+    assert.deepEqual(gets,[source]);
+  }
+} finally {globalThis.fetch=saved}
 console.log('Verified',total,'published results, every study filter and all',ids.size,'model labels.');

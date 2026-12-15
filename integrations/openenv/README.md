@@ -66,6 +66,12 @@ Find [`org.workgrade/benchmarks` in the Official MCP Registry](https://registry.
 | `workgrade_prompt` | Returns the selected exercise and its SHA-256. Choose `single`, `history`, `reverse`, `update` or `exceptions`. |
 | `workgrade_grade` | Takes the `condition` and `prompt_sha256` from that exercise plus an unedited `answer` string. It reports each decision and the total. This does not publish a score. |
 
+In the changing instructions test, the `example` link for each score shows the model’s reply and grade for the parts order, one of 15 jobs. [Compare GPT-5.6 Luna’s three replies](https://workgrade.org/research/?test=repeat&industry=manufacturing_logistics&model=gpt-5.6-luna&slot=repeat2&utm_source=github&utm_medium=referral&utm_campaign=mcp#order). A, B and C identify replies to the same prompt. The order of the calls varied.
+
+An unreadable reply earns zero on all 15 jobs. When a changing instructions score is zero, the server checks the [public grades](https://workgrade.org/api/v1/context-study.json). It adds `"reply":"unreadable"` only when every job in that attempt failed because the reply could not be parsed. A zero alone does not establish the cause. If the model never replied, that attempt has no score.
+
+In the 12 business tasks, `firstAttempts` counts how many jobs passed on the first try. The separate score out of 100 gives partial credit.
+
 MCP grading sends the practice reply to the hosted server. Keep private material out of the exercise. For the original test format, give the prompt to a separate model without tool access, then bring its reply back for grading.
 
 ### Check the connection
